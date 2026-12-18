@@ -221,7 +221,7 @@ button.ln.mal{background:#7a2620;animation:niega .35s}
 .accion:hover{background:var(--petroleo)}
 .accion:focus-visible{outline:4px solid var(--ambar)}
 .pista{visibility:hidden}.resuelto .pista{visibility:visible}
-.carril{position:relative;height:96px;border-radius:48px;background:var(--bruma);margin:10px 0 26px}
+.carril{position:relative;height:96px;border-radius:48px;background:var(--bruma);margin:6px 0 10px}
 .carril i{position:absolute;top:12px;left:12px;width:72px;height:72px;border-radius:50%}
 .carril .dedo{border:5px solid var(--ambar);z-index:1}
 .carril .punto{background:var(--azul)}

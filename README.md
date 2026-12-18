@@ -22,3 +22,7 @@ Abre <http://localhost:8000/programacion-iv/>.
 4. Agrega el enlace en `programacion-iv/index.html`, terminado en `/index.html` para que también abra con doble clic.
 
 Los colores, fuentes y logos están en `programacion-iv/compartido/`. Las notas (`<div class="notes">`) van en el HTML: si publicas el sitio, cualquiera puede leerlas.
+
+## Al cambiar el tema compartido
+
+Si modificas `tema.css` o `recorrido.js`, sube el número de `?v=4` en todos los `index.html`. Así los navegadores no usan la versión anterior que tienen guardada.
