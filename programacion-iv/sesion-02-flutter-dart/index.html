@@ -170,7 +170,7 @@ q Quit.</pre></div><ul class="lista sigue"><li><b><code>flutter create</code></b
 
 <section class="step hoja compacta" id="main-dart">
   <h2>Nuestra versión mínima de <code>main.dart</code></h2>
-  <div class="cuerpo"><div class="ventana chica in" style="flex:2.5"><header>lib/main.dart</header><pre class="dart" style="font-size:17.5px;line-height:1.3">import 'package:flutter/material.dart';
+  <div class="cuerpo"><div class="ventana chica in" style="flex:2.5"><header>lib/main.dart</header><pre class="dart" style="font-size:17.5px;line-height:1.3">import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const MiApp());
 
@@ -187,7 +187,7 @@ class MiApp extends StatelessWidget {
     );
   }
 }</pre></div><ul class="lista in" style="--d:3"><li><b><code>runApp</code></b>arranca la app</li><li><b><code>MaterialApp</code></b>estilo y configuración</li><li><b><code>Scaffold</code></b>estructura de pantalla</li></ul></div>
-  <div class="notes"><p>(4 min, código en vivo) Borra el contenido de main.dart y escribe esta versión mínima con los estudiantes. runApp() recibe el widget raíz. MiApp es un StatelessWidget: no cambia con el tiempo. build() devuelve qué dibujar: un MaterialApp, que contiene un Scaffold con AppBar (barra superior) y un body centrado con un Text. La palabra const indica widgets que no cambian, lo que mejora el rendimiento.</p></div>
+  <div class="notes"><p>(4 min, código en vivo) Borra el contenido de main.dart y escribe esta versión mínima con los estudiantes. Desde Flutter 3.50 los proyectos nuevos importan material_ui; muchos tutoriales todavía usan package:flutter/material.dart, que ya es obsoleto. runApp() recibe el widget raíz. MiApp es un StatelessWidget: no cambia con el tiempo. build() devuelve qué dibujar: un MaterialApp, que contiene un Scaffold con AppBar (barra superior) y un body centrado con un Text. La palabra const indica widgets que no cambian, lo que mejora el rendimiento.</p></div>
 </section>
 
 <section class="step hoja" id="widgets">

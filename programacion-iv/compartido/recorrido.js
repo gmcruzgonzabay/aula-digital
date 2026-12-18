@@ -43,7 +43,7 @@
   raiz.appendChild(decor)
 
   // Resaltado mínimo para Dart
-  var T = /(\/\/.*)|('(?:[^'\\]|\\.)*')|\b(void|String|int|double|bool|var|final|const|import|class|extends|return|true|false|super|for)\b|(@\w+)|\b(\d+(?:\.\d+)?)\b/g
+  var T = /(\/\/.*)|('(?:[^'\\]|\\.)*')|\b(void|String|int|double|bool|var|final|const|import|class|extends|return|true|false|super|for|in|enum)\b|(@\w+)|\b(\d+(?:\.\d+)?)\b/g
   ;[].forEach.call(document.querySelectorAll('pre.dart'), function (el) {
     el.innerHTML = el.textContent.replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(T, function (m, c, s, k, a, n) { return '<span class="' + (c ? 'c' : s ? 's' : n ? 'n' : 'k') + '">' + m + '</span>' })
@@ -187,7 +187,65 @@
     ver()
   })
 
-  var EFECTOS = [['[data-teclea]', teclear], ['[data-pixeles]', pixeles], ['[data-recarga]', recargar]]
+  // Parte un <pre> en líneas (después del resaltado)
+  function lineas (pre, etiqueta) {
+    pre.innerHTML = pre.innerHTML.split('\n').map(function (l) { return '<' + etiqueta + ' class="ln">' + l + '</' + etiqueta + '>' }).join('')
+    return [].slice.call(pre.children)
+  }
+
+  // Recorrido guiado: [data-tour] con zonas data-z="0…" y una lista .guia en el mismo orden
+  function tour (caja) {
+    var zonas = caja.querySelectorAll('[data-z]'), items = caja.querySelectorAll('.guia li'), i = 0, reloj
+    function ver (n) {
+      i = n % items.length
+      ;[].forEach.call(zonas, function (z) { z.classList.toggle('foco', +z.dataset.z === i) })
+      ;[].forEach.call(items, function (l, k) { l.classList.toggle('foco', k === i) })
+    }
+    [].forEach.call(items, function (l, k) {
+      l.firstElementChild.addEventListener('click', function (e) { e.stopPropagation(); clearInterval(reloj); ver(k); this.blur() })
+    })
+    ver(0)
+    return { iniciar: function () { ver(0); reloj = setInterval(function () { ver(i + 1) }, 3500) }, parar: function () { clearInterval(reloj) } }
+  }
+
+  // Ejecución paso a paso: data-pasos='[[línea, {variables}, "salida"], …]'
+  function ejecutar (caja) {
+    var P = JSON.parse(caja.dataset.pasos), L = lineas(caja.querySelector('pre'), 'span'), i = 0, reloj
+    var mem = caja.querySelector('.memoria'), boton = caja.querySelector('.accion')
+    function ver (n) {
+      i = n
+      var p = P[i], previo = i ? P[i - 1][1] : {}
+      L.forEach(function (l, k) { l.classList.toggle('aqui', k === p[0]) })
+      mem.querySelectorAll('[data-v]').forEach(function (li) {
+        var v = p[1][li.dataset.v]
+        li.lastElementChild.textContent = v === undefined ? '–' : v
+        li.classList.toggle('cambia', v !== undefined && v !== previo[li.dataset.v])
+      })
+      mem.querySelector('.salida span').textContent = p[2] || ''
+      boton.textContent = i === P.length - 1 ? 'Empezar de nuevo' : 'Siguiente paso'
+    }
+    boton.addEventListener('click', function (e) { e.stopPropagation(); clearInterval(reloj); ver((i + 1) % P.length); this.blur() })
+    ver(0)
+    return {
+      iniciar: function () { ver(0); reloj = setInterval(function () { if (i < P.length - 1) ver(i + 1); else clearInterval(reloj) }, 1800) },
+      parar: function () { clearInterval(reloj) }
+    }
+  }
+
+  // Caza del error: <pre class="dart" data-caza="2"> (línea correcta, desde 0)
+  ;[].forEach.call(document.querySelectorAll('[data-caza]'), function (pre) {
+    lineas(pre, 'button').forEach(function (b, k) {
+      b.type = 'button'
+      b.addEventListener('click', function (e) {
+        e.stopPropagation(); this.blur()
+        var bien = k === +pre.dataset.caza
+        b.classList.add(bien ? 'bien' : 'mal')
+        if (bien) pre.closest('.step').classList.add('resuelto')
+      })
+    })
+  })
+
+  var EFECTOS = [['[data-tour]', tour], ['[data-pasos]', ejecutar], ['[data-teclea]', teclear], ['[data-pixeles]', pixeles], ['[data-recarga]', recargar]]
   function efectos (paso, accion) {
     EFECTOS.forEach(function (f) {
       ;[].forEach.call(paso.querySelectorAll(f[0]), function (el) { el._efecto = el._efecto || f[1](el); if (accion === 'parar' || !quieto) el._efecto[accion]() })

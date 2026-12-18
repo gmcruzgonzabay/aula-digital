@@ -193,3 +193,44 @@ kbd.pulsada{transform:translateY(6px);background:var(--bruma)}
 .ir-indice{position:fixed;top:18px;right:20px;z-index:6;padding:8px 18px;border:1px solid var(--linea);border-radius:30px;background:#fff;color:var(--azul);font-size:17px;font-weight:600;text-decoration:none}
 .ir-indice:hover,.ir-indice:focus-visible{background:var(--azul);color:#fff}
 .impress-on-espera .ir-indice,.impress-on-inicio .ir-indice,.impress-on-cierre .ir-indice{visibility:hidden}
+
+/* Sesión de DartPad: recorrido, paso a paso y caza del error */
+.pad{flex:0 0 690px!important;height:400px;display:grid;grid-template:46px 1fr 80px 42px/150px 1fr 170px;gap:4px;background:#22314a;border-radius:14px;overflow:hidden;padding:4px;color:#d5dfeb;font-size:16px}
+.pad>*{background:#111c2e;padding:8px 12px;transition:box-shadow .3s,background .3s;overflow:hidden}
+.pad pre{font-size:15px;line-height:1.5;white-space:pre}
+.pad [data-z="0"]{grid-area:2/1/4/2}.pad [data-z="1"]{grid-area:2/2/3/3}.pad [data-z="3"]{grid-area:3/2/4/3}.pad [data-z="4"]{grid-area:2/3/4/4}.pad [data-z="5"]{grid-area:4/3/5/4}
+.pad .boton{display:inline-block;background:#1f5fbf;color:#fff;border-radius:6px;padding:2px 14px;font-weight:600}
+.pad .foco{background:#1c3d6e;box-shadow:inset 0 0 0 4px var(--ambar)}
+.guia li button{display:block;width:100%;text-align:left;border:0;border-left:6px solid var(--linea);background:none;padding:6px 16px;margin-bottom:5px;font:400 18px/1.3 Poppins,Arial,sans-serif;color:var(--gris);cursor:pointer;transition:background .3s}
+.guia b{display:block;font-size:21px;color:var(--azul)}
+.guia .foco button{border-color:var(--ambar);background:var(--bruma)}
+.ln{display:block;width:100%;padding:0 12px;border-radius:6px;min-height:1.4em}
+.ventana .ln.aqui{background:#2c4a78;box-shadow:inset 5px 0 0 var(--ambar)}
+button.ln{border:0;background:none;color:inherit;font:inherit;text-align:left;white-space:pre;cursor:pointer}
+button.ln:hover,button.ln:focus-visible{background:#22314a}
+button.ln.bien{background:#1d6b3a}
+button.ln.mal{background:#7a2620;animation:niega .35s}
+@keyframes niega{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.memoria{font-family:"JetBrains Mono",Menlo,monospace;font-size:24px}
+.memoria li{display:flex;justify-content:space-between;gap:20px;padding:10px 16px;border-bottom:1px solid var(--linea)}
+.memoria b{color:var(--azul)}
+.memoria .cambia{background:#fdf0d8}
+.memoria .salida{display:block;min-height:92px;background:#111c2e;color:#eef4fa;border:0;border-radius:10px;margin-top:14px;font-size:22px}
+.memoria .salida small{display:block;font:400 17px Poppins,Arial,sans-serif;color:#d5dfeb}
+.accion{border:0;border-radius:40px;background:var(--azul);color:#fff;font:600 22px Poppins,Arial,sans-serif;padding:12px 28px;margin-top:18px;cursor:pointer}
+.accion:hover{background:var(--petroleo)}
+.accion:focus-visible{outline:4px solid var(--ambar)}
+.pista{visibility:hidden}.resuelto .pista{visibility:visible}
+.carril{position:relative;height:96px;border-radius:48px;background:var(--bruma);margin:10px 0 26px}
+.carril i{position:absolute;top:12px;left:12px;width:72px;height:72px;border-radius:50%}
+.carril .dedo{border:5px solid var(--ambar);z-index:1}
+.carril .punto{background:var(--azul)}
+.active .carril i{animation:corre 3s infinite alternate ease-in-out}
+.active .carril .tarde{animation-delay:.28s}.active .carril .pronto{animation-delay:.1s}
+@keyframes corre{to{left:calc(100% - 84px)}}
+.rendir li{margin:16px 0;font-size:26px;font-weight:600}
+.rendir i{display:block;height:70px;border-radius:10px;background:var(--petroleo);margin-top:8px;transform-origin:left}
+.rendir .doble i{background:var(--azul)}
+.active .rendir i{animation:crece 1.4s .7s both cubic-bezier(.2,.7,.2,1)}
+@keyframes crece{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.active .carril i,.active .rendir i,button.ln.mal{animation:none}}

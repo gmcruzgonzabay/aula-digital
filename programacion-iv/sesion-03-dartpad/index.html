@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 3: DartPad y lo nuevo de Flutter · Programación IV</title>
+<meta name="description" content="Programación IV, Universidad Ecotec. Desarrollo de apps multiplataforma.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../compartido/tema.css">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+  
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 3</p>
+  <h1>DartPad y lo nuevo<br>de Flutter</h1>
+  <p class="materia">Programación IV · Desarrollo de apps multiplataforma</p>
+  <div class="notes"><p>(1 min) Conectar con la sesión 2: ya probamos DartPad unos minutos. Hoy lo usamos a fondo para aprender a leer código, y cerramos con lo que trae la versión más reciente de Flutter.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:10"><i>10'</i><span>Conocer DartPad</span></li><li style="--m:20"><i>20'</i><span>Entender el código</span></li><li style="--m:10"><i>10'</i><span>Flutter en DartPad</span></li><li style="--m:15"><i>15'</i><span>Lo nuevo en 3.50</span></li><li style="--m:15"><i>15'</i><span>Reto y repaso</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: leer un programa línea por línea y explicar qué hace</p>
+  <div class="notes"><p>(1 min) Son unos 70 minutos. Pedir que abran dartpad.dev desde ahora y lo dejen en otra pestaña.</p></div>
+</section>
+
+<section class="step plena modulo" id="conocer">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Conocer DartPad</h2><p class="in" style="--d:2">Un laboratorio de Dart y Flutter en el navegador</p>
+  <div class="notes"><p>Transición.</p></div>
+</section>
+
+<section class="step hoja" id="que-es">
+  <h2>¿Qué es DartPad?</h2><p class="sub">dartpad.dev, la herramienta oficial para practicar</p><div class="cuerpo"><ul class="columnas in"><li><b>Sin instalar</b><span>Solo necesitas un navegador moderno</span></li><li><b>Dart y Flutter</b><span>Programas de consola o apps con vista previa</span></li><li><b>Te ayuda</b><span>Sugiere código, muestra documentación y avisa errores</span></li></ul></div><p class="remate in" style="--d:3">Para practicar, DartPad. Para tu proyecto final, Flutter en tu computadora.</p>
+  <div class="notes"><p>(3 min) Es gratuito y de código abierto, hecho por el equipo de Dart. Sirve también para quien todavía tiene problemas con la instalación. No reemplaza al proyecto real: ahí necesitamos emulador, imágenes propias y Git.</p></div>
+</section>
+
+<section class="step hoja" id="partes">
+  <h2>Las partes de DartPad</h2>
+  <div class="cuerpo" data-tour style="gap:32px"><div class="pad in" aria-hidden="true"><div style="grid-column:1/3"><b>DartPad</b> &nbsp; New</div><div data-z="2"><span class="boton">▶ Run</span></div>
+  <div data-z="0">EXPLORER<br>lib<br>&nbsp; main.dart<br>pubspec.yaml</div><div data-z="1"><pre>void main() {
+  runApp(
+    const MiApp(),
+  );
+}</pre></div><div data-z="4" style="display:grid;place-items:center"><span style="background:#fff;color:#144d9c;border-radius:14px;padding:50px 18px;font-weight:600">Mi app</span></div>
+  <div data-z="3">Problems &nbsp; Console<br>No problems</div><div style="grid-area:4/1/5/3"></div><div data-z="5">3.50.3 · 3.14.3</div></div>
+  <ol class="guia"><li><button type="button"><b>Explorer</b>Tus archivos, uno o varios.</button></li><li><button type="button"><b>Editor</b>Aquí escribes el código.</button></li><li><button type="button"><b>Run</b>Ejecuta el programa.</button></li><li><button type="button"><b>Problems y Console</b>Errores y lo que imprime print.</button></li><li><button type="button"><b>Vista previa</b>Tu app de Flutter funcionando.</button></li><li><button type="button"><b>Versión</b>Qué Flutter y Dart está usando.</button></li></ol></div>
+  <div class="notes"><p>(4 min) El recorrido avanza solo. Un clic en cualquier parte de la lista lo detiene ahí. Abrir DartPad real al lado y pedir que señalen cada zona. Es un esquema: la página está en beta y puede verse un poco distinta.</p></div>
+</section>
+
+<section class="step plena modulo" id="entender">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Entender el código</h2><p class="in" style="--d:2">Leer primero, escribir después</p>
+  <div class="notes"><p>Transición. Idea clave: el programa se lee de arriba hacia abajo, una línea a la vez.</p></div>
+</section>
+
+<section class="step hoja compacta" id="ficha">
+  <h2>Práctica 1: tu ficha personal</h2>
+  <div class="cuerpo"><div class="ventana chica in"><header>main.dart</header><pre class="dart" data-teclea style="font-size:22px;line-height:1.35">void main() {
+  var nombre = 'Ana';
+  var carrera = 'Software';
+  int semestre = 4;
+
+  print('Soy $nombre, estudio $carrera');
+  print('Me faltan ${8 - semestre} semestres');
+}</pre><header class="sigue">Console</header><pre class="sigue" style="font-size:22px;line-height:1.35">Soy Ana, estudio Software
+Me faltan 4 semestres</pre></div></div>
+  <div class="notes"><p>(5 min) Cada estudiante la copia con sus datos. Preguntar antes de ejecutar: ¿qué va a imprimir? Explicar: $nombre inserta una variable; ${ } permite una operación. El 8 supone una carrera de ocho semestres: ajustarlo a la suya.</p></div>
+</section>
+
+<section class="step hoja" id="paso-a-paso">
+  <h2>Cómo piensa el programa</h2>
+  <div class="cuerpo" data-pasos="[[0, {}], [1, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;}], [2, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;suma&quot;: &quot;0&quot;}], [3, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;8&quot;, &quot;suma&quot;: &quot;0&quot;}], [4, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;8&quot;, &quot;suma&quot;: &quot;8&quot;}], [3, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;7&quot;, &quot;suma&quot;: &quot;8&quot;}], [4, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;7&quot;, &quot;suma&quot;: &quot;15&quot;}], [3, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;9&quot;, &quot;suma&quot;: &quot;15&quot;}], [4, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;9&quot;, &quot;suma&quot;: &quot;24&quot;}], [3, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;6&quot;, &quot;suma&quot;: &quot;24&quot;}], [4, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;n&quot;: &quot;6&quot;, &quot;suma&quot;: &quot;30&quot;}], [6, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;suma&quot;: &quot;30&quot;, &quot;promedio&quot;: &quot;7.5&quot;}], [7, {&quot;notas&quot;: &quot;[8, 7, 9, 6]&quot;, &quot;suma&quot;: &quot;30&quot;, &quot;promedio&quot;: &quot;7.5&quot;}, &quot;Promedio: 7.5&quot;]]"><div class="ventana in" style="flex:1.5"><header>main.dart</header><pre class="dart" style="font-size:22px;line-height:1.5;padding:20px 12px">void main() {
+  var notas = [8, 7, 9, 6];
+  var suma = 0;
+  for (var n in notas) {
+    suma += n;
+  }
+  var promedio = suma / notas.length;
+  print('Promedio: $promedio');
+}</pre></div><div class="in" style="--d:2"><ul class="memoria"><li data-v="notas"><b>notas</b><span>–</span></li><li data-v="n"><b>n</b><span>–</span></li><li data-v="suma"><b>suma</b><span>–</span></li><li data-v="promedio"><b>promedio</b><span>–</span></li><li class="salida"><small>Console</small><span></span></li></ul><button type="button" class="accion">Siguiente paso</button></div></div>
+  <div class="notes"><p>(6 min) Avanza solo la primera vez. Con el botón pasa a modo manual: detenerse en cada vuelta y preguntar cuánto vale suma antes de mostrarlo. La variable que cambia se resalta. Al terminar el for, n deja de existir. Para usarlo después: leer, predecir, ejecutar, comparar.</p></div>
+</section>
+
+<section class="step hoja" id="punto">
+  <h2>Si ves un punto al inicio, no es un error</h2>
+  <div class="cuerpo"><div class="ventana in"><header>main.dart</header><pre class="dart" style="font-size:24px">enum Estado { pendiente, enCurso, listo }
+
+void main() {
+  Estado antes = Estado.listo;
+  Estado ahora = .listo;
+  print(antes == ahora);  // true
+}</pre></div></div>
+  <p class="remate in" style="--d:3">Dart ya sabe que es un Estado, así que no hace falta repetirlo</p>
+  <div class="notes"><p>(3 min) Aparece en el ejemplo inicial de DartPad, por ejemplo en themeMode: .system. Es la forma abreviada de escribir ThemeMode.system. Ambas valen; al empezar conviene la larga, que se entiende sola.</p></div>
+</section>
+
+<section class="step hoja" id="errores">
+  <h2>Un error te dice tres cosas</h2>
+  <div class="cuerpo"><div class="ventana chica in" style="flex:2.1"><header>Console</header><pre data-teclea="terminal" style="font-size:18px;line-height:1.6">main.dart:3:15: Error: The method
+'toUperCase' isn't defined
+for the type 'String'.
+  print(frase.toUperCase());
+              ^^^^^^^^^^
+Try correcting the name to the name
+of an existing method.</pre></div><ul class="lista sigue"><li><b>Dónde</b>línea 3, columna 15</li><li><b>Qué pasó</b>ese método no existe</li><li><b>Qué probar</b>corregir el nombre: <code style="font-size:22px">toUpperCase</code></li></ul></div>
+  <div class="notes"><p>(4 min) Mensaje real de Dart, abreviado. Falta una p en toUpperCase. Pedir que lo escriban mal a propósito en DartPad: el aviso aparece en Problems antes de ejecutar. Leer siempre el primer error; los siguientes suelen ser consecuencia.</p></div>
+</section>
+
+<section class="step hoja" id="caza">
+  <h2>Caza el error</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>main.dart</header><pre class="dart" data-caza="2" style="font-size:27px;padding:18px 12px">void main() {
+  String curso = 'Programación IV';
+  int horas = '24';
+  print('$curso: $horas horas');
+}</pre></div></div>
+  <p class="remate pista"><code>'24'</code> entre comillas es texto, no un número. Se corrige así: <code>int horas = 24;</code></p>
+  <div class="notes"><p>(3 min) Dejar que voten en el chat antes de hacer clic. La respuesta es la línea 3: un String no puede guardarse en un int. Dart lo detecta antes de ejecutar: eso es el tipado seguro de la sesión 2.</p></div>
+</section>
+
+<section class="step hoja" id="flutter-pad">
+  <h2>Práctica 2: Flutter en DartPad</h2>
+  <div class="cuerpo" data-recarga><div class="in" style="flex:2"><div class="ventana"><header>main.dart</header><pre style="font-size:24px">appBar: AppBar(
+  title: Text(<span class="s">'<span data-titulo>Hola Ecotec</span>'</span>),
+  backgroundColor: Colors.<span class="k" data-color>blue</span>,
+),</pre></div><p style="margin-top:30px;display:flex;align-items:center;gap:20px"><kbd>Run</kbd><span class="remate">cambia el título, el color y mira la vista previa</span></p></div>
+  <div class="tel recargable in" style="--d:2"><header>Hola Ecotec</header><main><b>¡Mi primera app!</b>Programación IV</main></div></div>
+  <div class="notes"><p>(10 min) Partir del ejemplo que DartPad muestra al abrir o pegar la versión mínima de la sesión 2. Cada estudiante cambia el título, el color y un texto del cuerpo. La primera ejecución puede tardar mientras descarga los paquetes.</p></div>
+</section>
+
+<section class="step plena modulo" id="nuevo">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Lo nuevo en Flutter 3.50</h2><p class="in" style="--d:2">La versión estable más reciente</p>
+  <div class="notes"><p>Transición. Antes de clase, revisar si ya salió otra versión en docs.flutter.dev/release/whats-new.</p></div>
+</section>
+
+<section class="step impacto" id="version">
+  <p class="epoca in">11 de noviembre de 2026</p><h2 class="in" style="--d:1;margin-bottom:40px">Flutter 3.50 y Dart 3.14</h2><ul class="trio"><li class="in" style="--d:2"><b>+<span data-cuenta="1200">1.200</span></b>cambios en el código</li><li class="in" style="--d:3"><b data-cuenta="188">188</b>personas contribuyeron</li><li class="in" style="--d:4"><b>+<span data-cuenta="1000000">1.000.000</span></b>de apps Flutter en Google Play</li></ul><p class="texto in" style="--d:6;font-size:24px">Última corrección: 3.50.3, del 10 de diciembre</p>
+  <div class="notes"><p>(2 min) De esas 188 personas, 69 contribuían por primera vez: es código abierto y cualquiera puede participar. Explicar el número: 3.50 trae novedades; 3.50.1, .2 y .3 son correcciones.</p></div>
+</section>
+
+<section class="step hoja" id="dartpad-nuevo">
+  <h2>DartPad se rehízo por completo</h2><p class="sub">Versión beta, presentada junto con Dart 3.14</p><div class="cuerpo"><ul class="columnas in"><li><b>En tu navegador</b><span>El código se analiza y compila ahí mismo, sin esperar a un servidor</span></li><li><b>Más paquetes</b><span>Puedes traer librerías de pub.dev</span></li><li><b>Varios archivos</b><span>Para ordenar el código como en una app real</span></li></ul></div>
+  <div class="notes"><p>(2 min) Antes solo aceptaba una lista corta de paquetes y un archivo. El compilador, el analizador y el gestor de paquetes se convirtieron a WebAssembly para correr en el navegador. Al ser beta, puede fallar: tener VS Code como plan B.</p></div>
+</section>
+
+<section class="step hoja" id="material">
+  <h2>Cambia la primera línea de tus apps</h2>
+  <div class="cuerpo" style="flex-direction:column;align-items:stretch;justify-content:center;gap:20px"><div class="ventana in" style="flex:none"><header>Antes (obsoleto)</header><pre class="dart" style="font-size:25px;text-decoration:line-through">import 'package:flutter/material.dart';</pre></div>
+  <div class="ventana" style="flex:none"><header>Ahora</header><pre class="dart" data-teclea style="font-size:25px">import 'package:material_ui/material_ui.dart';</pre></div></div>
+  <p class="remate sigue">Actualiza un proyecto con <code style="font-size:21px">dart fix --apply --code=migrate_design_widgets</code></p>
+  <div class="notes"><p>(4 min) Es el cambio que más verán. Material (estilo Google) y Cupertino (estilo Apple) salieron de Flutter y ahora son paquetes aparte, material_ui y cupertino_ui. El import viejo todavía funciona, pero muestra un aviso. Casi todos los tutoriales de internet usan el antiguo.</p></div>
+</section>
+
+<section class="step hoja" id="tactil">
+  <h2>Responde antes al dedo en iPhone</h2>
+  <div class="cuerpo"><div><p class="sub">Antes</p><div class="carril"><i class="dedo"></i><i class="punto tarde"></i></div><p class="sub">Ahora</p><div class="carril"><i class="dedo"></i><i class="punto pronto"></i></div></div></div>
+  <p class="remate in" style="--d:3">Un cuadro menos de espera: 16 ms en pantallas de 60 Hz y 8 ms en las de 120 Hz</p>
+  <div class="notes"><p>(2 min) El círculo naranja es el dedo y el azul es la app que lo sigue. La diferencia está exagerada para que se note. Lo aportó Matej Knopp, un miembro de la comunidad.</p></div>
+</section>
+
+<section class="step hoja" id="web">
+  <h2>Web más rápida en Safari y Firefox</h2><p class="sub">Cuadros por segundo en pruebas con muchos widgets</p>
+  <div class="cuerpo"><ul class="rendir"><li>JavaScript<i style="width:48%"></i></li><li class="doble">WebAssembly: más del doble<i style="width:100%"></i></li></ul></div>
+  <p class="remate in" style="--d:6">Por ahora hay que activarlo; en Chrome y Edge ya viene por defecto</p>
+  <div class="notes"><p>(2 min) WebAssembly es un formato que el navegador ejecuta más rápido que JavaScript en tareas pesadas. Se compila con flutter build web --wasm. El gráfico es ilustrativo: Google informa más de 2 veces, sin una cifra exacta. Requiere Safari 26.2 o Firefox 147 en adelante.</p></div>
+</section>
+
+<section class="step hoja" id="para-ti">
+  <h2>¿Qué cambia para ti?</h2><div class="cuerpo"><ul class="columnas in"><li><b>Actualiza</b><span><code style="font-size:21px">flutter upgrade</code></span><span>Así todos usamos la misma versión</span></li><li><b>Revisa el import</b><span>Usa <code style="font-size:21px">material_ui</code> en código nuevo</span></li><li><b>¿Mac con Intel?</b><span>Aún funciona, pero Flutter dejará de admitirlo más adelante</span></li></ul></div>
+  <div class="notes"><p>(3 min) También mejoró la conexión directa con código nativo de Android y iOS (FFIgen y JNIgen); es un tema avanzado que no usaremos todavía. Comprobar la versión con flutter --version.</p></div>
+</section>
+
+<section class="step hoja" id="reto">
+  <h2>Reto en DartPad</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in"><div>Guarda cinco notas en una lista<small>con números de 0 a 10</small></div></li><li class="in" style="--d:1"><div>Calcula e imprime el promedio<small>sin copiar: predice antes de ejecutar</small></div></li><li class="in" style="--d:2"><div>Provoca un error y explícalo<small>dónde, qué pasó y qué probar</small></div></li></ol><button type="button" class="cronometro" data-cronometro="600"><span>10:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(10 min) Entregar captura del código, de la salida y la explicación del error con sus palabras. Extra para quien termine: imprimir la nota más alta.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2><div class="cuerpo"><ol class="preguntas"><li class="in">¿Cuándo usas DartPad y cuándo VS Code?</li><li class="in" style="--d:2">¿Qué tres cosas te dice un error?</li><li class="in" style="--d:4">¿Qué import usan las apps nuevas?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) DartPad para probar ideas; VS Code para el proyecto. 2) Dónde está, qué pasó y qué probar. 3) package:material_ui/material_ui.dart.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2><div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:26px"><a href="https://dartpad.dev" target="_blank" rel="noopener">DartPad</a></li><li style="font-size:26px"><a href="https://dart.dev/tools/dartpad" target="_blank" rel="noopener">Guía oficial de DartPad</a></li><li style="font-size:26px"><a href="https://flutter.dev/blog/whats-new-in-flutter-3-50" target="_blank" rel="noopener">Novedades de Flutter 3.50</a></li><li style="font-size:26px"><a href="https://dart.dev/blog/announcing-dart-3-14" target="_blank" rel="noopener">Anuncio de Dart 3.14</a></li><li style="font-size:26px"><a href="https://docs.flutter.dev/release/whats-new" target="_blank" rel="noopener">Todas las novedades de Flutter</a></li><li style="font-size:26px"><a href="https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui" target="_blank" rel="noopener">Guía para cambiar a material_ui</a></li><li style="font-size:26px"><a href="https://pub.dev/packages/material_ui" target="_blank" rel="noopener">Paquete material_ui</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+  
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../compartido/vendor/impress.js"></script>
+<script src="../compartido/recorrido.js"></script>
+</body>
+</html>
