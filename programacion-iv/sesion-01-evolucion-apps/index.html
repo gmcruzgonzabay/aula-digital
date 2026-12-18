@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 1: La evolución de las apps · Programación IV</title>
+<meta name="description" content="Programación IV, Universidad Ecotec. De las primeras tiendas a Flutter.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../compartido/tema.css">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 1</p>
+  <h1>La evolución de las apps</h1>
+  <p class="materia">Programación IV · Desarrollo de apps multiplataforma</p>
+  <div class="notes"><p>(1 min) Presentar el tema: antes de programar apps conviene saber de dónde salieron. La idea que une toda la clase: crear apps nunca fue lo más difícil; lo difícil era hacerlas llegar a la gente.</p></div>
+</section>
+
+<section class="step impacto" id="cuantas">
+  <h2 class="in">¿Cuántas apps tienes<br>en tu celular?</h2><p class="texto in" style="--d:4">¿Y cuántas abriste hoy?</p>
+  <div class="notes"><p>(2 min) Pedir que lo revisen y lo escriban en el chat. En Android: Ajustes, Aplicaciones. En iPhone: Ajustes, General, Información. Comentar la diferencia entre instaladas y usadas.</p></div>
+</section>
+
+<section class="step impacto" id="recorrido">
+  <div class="fila"><div class="in"><p class="cifra">+<span data-cuenta="30">30</span></p><p class="texto">años de apps en el bolsillo</p><ul class="etiquetas"><li>Teléfonos</li><li>Tiendas</li><li>Herramientas</li></ul></div><div class="escena in" style="--d:2;flex:1.35"><div class="anillo"><ul class="giro" style="--n:10"><li style="--i:0"><b>1994</b>IBM Simon</li><li style="--i:1"><b>1996</b>Palm Pilot</li><li style="--i:2"><b>1997</b>Snake</li><li style="--i:3"><b>1999</b>i-mode</li><li style="--i:4"><b>2003</b>Handango InHand</li><li style="--i:5"><b>2007</b>iPhone</li><li style="--i:6"><b>2008</b>App Store</li><li style="--i:7"><b>2008</b>Android Market</li><li style="--i:8"><b>2015</b>React Native</li><li style="--i:9"><b>2018</b>Flutter 1.0</li></ul></div></div></div>
+  <div class="notes"><p>(1 min) Vista rápida de lo que viene, desde el IBM Simon de 1994. Preguntar cuáles reconocen. No explicar todavía: cada tarjeta tiene su momento.</p></div>
+</section>
+
+<section class="step plena modulo" id="antes">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Antes de las tiendas</h2><p class="in" style="--d:2">Comprar en línea y llevar programas en la mano</p>
+  <div class="notes"><p>Transición. Dos historias que avanzan por separado en los años 90: vender por internet y llevar software en el bolsillo.</p></div>
+</section>
+
+<section class="step impacto" id="netmarket">
+  <p class="epoca in">11 de agosto de 1994</p><h2 class="in" style="--d:1">La primera compra segura en línea fue un CD de Sting</h2><p class="texto in" style="--d:3">NetMarket lo vendió por US$ 12,48 más envío, con tarjeta y datos cifrados</p>
+  <div class="notes"><p>(2 min) NetMarket vendió “Ten Summoner’s Tales”. El New York Times la describió como, aparentemente, la primera venta minorista en internet con cifrado potente de fácil acceso. Aclarar que el título de “primera” se discute: Internet Shopping Network dice haber vendido antes ese mismo año. Amazon abrió su tienda en 1995. Por qué importa: sin pago en línea confiable no habría tienda de apps.</p></div>
+</section>
+
+<section class="step hoja" id="simon">
+  <h2>IBM Simon: el primer smartphone</h2><p class="sub">Salió a la venta en agosto de 1994</p><div class="cuerpo"><ul class="columnas in"><li><b>Pantalla táctil</b><span>de 4,5 pulgadas, con lápiz</span></li><li><b>Ya traía apps</b><span>calendario, notas, calculadora, fax</span></li><li><b>~50.000 vendidos</b><span>en unos seis meses</span></li></ul></div>
+  <div class="notes"><p>(1 min) Costaba alrededor de 899 dólares, aunque las fuentes varían. Se podían agregar programas con tarjetas físicas PCMCIA. Se retiró en febrero de 1995. Pregunta: ¿por qué creen que no triunfó? Precio, tamaño y batería de cerca de una hora.</p></div>
+</section>
+
+<section class="step hoja" id="palm">
+  <h2>Palm Pilot: la agenda que aceptaba programas</h2><p class="sub">Marzo de 1996</p><div class="cuerpo"><ol class="linea"><li class="in" style="--d:0"><b>Buscar</b>en la web, desde la computadora</li><li class="in" style="--d:1"><b>Descargar</b>el programa a la PC</li><li class="in" style="--d:2"><b>Sincronizar</b>con la base conectada</li><li class="in" style="--d:3"><b>Usar</b>el programa en la mano</li></ol></div>
+  <div class="notes"><p>(1 min) Palm abrió su plataforma y miles de desarrolladores crearon programas para ella. La instalación pasaba por la computadora con HotSync. Ya existía una comunidad de creadores, pero el camino hasta el usuario era largo.</p></div>
+</section>
+
+<section class="step impacto" id="snake">
+  <div class="fila"><div><p class="epoca in">1997</p><h2 class="in" style="--d:1">Snake</h2><p class="texto in" style="--d:2">Venía instalado en el Nokia 6110. No se descargaba: si querías otro juego, cambiabas de teléfono.</p></div><div class="nokia in" style="--d:3"><canvas data-snake width="480" height="288" role="img" aria-label="Demostración del juego Snake"></canvas></div></div>
+  <div class="notes"><p>(2 min) La pantalla juega sola. Snake lo programó Taneli Armanto en Nokia. Pregunta: ¿quién lo jugó, o a quién se lo vio en casa? Punto clave: el fabricante decidía qué apps tenías.</p></div>
+</section>
+
+<section class="step hoja" id="instalar">
+  <h2>Instalar una app a inicios de los 2000</h2><div class="cuerpo"><ol class="pasos"><li class="in">Saber el modelo exacto de tu teléfono</li><li class="in" style="--d:1">Encontrar una web con la versión correcta</li><li class="in" style="--d:2">Pagar con tarjeta o por mensaje de texto</li><li class="in" style="--d:3">Pasarla por cable o descargarla con datos caros</li><li class="in" style="--d:4">Confiar en que funcionara</li></ol></div>
+  <div class="notes"><p>(2 min) Comparar con hoy: un toque y listo. Muchas de esas apps eran Java (J2ME), que prometía funcionar en muchos teléfonos, pero cada modelo tenía pantalla y teclas distintas. Pedir que cuenten los pasos que hoy ya no existen.</p></div>
+</section>
+
+<section class="step plena modulo" id="tiendas">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Las primeras tiendas</h2><p class="in" style="--d:2">Existieron mucho antes que la de Apple</p>
+  <div class="notes"><p>Transición. Pregunta: ¿quién inventó la tienda de apps? Casi todos dirán Apple.</p></div>
+</section>
+
+<section class="step hoja" id="appwrapper">
+  <h2>Electronic AppWrapper: la pionera</h2><p class="sub">Para computadoras NeXT, la empresa que fundó Steve Jobs</p><div class="cuerpo"><ol class="linea"><li class="in" style="--d:0"><b>1991</b>Nace como catálogo impreso de software</li><li class="in" style="--d:1"><b>Después</b>Se reparte en CD-ROM y se vuelve digital</li><li class="in" style="--d:2"><b>Catálogo</b>Unos 250 títulos, casi todos apps</li></ol></div>
+  <div class="notes"><p>(2 min) La creó la empresa Paget Press. Su programador, Jesse Tayler, cuenta que se la mostró a Steve Jobs en persona. Es su testimonio y las fuentes no coinciden en el año, así que presentarlo como relato. Se considera la primera tienda de apps, pero para computadoras de escritorio, no para teléfonos.</p></div>
+</section>
+
+<section class="step hoja" id="handango">
+  <h2>Las tiendas llegan al teléfono</h2><div class="cuerpo"><ul class="columnas in"><li><b>i-mode</b><span>Japón, 1999</span><span>Contenido y juegos por la red del operador NTT DoCoMo</span></li><li><b>Handango</b><span>Estados Unidos, 1999</span><span>Web para comprar apps de varias marcas</span></li><li><b>InHand</b><span>Septiembre de 2003</span><span>La tienda de Handango, ya dentro del teléfono</span></li></ul></div>
+  <div class="notes"><p>(2 min) InHand se estrenó con Sony Ericsson y después llegó a Windows Mobile, Palm, BlackBerry y Symbian. Buscar, pagar e instalar sin computadora: la misma idea que la App Store, casi cinco años antes.</p></div>
+</section>
+
+<section class="step impacto" id="debate">
+  <p class="epoca in">Debate, 3 minutos</p><h2 class="in" style="--d:1">Si la idea ya existía, ¿por qué no despegó?</h2><ul class="etiquetas in" style="--d:5"><li>Operadores</li><li>Muchos modelos</li><li>Internet caro</li><li>Pagos difíciles</li></ul>
+  <div class="notes"><p>(3 min) Dejar que opinen antes de comentar las pistas. Ideas para cerrar: el operador controlaba qué se vendía, cada teléfono necesitaba su versión, los datos eran caros y lentos, y pagar era incómodo. Faltaba alguien que controlara teléfono, sistema, tienda y cobro a la vez.</p></div>
+</section>
+
+<section class="step plena modulo" id="apple">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Llega Apple</h2><p class="in" style="--d:2">Del “no habrá apps” a 10 millones de descargas</p>
+  <div class="notes"><p>Transición. Adelantar la sorpresa: el primer iPhone no tenía tienda.</p></div>
+</section>
+
+<section class="step impacto" id="iphone">
+  <p class="epoca in">2007</p><h2 class="in" style="--d:1">El primer iPhone<br>no tenía App Store</h2><p class="texto in" style="--d:3">Solo traía las apps de Apple. Para los demás, la propuesta eran páginas web en Safari.</p>
+  <div class="notes"><p>(2 min) Presentado el 9 de enero y a la venta el 29 de junio de 2007. El 11 de junio, Jobs llamó “sweet solution” (solución dulce) a hacer apps web. A los desarrolladores no les gustó: si eran tan buenas, ¿por qué Apple no las usaba en sus propias apps?</p></div>
+</section>
+
+<section class="step hoja" id="giro-apple">
+  <h2>Trece meses que cambiaron todo</h2><div class="cuerpo"><ol class="linea"><li class="in" style="--d:0"><b>Jun 2007</b>Apple propone apps web</li><li class="in" style="--d:1"><b>Oct 2007</b>Jobs anuncia por carta que habrá apps nativas</li><li class="in" style="--d:2"><b>Mar 2008</b>Sale el SDK para desarrolladores</li><li class="in" style="--d:3"><b>Jul 2008</b>Abre la App Store</li></ol></div>
+  <div class="notes"><p>(3 min) Fechas exactas: 11 de junio de 2007, 17 de octubre de 2007, 6 de marzo de 2008 y 10 de julio de 2008. Mientras tanto, la comunidad ya instalaba apps no autorizadas con jailbreak. Lección para quien desarrolla: hasta Apple cambió de plan al escuchar a su comunidad. Explicar qué es un SDK: las herramientas para crear apps de una plataforma.</p></div>
+</section>
+
+<section class="step impacto" id="diez-millones">
+  <p class="cifra in" data-cuenta="10000000">10.000.000</p><p class="texto in" style="--d:2">de descargas en el primer fin de semana de la App Store</p><ul class="etiquetas in" style="--d:4"><li>Abrió el 10 de julio de 2008</li><li>500 apps</li><li>Una de cada cuatro, gratis</li></ul>
+  <div class="notes"><p>(1 min) Dato del comunicado de Apple del 14 de julio de 2008. Comparar: 500 apps al abrir frente a las cientos de miles que llegaron en pocos años.</p></div>
+</section>
+
+<section class="step hoja" id="setenta">
+  <h2>El trato: 70 / 30</h2><p class="sub">Reparto de cada venta en la App Store de 2008</p><div class="cuerpo"><ul class="barra"><li class="in" style="flex:70"><b>70 %</b>para quien crea la app</li><li class="in" style="--d:2;flex:30"><b>30 %</b>para Apple</li></ul></div><p class="remate in" style="--d:4">Apple ponía la tienda, el cobro y la distribución mundial</p>
+  <div class="notes"><p>(2 min) Ejercicio rápido: si una app cuesta 1 dólar y se venden 10.000, ¿cuánto recibe quien la creó? Respuesta: 7.000 dólares antes de impuestos. Una sola persona podía vender al mundo desde su casa. Esa misma comisión será motivo de juicios años después.</p></div>
+</section>
+
+<section class="step impacto" id="frase">
+  <h2 class="in" style="font-size:96px">“There’s an app<br>for that”</h2><p class="texto in" style="--d:3">“Hay una app para eso”: el lema de Apple en 2009, que después registró como marca</p>
+  <div class="notes"><p>(1 min) Fue campaña publicitaria; la marca se aprobó en octubre de 2010. Significado cultural: la app pasa de ser un extra a ser la primera respuesta a cualquier problema.</p></div>
+</section>
+
+<section class="step plena modulo" id="despues">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Después de Apple</h2><p class="in" style="--d:2">Dos tiendas, dos lenguajes y un nuevo problema</p>
+  <div class="notes"><p>Transición hacia el motivo del curso.</p></div>
+</section>
+
+<section class="step hoja" id="android">
+  <h2>Android abre su propia tienda</h2><div class="cuerpo"><ol class="linea"><li class="in" style="--d:0"><b>Oct 2008</b>Android Market, con el teléfono T-Mobile G1</li><li class="in" style="--d:1"><b>2009</b>Llegan las apps de pago</li><li class="in" style="--d:2"><b>Mar 2012</b>Se convierte en Google Play, con 450.000 apps</li></ol></div>
+  <div class="notes"><p>(2 min) Android Market abrió el 22 de octubre de 2008 con unas pocas decenas de apps gratuitas; el número exacto varía según la fuente. El 6 de marzo de 2012 Google unió apps, música y libros bajo el nombre Google Play.</p></div>
+</section>
+
+<section class="step hoja" id="dos-mundos">
+  <h2>La misma app, escrita dos veces</h2><div class="cuerpo"><ul class="columnas in"><li><b>iOS</b><span>Objective-C y, desde 2014, Swift</span><span>Se publica en App Store</span></li><li><b>Android</b><span>Java y, desde 2017, Kotlin</span><span>Se publica en Google Play</span></li></ul></div><p class="remate in" style="--d:3">Dos equipos, dos presupuestos y errores distintos</p>
+  <div class="notes"><p>(2 min) Preguntar: si tuvieran una empresa pequeña, ¿en cuál lanzarían primero? Swift se presentó en 2014 y Google dio soporte oficial a Kotlin en 2017. Este problema abre la puerta a las herramientas multiplataforma.</p></div>
+</section>
+
+<section class="step hoja" id="un-codigo">
+  <h2>La búsqueda de un solo código</h2><div class="cuerpo"><ol class="linea"><li class="in" style="--d:0"><b>2009</b>PhoneGap: páginas web empaquetadas como app</li><li class="in" style="--d:1"><b>2015</b>React Native: JavaScript con componentes nativos</li><li class="in" style="--d:2"><b>2018</b>Flutter 1.0: Dart con interfaz propia</li></ol></div>
+  <div class="notes"><p>(2 min) PhoneGap dio origen a Apache Cordova. React Native nació en Facebook. Flutter 1.0 se anunció el 4 de diciembre de 2018 en Londres. Conexión con el curso: usaremos Flutter para escribir una vez y publicar en varias plataformas.</p></div>
+</section>
+
+<section class="step impacto" id="hoy">
+  <h2 class="in" style="margin-bottom:44px">Las apps en 2025</h2><ul class="trio"><li class="in" style="--d:1"><b>150 mil</b>millones de descargas, aproximadamente</li><li class="in" style="--d:2"><b>167 mil</b>millones de dólares en compras dentro de apps</li><li class="in" style="--d:3"><b>5,3</b>billones de horas de uso</li></ul><p class="texto in" style="--d:5;font-size:24px">Estimaciones de Sensor Tower para iOS y Google Play</p>
+  <div class="notes"><p>(2 min) Son estimaciones y cambian según quién mide: Appfigures calcula 106.900 millones de descargas para el mismo año. En español, “5,3 billones” son 5,3 millones de millones. Volver a la imagen inicial: de 50.000 teléfonos Simon a esto.</p></div>
+</section>
+
+<section class="step hoja" id="reglas">
+  <h2>Las reglas de la tienda se discuten</h2><div class="cuerpo"><ul class="columnas in"><li><b>Unión Europea, 2024</b><span>Obliga a Apple a permitir otras tiendas en el iPhone</span></li><li><b>Estados Unidos, 2025</b><span>Los tribunales revisan qué puede cobrar Apple por pagos hechos fuera de la app</span></li></ul></div>
+  <div class="notes"><p>(1 min) En Europa el cambio llegó con iOS 17.4 en marzo de 2024, por la Ley de Mercados Digitales. En Estados Unidos es el caso Epic Games contra Apple: en abril de 2025 una jueza prohibió la comisión sobre compras externas y en diciembre una corte de apelación suavizó esa prohibición. El caso puede haber cambiado: revisar noticias antes de clase.</p></div>
+</section>
+
+<section class="step impacto" id="actividad">
+  <p class="epoca in">Actividad en parejas, 4 minutos</p><h2 class="in" style="--d:1">Elige una app de hoy.<br>¿Por qué no podía existir en 2007?</h2><ul class="etiquetas in" style="--d:3"><li>GPS</li><li>Cámara</li><li>Internet móvil</li><li>Pagos</li><li>Tienda</li></ul>
+  <div class="notes"><p>(4 min) Dos minutos para pensar y dos para compartir. Ejemplo: una app de taxis necesita GPS en ambos teléfonos, internet móvil, pago integrado y una tienda para llegar a conductores y pasajeros. Cierre: las apps nuevas aparecen cuando se juntan varias tecnologías.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2><div class="cuerpo"><ol class="preguntas"><li class="in">¿Apple inventó la tienda de apps?</li><li class="in" style="--d:2">¿Qué proponía Apple antes de la App Store?</li><li class="in" style="--d:4">¿Qué problema resuelve Flutter?</li></ol></div>
+  <div class="notes"><p>(2 min) Respuestas: 1) No. Electronic AppWrapper y Handango existieron antes; Apple unió teléfono, tienda y cobro. 2) Apps web en Safari. 3) Escribir la misma app varias veces, una por plataforma.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  
+  <div class="notes"><p>(1 min) Vista general del recorrido. Resumir en una frase: primero faltaba el teléfono, después la tienda y ahora buscamos escribir el código una sola vez.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2><div class="cuerpo"><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/NetMarket" target="_blank" rel="noopener">NetMarket y la primera compra</a></li><li><a href="https://time.com/3137005/first-smartphone-ibm-simon" target="_blank" rel="noopener">IBM Simon (Time)</a></li><li><a href="https://www.computerhistory.org/revolution/story/321" target="_blank" rel="noopener">Palm Pilot (Computer History Museum)</a></li><li><a href="https://en.wikipedia.org/wiki/History_of_mobile_games" target="_blank" rel="noopener">Historia de los juegos móviles</a></li><li><a href="https://www.gsmarena.com/counterclockwise_the_first_app_store-news-32061.php" target="_blank" rel="noopener">La primera tienda de apps (GSMArena)</a></li><li><a href="https://appstorey.com/2016/04/11/jesse-tayler-talks-appstore-and-nextstep-with-appstorey/" target="_blank" rel="noopener">Jesse Tayler sobre AppWrapper</a></li><li><a href="https://en.wikipedia.org/wiki/Handango" target="_blank" rel="noopener">Handango</a></li><li><a href="https://www.macstories.net/stories/before-the-app-store-the-sweet-solution-of-web-apps-and-developers-relentless-passion/" target="_blank" rel="noopener">Antes de la App Store (MacStories)</a></li><li><a href="https://www.apple.com/newsroom/2008/07/14iPhone-App-Store-Downloads-Top-10-Million-in-First-Weekend/" target="_blank" rel="noopener">Comunicado de Apple, julio de 2008</a></li><li><a href="https://www.macrumors.com/2018/07/10/happy-10th-anniversary-app-store" target="_blank" rel="noopener">Diez años de App Store (MacRumors)</a></li><li><a href="https://www.macrumors.com/2010/10/11/apples-trademark-for-theres-an-app-for-that-approved" target="_blank" rel="noopener">Marca “There’s an app for that”</a></li><li><a href="https://www.androidauthority.com/android-market-google-play-history-754989/" target="_blank" rel="noopener">Android Market y Google Play</a></li><li><a href="https://developers.googleblog.com/en/flutter-10-googles-portable-ui-toolkit/" target="_blank" rel="noopener">Flutter 1.0 (Google)</a></li><li><a href="https://sensortower.com/blog/state-of-mobile-2026" target="_blank" rel="noopener">State of Mobile 2026 (Sensor Tower)</a></li><li><a href="https://techcrunch.com/2026/01/14/app-downloads-declined-again-in-2025-but-consumer-spending-soared-to-nearly-156b" target="_blank" rel="noopener">Descargas de 2025 (TechCrunch)</a></li><li><a href="https://www.apple.com/newsroom/2024/01/apple-announces-changes-to-ios-safari-and-the-app-store-in-the-european-union/" target="_blank" rel="noopener">Cambios de Apple en la UE</a></li><li><a href="https://9to5mac.com/2025/12/11/apple-defeats-ban-on-charging-commission-on-linked-out-purchases-from-ios-apps/" target="_blank" rel="noopener">Apple y Epic, diciembre de 2025</a></li></ul></div>
+  <div class="notes"><p>Para quien quiera profundizar. No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../compartido/vendor/impress.js"></script>
+<script src="../compartido/recorrido.js"></script>
+</body>
+</html>

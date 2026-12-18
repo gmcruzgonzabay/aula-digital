@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 2: Introducción a Flutter y Dart · Programación IV</title>
+<meta name="description" content="Programación IV, Universidad Ecotec. Desarrollo de apps multiplataforma.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../compartido/tema.css">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 2</p>
+  <h1>Introducción a<br>Flutter y Dart</h1>
+  <p class="materia">Programación IV · Desarrollo de apps multiplataforma</p>
+  <div class="notes"><p>(1 min) Conectar con la sesión 1: vimos por qué se buscó escribir una app una sola vez. Hoy usamos la herramienta que eligió el curso. Mensaje clave: al final cada estudiante tendrá su primera app de Flutter corriendo.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Agenda de hoy</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:10"><i>10'</i><span>¿Qué es Flutter?</span></li><li style="--m:15"><i>15'</i><span>Dart en 15 min</span></li><li style="--m:15"><i>15'</i><span>Preparar entorno</span></li><li style="--m:30"><i>30'</i><span>Primera app y reto</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: tu primera app corriendo hoy</p>
+  <div class="notes"><p>(1 min) Son unos 75 minutos. Los 15 restantes de la sesión quedan de margen para problemas de instalación. Si la descarga del SDK demora, practicar Dart en DartPad mientras tanto.</p></div>
+</section>
+
+<section class="step plena modulo" id="flutter"><span class="numero" aria-hidden="true">1</span>
+  <h2 class="in">¿Qué es Flutter?</h2><p class="in" style="--d:2">Un framework para crear apps desde un solo código</p>
+  <div class="notes"><p>Transición. Recordar el problema de la sesión 1: la misma app escrita dos veces.</p></div>
+</section>
+
+<section class="step hoja" id="seis-plataformas">
+  <h2>Flutter: un código, seis plataformas</h2>
+  <div class="cuerpo"><div class="origen"><b>Dart</b>Tu código</div><ul class="seis"><li class="luz" style="--i:0">Android</li><li class="luz" style="--i:1">iOS</li><li class="luz" style="--i:2">Web</li><li class="luz" style="--i:3">Windows</li><li class="luz" style="--i:4">macOS</li><li class="luz" style="--i:5">Linux</li></ul></div>
+  <div class="notes"><p>(3 min) Flutter es un framework de código abierto creado por Google para construir interfaces desde un único código base. Ese código, escrito en Dart, se compila para Android, iOS, web, Windows, macOS y Linux. Aclara: para compilar iOS/macOS se necesita una Mac; en el curso trabajaremos sobre todo Android y web, que funcionan en cualquier sistema.</p></div>
+</section>
+
+<section class="step hoja" id="por-dentro">
+  <h2>¿Cómo funciona por dentro?</h2>
+  <div class="cuerpo"><ol class="capas"><li class="in"><b>Tu app</b>Dart</li><li class="in" style="--d:1"><b>Framework</b>Material · Cupertino · Widgets</li><li class="in" style="--d:2"><b>Engine</b>Impeller / Skia · C++</li><li class="in" style="--d:3"><b>Embedder</b>Android · iOS · Web · Desktop</li></ol><canvas class="lienzo-pixeles" data-pixeles width="220" height="400" role="img" aria-label="Pantalla de una app que se pinta píxel por píxel"></canvas></div>
+  <p class="remate in" style="--d:5">Flutter dibuja cada píxel por su cuenta</p>
+  <div class="notes"><p>(3 min) Explica las capas de arriba hacia abajo: tu app en Dart usa el Framework (widgets de Material para estilo Android/Google y Cupertino para estilo iOS). Debajo está el Engine en C++, que usa el motor gráfico Impeller (o Skia) para dibujar. El Embedder conecta con cada sistema operativo. Idea clave: Flutter no usa los botones nativos del sistema; dibuja su propia interfaz, por eso se ve igual en todos lados y es muy fluido.</p></div>
+</section>
+
+<section class="step hoja" id="apps-reales">
+  <h2>Apps reales hechas con Flutter</h2>
+  <div class="cuerpo"><p class="gigante in" style="font-size:60px;flex:.8">La próxima<br>puede ser<br>la tuya</p><div class="escena in" style="--d:2;--r:290px;flex:1.35"><div class="anillo"><ul class="giro" style="--n:6"><li style="--i:0"><b style="font-size:33px">Google Pay</b>Pagos</li><li style="--i:1"><b style="font-size:33px">My BMW</b>Automotriz</li><li style="--i:2"><b style="font-size:33px">Nubank</b>Banca</li><li style="--i:3"><b style="font-size:33px">eBay Motors</b>Comercio</li><li style="--i:4"><b style="font-size:33px">Xianyu</b>Alibaba</li><li style="--i:5"><b style="font-size:33px">¿La tuya?</b>Proyecto final</li></ul></div></div></div>
+  <div class="notes"><p>(2 min) Ejemplos de apps conocidas que usan Flutter: Google Pay, la app My BMW, Nubank (uno de los bancos digitales más grandes de Latinoamérica), eBay Motors y Xianyu de Alibaba. Mensaje: no es una tecnología solo para prototipos; empresas grandes la usan en producción. La última tarjeta es una invitación: la próxima puede ser la app de su proyecto.</p></div>
+</section>
+
+<section class="step plena modulo" id="dart"><span class="numero" aria-hidden="true">2</span>
+  <h2 class="in">Dart, el lenguaje</h2><p class="in" style="--d:2">Tipado seguro, sin nulos sorpresa<br>y compila a nativo y web</p>
+  <div class="notes"><p>(2 min) Dart es un lenguaje creado por Google, con sintaxis parecida a Java, C# o JavaScript. Tipado seguro: detecta errores antes de ejecutar. Null safety: una variable no puede ser null salvo que lo indiquemos con ?. Compila al vuelo mientras desarrollamos (JIT, de ahí el hot reload) y a código nativo al publicar (AOT).</p></div>
+</section>
+
+<section class="step hoja" id="hola-mundo">
+  <h2>Hola mundo en Dart</h2>
+  <div class="cuerpo"><div class="ventana in"><header>hola.dart</header><pre class="dart" data-teclea style="font-size:32px">void main() {
+  print('¡Hola, Ecotec!');
+}</pre><header class="sigue">Consola</header><pre class="sigue" style="font-size:28px;padding:14px 28px">¡Hola, Ecotec!</pre></div></div>
+  <p class="remate in" style="--d:3">Todo programa empieza en <code>main()</code></p>
+  <div class="notes"><p>(2 min) Todo programa Dart arranca en la función main(). print() muestra texto en consola. Detalles: las cadenas pueden ir con comillas simples o dobles; cada instrucción termina en punto y coma; los bloques van entre llaves. Pregunta: ¿qué se parece a Java o JavaScript?</p></div>
+</section>
+
+<section class="step hoja compacta" id="variables">
+  <h2>Variables en un vistazo</h2>
+  <div class="cuerpo"><div class="ventana in"><header>variables.dart</header><pre class="dart" style="font-size:24px;line-height:1.38">void main() {
+  String curso = 'Programación IV';
+  int horas = 24;
+  double nota = 9.5;
+  bool aprobado = true;
+  var lenguaje = 'Dart';   // inferido
+  final anio = 2026;       // no cambia
+
+  print('$curso: $horas horas');
+}</pre></div></div>
+  <p class="remate">Detalle en la próxima sesión</p>
+  <div class="notes"><p>(3 min) Solo un vistazo: String para texto, int para enteros, double para decimales, bool para verdadero/falso. var deja que Dart infiera el tipo; final se asigna una sola vez. Muestra la interpolación: '$curso' inserta el valor de la variable dentro del texto. No profundizar: tipos, null safety y const se trabajan en la próxima sesión.</p></div>
+</section>
+
+<section class="step hoja" id="dartpad">
+  <h2>Pruébalo ya: DartPad</h2><p class="sub">Actividad · 5 min</p>
+  <div class="cuerpo"><div class="in"><p class="gigante" style="font-size:54px">Imprime tu nombre y tu carrera</p><p class="remate" style="margin-top:28px"><a href="https://dartpad.dev" target="_blank" rel="noopener" style="color:inherit">dartpad.dev</a></p><button type="button" class="cronometro" data-cronometro="300" style="font-size:54px;padding:18px 34px;margin-top:28px"><span>5:00</span><small style="margin-top:6px">Iniciar</small></button></div>
+  <div class="ventana chica in" style="--d:2"><header>DartPad</header><pre class="dart" style="font-size:20px;line-height:1.35">void main() {
+  for (var i = 1; i &lt;= 3; i++) {
+    print('Hola $i');
+  }
+}</pre><header>Console</header><pre style="font-size:20px;line-height:1.35">Hola 1
+Hola 2
+Hola 3</pre></div></div>
+  <div class="notes"><p>(5 min) Actividad: abrir dartpad.dev (no requiere instalar nada). Reto: declarar variables con su nombre, carrera y semestre, e imprimir una frase con interpolación, por ejemplo: 'Soy Ana, estudio Software, semestre 4'. Extra para los rápidos: un for que imprima del 1 al 5. Pide que peguen su resultado en el chat.</p></div>
+</section>
+
+<section class="step plena modulo" id="entorno"><span class="numero" aria-hidden="true">3</span>
+  <h2 class="in">Preparando el entorno</h2><p class="in" style="--d:2">Lo que necesitas instalado para crear apps</p>
+  <div class="notes"><p>Transición. Se necesitan el SDK de Flutter (incluye Dart), VS Code o Android Studio, un emulador o el celular, y Git. Se recomiendan 8 GB de RAM y unos 10 GB libres. Quien ya instaló puede ayudar a sus compañeros.</p></div>
+</section>
+
+<section class="step hoja" id="instalacion">
+  <h2>Instalación en 5 pasos</h2>
+  <div class="cuerpo"><ol class="pasos"><li class="in">Descargar el SDK</li><li class="in" style="--d:1">Agregar al PATH</li><li class="in" style="--d:2">Editor + extensión</li><li class="in" style="--d:3">Android SDK y emulador</li><li class="in" style="--d:4"><code>flutter doctor</code></li></ol></div>
+  <p class="remate">Guía oficial: <a href="https://docs.flutter.dev/get-started" target="_blank" rel="noopener" style="color:inherit">docs.flutter.dev/get-started</a></p>
+  <div class="notes"><p>(8 min, demo en pantalla) 1) Descargar el SDK desde docs.flutter.dev y descomprimirlo en una ruta sin espacios ni tildes (ej. C:\src\flutter). 2) Agregar la carpeta flutter\bin a la variable PATH. 3) Instalar VS Code y las extensiones Flutter y Dart. 4) Instalar Android Studio, el Android SDK y crear un emulador (AVD); aceptar licencias con 'flutter doctor --android-licenses'. 5) Ejecutar flutter doctor. En VS Code también existe el comando 'Flutter: New Project' que puede descargar el SDK por ti.</p></div>
+</section>
+
+<section class="step hoja" id="flutter-doctor">
+  <h2><code>flutter doctor</code>: tu chequeo médico</h2>
+  <div class="cuerpo"><div class="ventana chica in" style="flex:2.6"><header>Terminal</header><pre data-teclea="terminal">$ flutter doctor
+Doctor summary (to see all details, run flutter doctor -v):
+[✓] Flutter (Channel stable)
+[✓] Windows Version
+[✓] Android toolchain - develop for Android devices
+[✓] Chrome - develop for the web
+[✓] Visual Studio Code
+[!] Android Studio (not installed)
+[✓] Connected device (3 available)
+[✓] Network resources
+
+! Doctor found issues in 1 category.</pre></div>
+  <ul class="estado sigue"><li><i style="background:#23783f">✓</i>Listo</li><li><i style="background:#a35f00">!</i>Revisar</li><li><i style="background:#b3261e">✗</i>Falta instalar</li></ul></div>
+  <div class="notes"><p>(4 min) flutter doctor revisa la instalación y lista qué falta. Verde: listo. Signo de exclamación: hay algo por revisar, pero no siempre impide trabajar (por ejemplo, si no usas Android Studio). Rojo/X: falta algo necesario. Errores típicos: PATH mal configurado, licencias de Android sin aceptar ('flutter doctor --android-licenses') o falta de cmdline-tools. Pide que compartan captura de su resultado.</p></div>
+</section>
+
+<section class="step plena modulo" id="primera-app"><span class="numero" aria-hidden="true">4</span>
+  <h2 class="in">Tu primera app</h2><p class="in" style="--d:2">Crear, ejecutar y modificar en vivo</p>
+  <div class="notes"><p>Transición. Momento de escribir código Flutter real.</p></div>
+</section>
+
+<section class="step hoja" id="crear-proyecto">
+  <h2>Crear y ejecutar un proyecto</h2>
+  <div class="cuerpo"><div class="ventana chica ancha in"><header>Terminal</header><pre data-teclea="terminal">$ flutter create mi_primera_app
+Creating project mi_primera_app...
+All done!
+
+$ cd mi_primera_app
+$ flutter run
+Launching lib/main.dart on Chrome in debug mode...
+Flutter run key commands.
+r Hot reload.
+R Hot restart.
+q Quit.</pre></div><ul class="lista sigue"><li><b><code>flutter create</code></b>crea el proyecto</li><li><b><code>flutter run</code></b>lo ejecuta</li><li><b><code>r</code></b>hot reload</li></ul></div>
+  <div class="notes"><p>(4 min, demo) En terminal: 'flutter create mi_primera_app' (nombres en minúsculas y con guion bajo). Luego 'cd mi_primera_app' y 'flutter run'; si hay varios dispositivos, Flutter pregunta en cuál ejecutar (emulador, Chrome, Windows). En la terminal: r = hot reload, R = hot restart, q = salir. En VS Code se hace lo mismo con F5.</p></div>
+</section>
+
+<section class="step hoja" id="anatomia">
+  <h2>Anatomía del proyecto</h2>
+  <div class="cuerpo"><div class="arbol in"><pre>mi_primera_app/
+  android/
+  ios/
+  web/
+  <mark>lib/</mark>
+    <mark>main.dart</mark>
+  test/
+  <mark>pubspec.yaml</mark>
+  README.md</pre></div><ul class="lista in" style="--d:3"><li><b><code>lib/</code></b>tu código Dart</li><li><b><code>pubspec.yaml</code></b>dependencias y assets</li><li><b><code>android/ · ios/ · web/</code></b>proyectos por plataforma</li></ul></div>
+  <div class="notes"><p>(3 min) Recorre las carpetas: lib/ es donde escribiremos casi todo; main.dart es el punto de entrada. pubspec.yaml define el nombre del proyecto, la versión, los paquetes (dependencias) y los assets como imágenes y fuentes; ojo, es sensible a la indentación. android/, ios/, web/ contienen la configuración nativa de cada plataforma; por ahora no se tocan. test/ es para pruebas automáticas.</p></div>
+</section>
+
+<section class="step hoja" id="contador">
+  <h2>La app que viene por defecto</h2>
+  <div class="cuerpo"><div class="in"><p class="gigante" style="font-size:54px">Un contador: tocas + y el número sube</p><p class="sub" style="margin-top:24px">Ya usa estado, botones y texto</p></div>
+  <div class="tel in" data-contador style="--d:2"><header>Flutter Demo</header><main>You have pushed the button this many times:<output>0</output></main><button type="button" aria-label="Incrementar">+</button></div></div>
+  <div class="notes"><p>(2 min) Al ejecutar aparece la app de ejemplo: un contador. Cada toque en el botón + aumenta el número. Aunque es simple, ya tiene los conceptos clave: widgets, estado (el número que cambia) y eventos (el toque). La reemplazaremos por nuestra propia versión mínima en la siguiente diapositiva.</p></div>
+</section>
+
+<section class="step hoja compacta" id="main-dart">
+  <h2>Nuestra versión mínima de <code>main.dart</code></h2>
+  <div class="cuerpo"><div class="ventana chica in" style="flex:2.5"><header>lib/main.dart</header><pre class="dart" style="font-size:17.5px;line-height:1.3">import 'package:flutter/material.dart';
+
+void main() => runApp(const MiApp());
+
+class MiApp extends StatelessWidget {
+  const MiApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(title: const Text('Hola Ecotec')),
+        body: const Center(child: Text('¡Mi primera app!')),
+      ),
+    );
+  }
+}</pre></div><ul class="lista in" style="--d:3"><li><b><code>runApp</code></b>arranca la app</li><li><b><code>MaterialApp</code></b>estilo y configuración</li><li><b><code>Scaffold</code></b>estructura de pantalla</li></ul></div>
+  <div class="notes"><p>(4 min, código en vivo) Borra el contenido de main.dart y escribe esta versión mínima con los estudiantes. runApp() recibe el widget raíz. MiApp es un StatelessWidget: no cambia con el tiempo. build() devuelve qué dibujar: un MaterialApp, que contiene un Scaffold con AppBar (barra superior) y un body centrado con un Text. La palabra const indica widgets que no cambian, lo que mejora el rendimiento.</p></div>
+</section>
+
+<section class="step hoja" id="widgets">
+  <h2>En Flutter, todo es un widget</h2><p class="sub">Se anidan como piezas de LEGO</p>
+  <div class="cuerpo"><svg class="widgets" viewBox="0 0 1000 400" role="img" aria-label="MaterialApp contiene Scaffold; Scaffold contiene AppBar y Center; cada uno contiene un Text">
+  <path class="traza" pathLength="1" style="--d:4" d="M500 70V100"/>
+  <path class="traza" pathLength="1" style="--d:9" d="M500 150V165H250V180"/>
+  <path class="traza" pathLength="1" style="--d:9" d="M500 150V165H750V180"/>
+  <path class="traza" pathLength="1" style="--d:14" d="M250 230V260"/>
+  <path class="traza" pathLength="1" style="--d:14" d="M750 230V260"/>
+  <path class="traza" pathLength="1" style="--d:19" d="M250 310V340"/>
+  <path class="traza" pathLength="1" style="--d:19" d="M750 310V340"/>
+  <g class=" in" style="--d:0"><rect x="395" y="20" width="210" height="50" rx="25"/><text x="500" y="53">MaterialApp</text></g>
+  <g class=" in" style="--d:6"><rect x="415" y="100" width="170" height="50" rx="25"/><text x="500" y="133">Scaffold</text></g>
+  <g class="h in" style="--d:11"><rect x="170" y="180" width="160" height="50" rx="25"/><text x="250" y="213">AppBar</text></g>
+  <g class="h in" style="--d:11"><rect x="670" y="180" width="160" height="50" rx="25"/><text x="750" y="213">Center</text></g>
+  <g class="h in" style="--d:16"><rect x="190" y="260" width="120" height="50" rx="25"/><text x="250" y="293">Text</text></g>
+  <g class="h in" style="--d:16"><rect x="690" y="260" width="120" height="50" rx="25"/><text x="750" y="293">Text</text></g>
+  <g class="t in" style="--d:21"><rect x="145" y="340" width="210" height="50" rx="25"/><text x="250" y="373">"Hola Ecotec"</text></g>
+  <g class="t in" style="--d:21"><rect x="620" y="340" width="260" height="50" rx="25"/><text x="750" y="373">"¡Mi primera app!"</text></g>
+  </svg></div>
+  <div class="notes"><p>(3 min) La interfaz es un árbol de widgets: cada widget contiene a otros. Relaciona el árbol con el código anterior: MaterialApp → Scaffold → AppBar → Text y Center → Text. Texto, márgenes, colores, filas y columnas: todo es un widget. Más adelante veremos Stateless vs Stateful a fondo.</p></div>
+</section>
+
+<section class="step hoja" id="hot-reload">
+  <h2>Hot reload en acción</h2>
+  <div class="cuerpo" data-recarga><div class="in" style="flex:2"><div class="ventana"><header>lib/main.dart</header><pre style="font-size:24px">appBar: AppBar(
+  title: Text(<span class="s">'<span data-titulo>Hola Ecotec</span>'</span>),
+  backgroundColor: Colors.<span class="k" data-color>blue</span>,
+),</pre></div><p style="margin-top:30px;display:flex;align-items:center;gap:14px"><kbd>Ctrl</kbd><kbd>S</kbd><span class="remate" style="margin-left:20px">y cambia en menos de 1 segundo</span></p></div>
+  <div class="tel recargable in" style="--d:2"><header>Hola Ecotec</header><main><b>¡Mi primera app!</b>Programación IV</main></div></div>
+  <div class="notes"><p>(3 min, demo) Con la app corriendo, cambia el título del AppBar o el texto y guarda (Ctrl+S) o presiona r en la terminal. El cambio aparece en menos de un segundo sin reiniciar la app: eso es hot reload. Diferencia con hot restart (R): reinicia la app y pierde el estado, útil cuando cambias main() o variables globales.</p></div>
+</section>
+
+<section class="step hoja" id="reto">
+  <h2>Reto en clase</h2>
+  <div class="cuerpo"><ol class="pasos"><li class="in"><div>Cambia el título<small>del AppBar</small></div></li><li class="in" style="--d:1"><div>Cambia el color<small>con un tema propio</small></div></li><li class="in" style="--d:2"><div>Agrega tu nombre<small>en el centro</small></div></li></ol><button type="button" class="cronometro" data-cronometro="600"><span>10:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(10 min) Reto: 1) Cambiar el texto del AppBar. 2) Cambiar el color de la app: dentro de MaterialApp agregar theme: ThemeData(colorSchemeSeed: Colors.teal). 3) Mostrar su nombre y carrera en el centro. Extra: usar Column para poner dos textos uno debajo del otro (adelanto de una próxima sesión). Pide captura de pantalla de la app corriendo como evidencia de la clase.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿Qué lenguaje usa Flutter?</li><li class="in" style="--d:2">¿Para qué sirve <code>flutter doctor</code>?</li><li class="in" style="--d:4">¿Qué es el hot reload?</li></ol></div>
+  <div class="notes"><p>(3 min) Preguntas al grupo (respuestas):</p><p>1) Dart.</p><p>2) Verifica que el entorno esté bien instalado y muestra qué falta.</p><p>3) Aplicar cambios del código a la app en ejecución en menos de un segundo, sin perder el estado.</p><p>Opcional: hacerlo como encuesta rápida en la plataforma o con Kahoot/Mentimeter.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas in"><li><b>Entorno instalado</b><span><code>flutter doctor</code> sin errores críticos</span></li><li><b>Entrega</b><span>captura de tu app con tu nombre</span></li><li><b>Piensa</b><span>una idea para tu proyecto</span></li></ul></div>
+  <p class="remate in" style="--d:3">Próxima clase. Dart: variables, tipos y null safety</p>
+  <div class="notes"><p>(2 min) Tareas: 1) Dejar el entorno instalado con flutter doctor sin errores críticos (traer dudas a la siguiente clase). 2) Subir a la plataforma una captura de la app con su nombre y carrera. 3) Empezar a pensar una idea para el proyecto final. Adelanto: en la próxima clase profundizamos en Dart: variables, tipos, null safety, operadores y control de flujo.</p></div>
+</section>
+
+<section class="step" id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido: sirve para resumir la clase antes de las preguntas.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../compartido/vendor/impress.js"></script>
+<script src="../compartido/recorrido.js"></script>
+</body>
+</html>
