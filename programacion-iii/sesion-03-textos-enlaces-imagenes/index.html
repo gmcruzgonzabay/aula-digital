@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 3: Textos, enlaces e imágenes · Programación III</title>
+<meta name="description" content="Programación III, Universidad Ecotec. Textos, enlaces e imágenes con HTML.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../compartido/web.css?v=7">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 3</p>
+  <h1>Textos, enlaces<br>e imágenes</h1>
+  <p class="materia">Programación III · HTML</p>
+  <div class="notes"><p>(1 min) Bienvenida. En la sesión anterior prepararon su carpeta mi-sitio en Phoenix Code; hoy la convierten en un sitio con dos páginas conectadas.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">¿Por qué unas páginas<br>se leen fácil<br>y otras cansan?</h2><p class="texto in" style="--d:4">Piensa en una de cada tipo y escríbela en el chat</p>
+  <div class="notes"><p>(1 min) Recoger dos o tres ejemplos. Idea para retomar: títulos claros, párrafos cortos, enlaces que se entienden e imágenes que cargan.</p></div>
+</section>
+
+<section class="step hoja" id="recuerda">
+  <h2>¿Qué recuerdas?</h2><p class="sub">Sesión 2 en cuatro preguntas</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="!">La abreviatura que crea la estructura de la página <b>?</b></button></li><li><button type="button" data-respuesta="El rayo">Lo que abre la vista previa en vivo <b>?</b></button></li><li><button type="button" data-respuesta="Ctrl + B">El atajo que ordena la sangría <b>?</b></button></li><li><button type="button" data-respuesta="img">La carpeta donde guardas las fotos <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Responder en el chat; un clic muestra la respuesta. Comprobar que todos tengan su carpeta mi-sitio: la usarán en el taller.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:17"><i>17'</i><span>Textos</span></li><li style="--m:16"><i>16'</i><span>Enlaces</span></li><li style="--m:14"><i>14'</i><span>Imágenes</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: crear un sitio de dos páginas con menú e imágenes</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 88 minutos de los 90. Si falta tiempo, saltar "Caracteres especiales".</p></div>
+</section>
+
+<section class="step plena modulo" id="textos">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Textos</h2><p class="in" style="--d:2">Ordena las ideas antes de decorarlas</p>
+  <div class="notes"><p>(1 min) Las personas recorren la página con la vista antes de leer. Los títulos y las listas les ayudan a encontrar lo que buscan.</p></div>
+</section>
+
+<section class="step hoja" id="titulos">
+  <h2>Los títulos ordenan la página</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web" data-teclea style="font-size:23px;line-height:1.5;padding:18px 24px">&lt;h1&gt;Guayaquil&lt;/h1&gt;
+&lt;h2&gt;Qué comer&lt;/h2&gt;
+&lt;h3&gt;Encebollado&lt;/h3&gt;
+&lt;h3&gt;Bolón&lt;/h3&gt;
+&lt;h2&gt;Qué visitar&lt;/h2&gt;
+&lt;h3&gt;Malecón 2000&lt;/h3&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:26px"><p class="t1">Guayaquil</p><p class="t2">Qué comer</p><p class="t3">Encebollado</p><p class="t3">Bolón</p><p class="t2">Qué visitar</p><p class="t3">Malecón 2000</p></div></div></div>
+  <p class="remate in" style="--d:3">Un solo <code>h1</code> por página, y sin saltar niveles</p>
+  <div class="notes"><p>(3 min) Comparar con el índice de un libro: capítulo, tema y subtema. Hay seis niveles, de h1 a h6. El nivel se elige por importancia, no por tamaño: el tamaño se cambia con CSS.</p></div>
+</section>
+
+<section class="step hoja" id="espacios">
+  <h2>El navegador ignora tus espacios</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web antes" style="font-size:25px;line-height:1.5;padding:18px 24px">&lt;p&gt;Hola,
+
+   mundo.
+   ¿Cómo      estás?&lt;/p&gt;
+</pre><pre class="web despues" style="font-size:25px;line-height:1.5;padding:18px 24px">&lt;p&gt;Hola,&lt;br&gt;
+   mundo.&lt;/p&gt;
+&lt;p&gt;¿Cómo estás?&lt;/p&gt;
+
+</pre></div><div class="in" style="--d:3"><div class="navegador "><header>index.html</header><div style="font-size:28px"><p class="antes">Hola, mundo. ¿Cómo estás?</p><div class="despues sin"><p>Hola,<br>mundo.</p><p style="margin-top:20px">¿Cómo estás?</p></div></div></div><button type="button" class="accion" data-alterna="Ver el original">Corregir con etiquetas</button></div></div>
+  <p class="remate in" style="--d:6"><code>&lt;p&gt;</code> separa ideas. <code>&lt;br&gt;</code> solo salta de línea.</p>
+  <div class="notes"><p>(3 min) Preguntar antes: ¿cuántas líneas se verán? Una sola. El navegador convierte varios espacios y saltos en un solo espacio. br salta de línea sin crear otro párrafo; sirve para direcciones o poemas, no para separar bloques.</p></div>
+</section>
+
+<section class="step hoja" id="enfasis">
+  <h2>Resalta lo importante</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web" data-teclea style="font-size:23px;line-height:1.5;padding:18px 24px">&lt;p&gt;
+  &lt;strong&gt;Importante:&lt;/strong&gt;
+  trae tu cuaderno.
+&lt;/p&gt;
+&lt;p&gt;
+  La clase es &lt;em&gt;hoy&lt;/em&gt;,
+  no mañana.
+&lt;/p&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:26px"><p><strong>Importante:</strong> trae tu cuaderno.</p><p style="margin-top:18px">La clase es <em>hoy</em>, no mañana.</p></div></div></div>
+  <p class="remate in" style="--d:3"><code>strong</code>: importancia. <code>em</code>: énfasis.</p>
+  <div class="notes"><p>(3 min) strong marca algo importante y em cambia el énfasis al leer. Si se resalta todo, no se resalta nada. Para un efecto solo visual se usa CSS.</p></div>
+</section>
+
+<section class="step hoja" id="anidadas">
+  <h2>Una lista dentro de otra</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web" data-teclea style="font-size:21px;line-height:1.5;padding:18px 24px">&lt;ul&gt;
+  &lt;li&gt;Costa
+    &lt;ul&gt;
+      &lt;li&gt;Manabí&lt;/li&gt;
+      &lt;li&gt;Guayas&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Sierra&lt;/li&gt;
+&lt;/ul&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:28px"><ul><li>Costa<ul><li>Manabí</li><li>Guayas</li></ul></li><li>Sierra</li></ul></div></div></div>
+  <p class="remate in" style="--d:3">La lista interior va antes de <code>&lt;/li&gt;</code></p>
+  <div class="notes"><p>(3 min) La segunda lista va dentro del li, antes de cerrarlo. La sangría no cambia el resultado, pero permite ver qué está dentro de qué. En Phoenix Code, la tecla Tab agrega la sangría.</p></div>
+</section>
+
+<section class="step hoja" id="especiales">
+  <h2>Caracteres especiales</h2>
+  <div class="cuerpo"><ul class="seis"><li class="in turno" style="--d:0;--i:0"><code>&amp;lt;</code><span>Muestra &lt;</span></li><li class="in turno" style="--d:1;--i:1"><code>&amp;gt;</code><span>Muestra &gt;</span></li><li class="in turno" style="--d:2;--i:2"><code>&amp;amp;</code><span>Muestra &amp;</span></li><li class="in turno" style="--d:3;--i:3"><code>&amp;copy;</code><span>Muestra ©</span></li><li class="in turno" style="--d:4;--i:4"><code>&amp;nbsp;</code><span>Espacio que no se corta</span></li><li class="in turno" style="--d:5;--i:5"><code>&lt;!-- --&gt;</code><span>Nota que no se ve</span></li></ul></div>
+  <div class="notes"><p>(2 min) Si se escribe el signo menor tal cual, el navegador cree que empieza una etiqueta. Los comentarios no se ven en la página, pero sí en el código fuente: no escribir ahí nada privado.</p></div>
+</section>
+
+<section class="step hoja" id="caza-texto">
+  <h2>Caza el error: textos</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="2" style="font-size:26px;line-height:1.42">&lt;h2&gt;Requisitos&lt;/h2&gt;
+&lt;p&gt;Trae tu &lt;em&gt;cuaderno&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Llega &lt;strong&gt;a tiempo.&lt;/p&gt;&lt;/strong&gt;
+&lt;p&gt;Te esperamos.&lt;/p&gt;</pre></div></div>
+  <p class="remate pista">Se cierra primero lo último que se abrió: <code>&lt;/strong&gt;&lt;/p&gt;</code></p>
+  <div class="notes"><p>(2 min) Votar en el chat antes del clic. Es la línea 3. Comparar con cajas: la caja pequeña se cierra antes que la grande.</p></div>
+</section>
+
+<section class="step plena modulo" id="enlaces">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Enlaces</h2><p class="in" style="--d:2">Lo que convierte páginas sueltas en un sitio</p>
+  <div class="notes"><p>(1 min) La H de HTML viene de hipertexto: texto conectado con otros textos.</p></div>
+</section>
+
+<section class="step hoja" id="cuatro">
+  <h2>Un enlace puede llevar a…</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Escribes en href</th><th>Te lleva a</th></tr></thead><tbody><tr><td><code>https://ecotec.edu.ec</code></td><td>Otro sitio web</td></tr><tr><td><code>galeria.html</code></td><td>Otra página de tu sitio</td></tr><tr><td><code>#contacto</code></td><td>Una parte de la misma página</td></tr><tr><td><code>mailto:ana@example.com</code></td><td>Un correo nuevo para Ana</td></tr></tbody></table></div>
+  <div class="notes"><p>(3 min) El enlace con numeral busca un elemento que tenga ese id, por ejemplo h2 id="contacto". mailto abre el programa de correo, si hay uno configurado. No publicar el correo personal en páginas abiertas.</p></div>
+</section>
+
+<section class="step hoja" id="sitio">
+  <h2>Un sitio son páginas conectadas</h2><p class="sub">Haz clic en el menú</p>
+  <div class="cuerpo" data-sitio><ul class="archivos in"><li>mi-sitio</li><li data-archivo="index.html">index.html</li><li data-archivo="galeria.html">galeria.html</li><li data-archivo="contacto.html">contacto.html</li></ul><div class="navegador in" style="flex:2;--d:2"><header data-direccion>index.html</header><div><p class="menu"><button type="button" data-ir="index.html">Inicio</button><button type="button" data-ir="galeria.html">Galería</button><button type="button" data-ir="contacto.html">Contacto</button></p><div class="sin" data-pagina="index.html"><h3>Salinas</h3><p>Mi playa favorita de Ecuador.</p></div><div class="sin" data-pagina="galeria.html"><h3>Galería</h3><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg></div><div class="sin" data-pagina="contacto.html"><h3>Contacto</h3><p>Escríbeme y te cuento más.</p></div></div></div></div>
+  <p class="remate in" style="--d:5">El menú es el mismo en las tres páginas</p>
+  <div class="notes"><p>(4 min) Pedir a alguien que diga dónde hacer clic. Fijarse en que cada enlace abre otro archivo y en que el menú se repite en todas las páginas. La página inicial se llama index.html porque los servidores suelen buscar ese nombre primero.</p></div>
+</section>
+
+<section class="step hoja" id="rutas">
+  <h2>¿Cómo llego al archivo?</h2>
+  <div class="cuerpo" data-tour style="gap:50px"><ul class="archivos in"><li>mi-sitio</li><li data-z="2">index.html</li><li data-z="0">galeria.html</li><li class="carpeta">img</li><li class="n2" data-z="1">playa.jpg</li><li class="carpeta">paginas</li><li class="n2">contacto.html</li></ul><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>En la misma carpeta</b>De index a galeria: <code>galeria.html</code></button></li><li><button type="button"><b>Dentro de otra carpeta</b>De index a la foto: <code>img/playa.jpg</code></button></li><li><button type="button"><b>Una carpeta más arriba</b>De contacto a index: <code>../index.html</code></button></li></ol></div>
+  <p class="remate in" style="--d:3">La ruta empieza en la página donde escribes el enlace</p>
+  <div class="notes"><p>(4 min) Comparar con dar indicaciones: siempre se parte del archivo donde está escrito el enlace. Los dos puntos significan "sal de esta carpeta". Nunca usar rutas como C:\Users\Ana: solo existen en esa computadora.</p></div>
+</section>
+
+<section class="step hoja" id="claro">
+  <h2>El texto del enlace importa</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Evita</b><span>“Haz clic aquí”</span><span>“Más”</span><span>No dice a dónde lleva</span></li><li class="in" style="--d:4"><b>Mejor</b><span>“Mira las fotos de Salinas”</span><span>“Descarga el horario”</span><span>Se entiende sin leer el resto</span></li></ul></div>
+  <p class="remate in" style="--d:8">Con <code>target="_blank"</code> se abre en otra pestaña</p>
+  <div class="notes"><p>(2 min) Quien usa un lector de pantalla puede recorrer solo los enlaces: "clic aquí" repetido diez veces no dice nada. Abrir otra pestaña conviene solo en algunos enlaces a otros sitios.</p></div>
+</section>
+
+<section class="step hoja" id="caza-enlace">
+  <h2>Caza el error: enlaces</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="3" style="font-size:26px;line-height:1.42">&lt;p&gt;
+  &lt;a href="index.html"&gt;Inicio&lt;/a&gt;
+  &lt;a href="galeria.html"&gt;Galería&lt;/a&gt;
+  &lt;a href="ecotec.edu.ec"&gt;Ecotec&lt;/a&gt;
+&lt;/p&gt;</pre></div></div>
+  <p class="remate pista">Falta <code>https://</code>. Sin eso, busca un archivo en tu carpeta.</p>
+  <div class="notes"><p>(2 min) Es la línea 4. El navegador busca un archivo llamado ecotec.edu.ec junto a la página y no lo encuentra.</p></div>
+</section>
+
+<section class="step plena modulo" id="imagenes">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Imágenes</h2><p class="in" style="--d:2">Que carguen y que todos las entiendan</p>
+  <div class="notes"><p>(1 min) Una imagen no se guarda dentro del HTML: la página dice dónde está el archivo.</p></div>
+</section>
+
+<section class="step hoja" id="formatos">
+  <h2>¿Qué formato uso?</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>JPG</b><span>Fotos</span><span>Pesa poco, sin transparencia</span></li><li class="in" style="--d:4"><b>PNG</b><span>Capturas y transparencias</span><span>Las fotos pesan mucho</span></li><li class="in" style="--d:8"><b>SVG</b><span>Logos e iconos</span><span>Nítido en cualquier tamaño</span></li><li class="in" style="--d:12"><b>WebP</b><span>Fotos y gráficos</span><span>Suele pesar menos que JPG</span></li></ul></div>
+  <p class="remate in" style="--d:16">Antes de publicar, reduce el tamaño de tus fotos</p>
+  <div class="notes"><p>(3 min) Una foto del celular puede pesar varios megabytes y hacer lenta la página: conviene reducirla antes. Usar fotos propias o con licencia que lo permita, y citar al autor cuando la licencia lo pida.</p></div>
+</section>
+
+<section class="step hoja" id="img">
+  <h2>Las partes de una imagen</h2>
+  <div class="cuerpo" data-tour style="gap:36px"><p class="pieza in" style="flex:1.5!important;font-size:27px;line-height:2.3">&lt;img<br><span data-z="0">src="img/playa.jpg"</span><br><span data-z="1">alt="Playa al atardecer"</span><br><span data-z="2">width="600"</span>&gt;</p><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>src</b>La ruta del archivo</button></li><li><button type="button"><b>alt</b>Describe la imagen con palabras</button></li><li><button type="button"><b>width</b>El ancho en píxeles, sin escribir px</button></li></ol></div>
+  <div class="notes"><p>(3 min) alt aparece si la imagen no carga y lo leen los lectores de pantalla. Debe decir lo que importa de la imagen, sin empezar por "imagen de". Si es solo un adorno, se deja alt="". Con width solo, el alto se ajusta en proporción.</p></div>
+</section>
+
+<section class="step hoja" id="rota">
+  <h2>¿Por qué no aparece mi imagen?</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>index.html</header><pre class="web antes" style="font-size:24px;line-height:1.6;padding:24px">&lt;img
+  src="img/playa.jpg"
+  alt="Playa al atardecer"&gt;</pre><pre class="web despues" style="font-size:24px;line-height:1.6;padding:24px">&lt;img
+  src="img/Playa.JPG"
+  alt="Playa al atardecer"&gt;</pre></div><div class="in" style="--d:3"><div class="navegador "><header>index.html</header><div style="font-size:24px"><div class="antes sin"><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg></div><p class="despues quebrada">▧ Playa al atardecer</p></div></div><button type="button" class="accion" data-alterna="Corregir la ruta">Romper la ruta</button></div></div>
+  <p class="remate in" style="--d:6">Nombres en minúsculas, sin espacios ni tildes</p>
+  <div class="notes"><p>(3 min) El archivo se llama playa.jpg. En Windows o Mac, Playa.JPG quizá funcione, pero al publicar en un servidor Linux deja de cargar. Regla del curso: nombres en minúsculas, sin espacios ni tildes. Revisar en orden: carpeta, nombre y extensión.</p></div>
+</section>
+
+<section class="step hoja" id="figura">
+  <h2>Una imagen con su pie de foto</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web" data-teclea style="font-size:23px;line-height:1.5;padding:18px 24px">&lt;figure&gt;
+  &lt;img src="img/playa.jpg"
+       alt="Playa al atardecer"&gt;
+  &lt;figcaption&gt;
+    Salinas, foto de Ana
+  &lt;/figcaption&gt;
+&lt;/figure&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:26px"><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg><p style="font-size:22px;margin-top:8px">Salinas, foto de Ana</p></div></div></div>
+  <div class="notes"><p>(2 min) figure une la imagen con su explicación. alt y figcaption no son lo mismo: alt reemplaza la imagen; figcaption la acompaña y lo ven todos.</p></div>
+</section>
+
+<section class="step hoja" id="cual">
+  <h2>¿Qué escribo?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="&lt;strong&gt;">Marcar una advertencia importante <b>?</b></button></li><li><button type="button" data-respuesta="galeria.html">Ir a otra página de mi carpeta <b>?</b></button></li><li><button type="button" data-respuesta="img/foto.jpg">Mostrar una foto que está en img <b>?</b></button></li><li><button type="button" data-respuesta="alt">Describir la foto con palabras <b>?</b></button></li><li><button type="button" data-respuesta="&lt;figcaption&gt;">Poner un pie de foto <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(2 min) Responder en el chat; un clic muestra la respuesta.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Taller</h2><p class="in" style="--d:2">Mi sitio de dos páginas</p>
+  <div class="notes"><p>Transición. Compartir el documento por el aula virtual. Es individual y usa el tema que cada uno eligió.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo" data-sitio><ul class="archivos in"><li>mi-sitio</li><li data-archivo="index.html">index.html</li><li data-archivo="galeria.html">galeria.html</li><li class="carpeta">img</li><li class="n2">playa.jpg</li></ul><div class="navegador in" style="flex:2;--d:2"><header data-direccion>index.html</header><div><p class="menu"><button type="button" data-ir="index.html">Inicio</button><button type="button" data-ir="galeria.html">Galería</button></p><div class="sin" data-pagina="index.html"><h3>Salinas</h3><p>Mi playa favorita de Ecuador.</p></div><div class="sin" data-pagina="galeria.html"><h3>Galería</h3><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg></div></div></div></div>
+  <div class="notes"><p>(1 min) Recorrer las dos páginas con el menú. Cada sitio tendrá su propio tema. Que no publiquen datos privados ni fotos de otras personas sin permiso.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in" style="--d:0"><div>Escribe las rutas<small>calienta con la tabla del documento</small></div></li><li class="in" style="--d:1"><div>Crea tu portada<small><code style="font-size:22px">index.html</code>, con menú e imagen</small></div></li><li class="in" style="--d:2"><div>Crea la galería y mejora el texto<small>copia la portada y cámbiala</small></div></li><li class="in" style="--d:3"><div>Rompe la ruta y corrígela<small>anota qué pasó</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1740"><span>29:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(29 min) Tiempos: 4, 8, 12 y 5 minutos. Problemas frecuentes: la imagen quedó fuera de la carpeta img, la extensión está oculta (foto.jpg.jpg) o el menú de la copia no se guardó. Quien termine antes puede hacer el reto extra.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿Por qué no se usa <code>h3</code> para achicar un título?</li><li class="in" style="--d:2">¿Qué significa <code>../</code> en una ruta?</li><li class="in" style="--d:4">¿Para qué sirve <code>alt</code>?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) El nivel indica importancia; el tamaño se cambia con CSS. 2) Subir una carpeta. 3) Describe la imagen si no carga o si alguien no puede verla.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El taller, en un archivo .zip</span></li><li class="in" style="--d:4"><b>Practica</b><span>Agrega una tercera página a tu menú</span></li><li class="in" style="--d:8"><b>Trae</b><span>Tu horario de clases: lo haremos en una tabla</span></li></ul></div>
+  <div class="notes"><p>(2 min) La próxima sesión trata de tablas y de la estructura de la página: encabezado, menú, contenido y pie.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2>
+  <div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs" target="_blank" rel="noopener">Títulos y párrafos (MDN)</a></li><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Lists" target="_blank" rel="noopener">Listas (MDN)</a></li><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Creating_links" target="_blank" rel="noopener">Crear enlaces (MDN)</a></li><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/HTML_images" target="_blank" rel="noopener">Imágenes en HTML (MDN)</a></li><li style="font-size:26px"><a href="https://www.w3.org/WAI/tutorials/images/" target="_blank" rel="noopener">Cómo escribir un buen texto alternativo (W3C, en inglés)</a></li><li style="font-size:26px"><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Imágenes con licencia libre (Wikimedia Commons)</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

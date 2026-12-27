@@ -1,0 +1,19 @@
+/* Piezas de Auditoría TI. Se carga después de tema.css (Programación IV) y web.css (Programación III) */
+/* Definición con palabras que se resaltan (data-tour) */
+.definicion{flex:1.25!important;font-size:36px;line-height:1.65;font-weight:500;color:var(--tinta)}
+.definicion span{padding:4px 8px;border-radius:8px;font-weight:700;color:var(--azul);transition:background .3s}
+.definicion .foco{background:#fbdfa9}
+/* Criterio frente a evidencia */
+.ficha{border-top:8px solid var(--azul);background:var(--bruma);border-radius:0 0 14px 14px;padding:26px 32px;font-size:30px;line-height:1.4}
+.ficha.es{border-color:var(--ambar)}
+.ficha b{display:block;font-size:26px;color:var(--petroleo);margin-bottom:10px}
+.ficha small{display:block;margin-top:14px;font-size:21px;color:var(--gris)}
+.impacto [data-cuenta]{font-variant-numeric:tabular-nums}
+/* Dos listas que se cruzan (data-tour): tablas arriba y pasos abajo */
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.viaje.cruce .guia{grid-template-columns:repeat(3,1fr)}
+.tabla td[data-z].foco{box-shadow:inset 0 0 0 4px var(--ambar)}
+#cuatro .cajas-viaje li{font-size:29px}
+/* Grupos de controles: barra proporcional con ejemplos */
+.grupos li{min-width:190px}
+.grupos small{display:block;margin-top:6px;font-size:21px;line-height:1.3;color:var(--gris)}

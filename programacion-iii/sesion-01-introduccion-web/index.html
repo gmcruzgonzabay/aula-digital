@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 1: Introducción al desarrollo web · Programación III</title>
+<meta name="description" content="Programación III, Universidad Ecotec. Desarrollo web con HTML, CSS, PHP y MySQL.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../compartido/web.css?v=7">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 1</p>
+  <h1>Introducción al<br>desarrollo web</h1>
+  <p class="materia">Programación III · HTML, CSS, PHP y MySQL</p>
+  <div class="notes"><p>(2 min) Bienvenida y presentación del curso. Primero vemos la teoría y después cada estudiante crea su primera página. No hace falta haber programado para la web antes.</p></div>
+</section>
+
+<section class="step impacto" id="por-que">
+  <h2 class="in">Si la IA ya escribe código,<br>¿para qué aprender<br>a programar?</h2><p class="texto in" style="--d:4">Responde en el chat, sin buscarlo</p>
+  <div class="notes"><p>(2 min) Es una duda legítima: escuchar sin corregir. Preguntar quién ya usa IA para estudiar y para qué. Anunciar que volveremos a la pregunta al final.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:7"><i>7'</i><span>Programar con IA</span></li><li style="--m:9"><i>9'</i><span>La web</span></li><li style="--m:18"><i>18'</i><span>HTML</span></li><li style="--m:13"><i>13'</i><span>CSS</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:6"><i>6'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: crear tu primera página con HTML y darle color con CSS</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 88 minutos de los 90. Hoy no se programa en PHP ni se usa la base de datos. Si la conversación sobre IA se alarga, acortar la creación en vivo.</p></div>
+</section>
+
+<section class="step plena modulo" id="ia">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Programar en<br>tiempos de IA</h2><p class="in" style="--d:2">Pedir código es fácil. Saber si sirve, no tanto.</p>
+  <div class="notes"><p>Transición. La IA cambió la forma de programar. Lo que sigue muestra qué parte del trabajo sigue siendo de las personas.</p></div>
+</section>
+
+<section class="step impacto" id="casi">
+  <p class="cifra in">66 %</p><p class="texto in" style="--d:2">de los programadores encuestados se topa con respuestas de la IA<br>que están “casi bien, pero no del todo”</p><ul class="etiquetas in" style="--d:5"><li>84 % usa o piensa usar IA</li><li>46 % desconfía de su exactitud</li></ul>
+  <div class="notes"><p>(1 min) Encuesta de Stack Overflow de 2025. Fue la molestia más mencionada. Idea central: casi todos la usan, y justamente por eso hace falta saber reconocer el "casi".</p></div>
+</section>
+
+<section class="step hoja" id="estudio">
+  <h2>¿Se aprende igual si la IA lo hace?</h2><p class="sub">Dos grupos aprendieron una herramienta nueva y rindieron una prueba</p>
+  <div class="cuerpo"><ul class="rendir"><li>Con IA: 50 % en la prueba<i style="width:50%"></i></li><li class="doble">Sin IA: 67 % en la prueba<i style="width:67%"></i></li></ul></div>
+  <p class="remate in" style="--d:10">Con IA, aprendieron más quienes pidieron explicaciones</p>
+  <div class="notes"><p>(2 min) Estudio de Anthropic, la empresa que hace la IA Claude, publicado en 2026: 52 programadores, en su mayoría con poca experiencia, aprendieron una herramienta nueva de Python y luego rindieron una prueba. Es un solo estudio y pequeño, y no eran principiantes totales. Lo más útil: dentro del grupo con IA, a quienes pidieron explicaciones les fue mejor que a quienes solo pidieron el código.</p></div>
+</section>
+
+<section class="step hoja" id="detecta">
+  <h2>¿Publicarías esta página?</h2><p class="sub">Haz clic en la línea que tiene el problema</p>
+  <div class="cuerpo"><div class="ventana in" style="flex:.8"><header>Lo que pediste</header><p class="pedido">“Haz una página para mi cafetería. Abrimos de lunes a viernes, de 8:00 a 18:00.”</p></div><div class="ventana in" style="flex:1.4;--d:4"><header>Lo que respondió</header><pre class="web" data-caza="3" style="font-size:22px;line-height:1.55;padding:18px 12px">&lt;h1&gt;Café Aroma&lt;/h1&gt;
+&lt;p&gt;El mejor café del barrio.&lt;/p&gt;
+&lt;h2&gt;Horario&lt;/h2&gt;
+&lt;p&gt;Todos los días, 8:00 a 18:00&lt;/p&gt;</pre></div></div>
+  <p class="remate pista" style="--d:8">El código funciona, pero el dato está mal: revisar te toca a ti</p>
+  <div class="notes"><p>(2 min) Es un ejemplo preparado para la clase. Aunque todavía no sepan HTML, pueden encontrar el problema: es la línea 4. El código funciona y se ve bien, pero la información está mal. Preguntar: ¿quién responde ante el cliente que llega un domingo?</p></div>
+</section>
+
+<section class="step hoja" id="reparto">
+  <h2>Entonces, ¿para qué aprender?</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Para pedir bien</b><span>Si sabes qué existe, explicas mejor lo que necesitas</span></li><li class="in" style="--d:4"><b>Para comprobar</b><span>Detectas lo que falta, sobra o es inseguro</span></li><li class="in" style="--d:8"><b>Para decidir</b><span>Eliges qué construir y respondes por el resultado</span></li></ul></div>
+  <p class="remate in" style="--d:12">La IA acelera a quien entiende lo que está haciendo</p>
+  <div class="notes"><p>(1 min) Comparar con una calculadora: ayuda mucho, pero hay que saber qué operación hacer y notar cuando el resultado no tiene sentido.</p></div>
+</section>
+
+<section class="step hoja" id="ia-curso">
+  <h2>Cómo usaremos la IA en clase</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Sí</b><span>Pedir explicaciones y ejemplos</span><span>Preguntar por qué falla tu código</span></li><li class="in" style="--d:4"><b>Todavía no</b><span>Pedir el taller resuelto</span><span>Entregar código que no puedes explicar</span></li><li class="in" style="--d:8"><b>Siempre</b><span>Intentarlo primero</span><span>Contar qué le pediste y qué cambiaste</span></li></ul></div>
+  <p class="remate in" style="--d:12">Si no puedes explicarlo, aún no es tuyo</p>
+  <div class="notes"><p>(1 min) Regla práctica: si no puedes explicar una línea, no la entregues. No escribir datos personales ni contraseñas en una IA.</p></div>
+</section>
+
+<section class="step plena modulo" id="web">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Cómo funciona la web</h2><p class="in" style="--d:2">Una pide, otra responde</p>
+  <div class="notes"><p>Transición. Cada vez que abren una página hay una conversación entre dos computadoras.</p></div>
+</section>
+
+<section class="step hoja" id="cliente-servidor">
+  <h2>Dos computadoras conversan</h2>
+  <div class="cuerpo apilado"><div class="charla" aria-hidden="true"><b>Navegador</b><div><i class="ida">notas.html, por favor</i><i class="vuelta">Aquí está la página</i></div><b>Servidor</b></div><ul class="columnas"><li class="in" style="--d:0"><b>Cliente</b><span>Tu navegador: Chrome, Edge, Safari</span><span>Pide una página y la muestra</span></li><li class="in" style="--d:4"><b>Servidor</b><span>Una computadora siempre encendida</span><span>Recibe el pedido y envía la página</span></li></ul></div>
+  <p class="remate in" style="--d:3">Pedido: “dame esta página”. Respuesta: “aquí está”.</p>
+  <div class="notes"><p>(3 min) El pedido se llama petición (request) y viaja por el protocolo HTTP o HTTPS. La respuesta se llama response. Más adelante, su propia computadora hará los dos papeles a la vez: cliente y servidor.</p></div>
+</section>
+
+<section class="step hoja" id="tres">
+  <h2>Cuatro tecnologías, cuatro trabajos</h2><p class="sub">Piensa en un restaurante</p>
+  <div class="cuerpo"><ul class="columnas"><li class="in"><b>HTML</b><span>El plato servido</span><span>El contenido de la página</span></li><li class="in" style="--d:4"><b>CSS</b><span>La presentación</span><span>Colores, letras y espacios</span></li><li class="in" style="--d:8"><b>PHP</b><span>La cocina</span><span>Prepara la página en el servidor</span></li><li class="in" style="--d:12"><b>MySQL</b><span>La despensa</span><span>Guarda los datos ordenados</span></li></ul></div>
+  <p class="remate in" style="--d:16">HTML y CSS se abren con doble clic: empezamos por ahí</p>
+  <div class="notes"><p>(3 min) El cliente ve el plato y su presentación, pero nunca entra a la cocina ni a la despensa. PHP y MySQL se presentan hoy solo con esta idea; se programan más adelante en el curso.</p></div>
+</section>
+
+<section class="step hoja" id="viaje">
+  <h2>El viaje de un clic</h2>
+  <div class="cuerpo viaje" data-tour><ul class="cajas-viaje in"><li data-z="0">Navegador</li><li data-z="1">Apache</li><li data-z="2">PHP</li><li data-z="3">MySQL</li></ul><p class="regreso"><span style="left:37.5%">HTML</span><span style="left:75%">Datos</span></p>
+  <ol class="guia"><li><button type="button"><b>1. Pide</b>“Quiero ver mis notas”</button></li><li><button type="button"><b>2. Recibe</b>El servidor web atiende el pedido</button></li><li><button type="button"><b>3. Prepara</b>Ejecuta el código y consulta los datos</button></li><li><button type="button"><b>4. Entrega</b>Busca y devuelve las notas</button></li></ol></div>
+  <p class="remate in" style="--d:3">De regreso, PHP arma el HTML y el navegador lo muestra</p>
+  <div class="notes"><p>(3 min) El recorrido avanza solo; un clic en la lista lo detiene. Apache es el programa que atiende los pedidos: por eso se llama servidor web. Insistir en el camino de vuelta: los datos salen de MySQL, PHP los convierte en HTML y Apache envía ese HTML al navegador.</p></div>
+</section>
+
+<section class="step plena modulo" id="html">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">HTML</h2><p class="in" style="--d:2">Le dice al navegador qué es cada cosa</p>
+  <div class="notes"><p>Transición. HTML significa lenguaje de marcado de hipertexto. Lo creó Tim Berners-Lee en el CERN a inicios de los 90. No es un lenguaje de programación: no calcula ni decide, describe el contenido.</p></div>
+</section>
+
+<section class="step hoja" id="etiqueta">
+  <h2>Las partes de una etiqueta</h2>
+  <style>.pieza{flex:1.7!important;font:400 34px "JetBrains Mono",Menlo,monospace;color:var(--azul);white-space:nowrap}.pieza span{display:inline-block;padding:10px 3px;border-radius:10px;transition:background .3s,box-shadow .3s}.pieza .foco{background:#fdf0d8;box-shadow:inset 0 -6px 0 var(--ambar)}</style>
+  <div class="cuerpo" data-tour style="gap:36px"><p class="pieza in"><span data-z="0">&lt;a</span> <span data-z="1">href="notas.html"</span><span data-z="0">&gt;</span><span data-z="2">Mis notas</span><span data-z="3">&lt;/a&gt;</span></p>
+  <ol class="guia"><li><button type="button"><b>Apertura</b>Dice qué elemento empieza. La a es un enlace.</button></li><li><button type="button"><b>Atributo</b>Un dato extra: a dónde lleva.</button></li><li><button type="button"><b>Contenido</b>Lo que se ve en pantalla.</button></li><li><button type="button"><b>Cierre</b>La barra indica que terminó.</button></li></ol></div>
+  <div class="notes"><p>(3 min) Casi todas las etiquetas se abren y se cierran. Algunas, como img, meta y br, no llevan cierre porque no tienen contenido.</p></div>
+</section>
+
+<section class="step hoja" id="pagina">
+  <h2>Una página completa</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>index.html</header><pre class="web" data-teclea style="font-size:19px;line-height:1.42;padding:14px 22px">&lt;!doctype html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Ana&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hola, soy Ana&lt;/h1&gt;
+  &lt;p&gt;Estudio en Ecotec.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div><h3>Hola, soy Ana</h3><p>Estudio en Ecotec.</p></div></div></div>
+  <div class="notes"><p>(4 min) head guarda información sobre la página: el título de la pestaña y charset, que hace que las tildes y la ñ salgan bien. body guarda lo que se ve. Preguntar: ¿dónde aparece el texto de title? En la pestaña, no dentro de la página.</p></div>
+</section>
+
+<section class="step hoja" id="etiquetas">
+  <h2>Seis etiquetas para empezar</h2>
+  <div class="cuerpo"><ul class="seis"><li class="in turno" style="--d:0;--i:0"><code>&lt;h1&gt;</code><span>Título principal</span></li><li class="in turno" style="--d:1;--i:1"><code>&lt;h2&gt;</code><span>Subtítulo</span></li><li class="in turno" style="--d:2;--i:2"><code>&lt;p&gt;</code><span>Párrafo</span></li><li class="in turno" style="--d:3;--i:3"><code>&lt;ul&gt; &lt;li&gt;</code><span>Lista y cada elemento</span></li><li class="in turno" style="--d:4;--i:4"><code>&lt;a&gt;</code><span>Enlace</span></li><li class="in turno" style="--d:5;--i:5"><code>&lt;img&gt;</code><span>Imagen, sin cierre</span></li></ul></div>
+  <div class="notes"><p>(3 min) Son las que usarán en el taller. Pedir que digan cuáles reconocen en la portada de un periódico digital: titular, resumen, foto, enlaces.</p></div>
+</section>
+
+<section class="step hoja" id="listas">
+  <h2>Dos tipos de lista</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.2"><header>index.html</header><pre class="web" data-teclea style="font-size:22px;line-height:1.5;padding:18px 24px">&lt;ul&gt;
+  &lt;li&gt;Pan&lt;/li&gt;
+  &lt;li&gt;Queso&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+  &lt;li&gt;Abre el pan&lt;/li&gt;
+  &lt;li&gt;Pon el queso&lt;/li&gt;
+&lt;/ol&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:27px"><ul><li>Pan</li><li>Queso</li></ul><ol><li>Abre el pan</li><li>Pon el queso</li></ol></div></div></div>
+  <p class="remate in" style="--d:3"><code>ul</code> usa viñetas. <code>ol</code> numera los pasos.</p>
+  <div class="notes"><p>(2 min) Los li van siempre dentro de ul u ol. Preguntar: ¿qué lista usarían para una receta?, ¿y para sus películas favoritas? ol se usa cuando el orden importa.</p></div>
+</section>
+
+<section class="step hoja" id="caza-html">
+  <h2>Caza el error</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="1" style="font-size:27px;line-height:1.42">&lt;body&gt;
+  &lt;h1&gt;Mi primera página&lt;h1&gt;
+  &lt;p&gt;Vivo en Guayaquil.&lt;/p&gt;
+  &lt;p&gt;Me gusta el fútbol.&lt;/p&gt;
+&lt;/body&gt;</pre></div></div>
+  <p class="remate pista">Falta la barra: el cierre es <code>&lt;/h1&gt;</code></p>
+  <div class="notes"><p>(2 min) Votar en el chat antes del clic. Es la línea 2. El navegador no muestra ningún mensaje de error: solo dibuja mal la página, con los párrafos en letra enorme. Por eso hay que revisar los cierres.</p></div>
+</section>
+
+<section class="step hoja" id="en-vivo">
+  <h2>Creémosla juntos</h2><p class="sub">Observa primero; después te toca a ti</p>
+  <div class="cuerpo"><ol class="pasos"><li class="in"><div>Crear la carpeta y el archivo <code>index.html</code></div></li><li class="in" style="--d:2"><div>Escribir <code>html</code>, <code>head</code> y <code>body</code></div></li><li class="in" style="--d:4"><div>Agregar un título y un párrafo</div></li><li class="in" style="--d:6"><div>Guardar y abrir con doble clic</div></li><li class="in" style="--d:8"><div>Cambiar el texto, guardar y recargar</div></li></ol></div>
+  <div class="notes"><p>(4 min) Compartir la pantalla con el editor y el navegador lado a lado. Pedir al grupo que dicte la siguiente etiqueta. Mostrar a propósito qué pasa si se recarga sin guardar.</p></div>
+</section>
+
+<section class="step plena modulo" id="css">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">CSS</h2><p class="in" style="--d:2">Le dice al navegador cómo se ve cada cosa</p>
+  <div class="notes"><p>Transición. HTML pone el contenido y CSS, el aspecto. CSS significa hojas de estilo en cascada.</p></div>
+</section>
+
+<section class="step hoja" id="viste">
+  <h2>La misma página, con otro aspecto</h2><p class="sub">Haz clic para poner o quitar cada regla</p>
+  <div class="cuerpo" data-viste><ol class="guia amplia in"><li><button type="button"><b>Letra</b><code>body { font-family: Verdana; }</code></button></li><li><button type="button"><b>Fondo</b><code>body { background: lavender; }</code></button></li><li><button type="button"><b>Color</b><code>h1 { color: teal; }</code></button></li><li><button type="button"><b>Alineación</b><code>h1 { text-align: center; }</code></button></li></ol><div class="navegador muestra in" style="--d:2"><header>index.html</header><div><h3>Hola, soy Ana</h3><p>Estudio en Ecotec y vivo en Guayaquil.</p><ul><li>El fútbol</li><li>La música</li></ul></div></div></div>
+  <div class="notes"><p>(3 min) Las reglas se aplican solas, una por una; un clic pasa a modo manual. Insistir en que el HTML no cambia: solo cambia su aspecto.</p></div>
+</section>
+
+<section class="step hoja" id="regla">
+  <h2>Las partes de una regla</h2>
+  <div class="cuerpo" data-tour style="gap:36px"><p class="pieza in" style="font-size:40px"><span data-z="0">h1</span> { <span data-z="1">color</span>: <span data-z="2">teal</span>; }</p>
+  <ol class="guia amplia"><li><button type="button"><b>Selector</b>A qué etiqueta se aplica</button></li><li><button type="button"><b>Propiedad</b>Qué quieres cambiar</button></li><li><button type="button"><b>Valor</b>Cómo debe quedar</button></li></ol></div>
+  <div class="notes"><p>(3 min) Las reglas van entre llaves. Después de la propiedad van dos puntos y, al final, punto y coma. Los nombres de colores se escriben en inglés: red, navy, teal, tomato.</p></div>
+</section>
+
+<section class="step hoja" id="style">
+  <h2>¿Dónde se escribe el CSS?</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>index.html</header><pre class="web" data-teclea style="font-size:22px;line-height:1.5;padding:18px 24px">&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Ana&lt;/title&gt;
+  &lt;style&gt;
+    body { background: lavender; }
+    h1 { color: teal; }
+  &lt;/style&gt;
+&lt;/head&gt;</pre></div><div class="navegador muestra v1 v2 sigue"><header>index.html</header><div><h3>Hola, soy Ana</h3><p>Estudio en Ecotec.</p></div></div></div>
+  <p class="remate in" style="--d:3">Hoy, en <code>&lt;style&gt;</code>, dentro de <code>&lt;head&gt;</code></p>
+  <div class="notes"><p>(3 min) Más adelante el CSS irá en un archivo separado, para usar el mismo diseño en varias páginas. Hoy todo queda en un solo archivo.</p></div>
+</section>
+
+<section class="step hoja" id="caza-css">
+  <h2>Caza el error en el CSS</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="2" style="font-size:27px;line-height:1.42">h1 {
+  color: navy;
+  font-size = 40px;
+  text-align: center;
+}</pre></div></div>
+  <p class="remate pista">En CSS se usan dos puntos: <code>font-size: 40px;</code></p>
+  <div class="notes"><p>(2 min) Votar en el chat antes del clic. Es la línea 3. El navegador ignora lo que no entiende y no avisa: el título queda azul, pero con su tamaño de siempre.</p></div>
+</section>
+
+<section class="step hoja" id="quien">
+  <h2>¿Quién lo hace?</h2><p class="sub">HTML, CSS, PHP o MySQL</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="HTML">Mostrar un título grande <b>?</b></button></li><li><button type="button" data-respuesta="MySQL">Guardar los pedidos de una tienda <b>?</b></button></li><li><button type="button" data-respuesta="PHP">Calcular el total con IVA <b>?</b></button></li><li><button type="button" data-respuesta="HTML">Poner un enlace a otra página <b>?</b></button></li><li><button type="button" data-respuesta="CSS">Cambiar el color de los títulos <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(2 min) Responder en el chat; un clic muestra la respuesta. De PHP y MySQL basta con reconocer su papel.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">5</span><h2 class="in">Taller</h2><p class="in" style="--d:2">Mi primera página web</p>
+  <div class="notes"><p>Transición. Compartir el documento del taller por el aula virtual. Es individual. Hoy se puede usar cualquier editor de texto, como el Bloc de notas. En la próxima sesión se cambia a Phoenix Code.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo"><div class="navegador muestra v0 v1 v2 in" style="flex:1.5"><header>index.html</header><div style="font-size:22px;padding:14px 28px"><h3 style="font-size:36px;margin:0">Hola, soy Ana</h3><p>Estudio en Ecotec y vivo en Guayaquil.</p><h3 style="font-size:27px;margin:8px 0 0">Lo que me gusta</h3><ul style="margin:4px 0"><li>El fútbol</li><li>La música</li><li>Cocinar</li></ul><p><u>Mi canción favorita</u></p></div></div><ul class="lista"><li class="in" style="--d:0"><b>Tu presentación</b>con título, párrafo y enlace</li><li class="in" style="--d:4"><b>Tus gustos</b>en una lista</li><li class="in" style="--d:8"><b>Tus colores</b>con CSS</li></ul></div>
+  <div class="notes"><p>(1 min) Cada página será distinta. Que no publiquen datos privados como cédula, dirección o teléfono. No mostrar el código completo: ya vieron todas las etiquetas necesarias.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in"><div>Decide quién hace cada tarea<small>HTML, CSS, PHP o MySQL</small></div></li><li class="in" style="--d:1"><div>Crea tu <code>index.html</code><small>y ábrelo con doble clic</small></div></li><li class="in" style="--d:2"><div>Agrega tu lista y tu enlace<small>guarda y recarga el navegador</small></div></li><li class="in" style="--d:3"><div>Dale color con CSS y provoca un error<small>después corrígelo y anota qué pasó</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1740"><span>29:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(29 min) Tiempos: 5, 8, 7 y 9 minutos. Problemas frecuentes: el archivo quedó como index.html.txt, no guardaron antes de recargar o, en Mac, TextEdit no está en modo de texto sin formato (menú Formato). Quien termine antes puede hacer el reto extra.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2><div class="cuerpo"><ol class="preguntas"><li class="in">¿Qué hace HTML y qué hace CSS?</li><li class="in" style="--d:2">¿Dónde se escribe lo que se ve en la página?</li><li class="in" style="--d:4">Si la IA escribe código, ¿para qué aprender?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) HTML dice qué es cada cosa y CSS, cómo se ve. 2) Dentro de body; en head van el título de la pestaña y los estilos. 3) Comparar con las respuestas del inicio. Para pedir bien, comprobar el resultado y decidir qué construir.</p></div>
+</section>
+
+<section class="step hoja" id="proyecto">
+  <h2>Tu proyecto del curso: tema libre</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Tú eliges</b><span>Un tema que te guste</span><span>Tus textos, imágenes y colores</span></li><li class="in" style="--d:4"><b>Todos incluyen</b><span>Cuatro páginas y un menú</span><span>Una tabla y un formulario</span></li><li class="in" style="--d:8"><b>Primera parte</b><span>Solo HTML y CSS</span><span>Cada taller agrega una pieza</span></li></ul></div>
+  <p class="remate in" style="--d:12">Más adelante, el mismo sitio crecerá con PHP y MySQL</p>
+  <div class="notes"><p>(1 min) Ideas para quien no se decida: cafetería, turismo en Ecuador, refugio de mascotas, recetas, club deportivo, evento o portafolio personal. Conviene un tema con varios elementos que mostrar, como platos, lugares o productos.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2><div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El taller, en el aula virtual</span></li><li class="in" style="--d:4"><b>Elige</b><span>El tema de tu proyecto</span></li><li class="in" style="--d:8"><b>Trae</b><span>Dos imágenes sobre tu tema, tuyas o de licencia libre</span></li></ul></div>
+  <div class="notes"><p>(2 min) Las dos imágenes se guardan en el proyecto en la sesión 2 y se usan en la 3. Quien pueda, que instale Phoenix Code desde phcode.io; también funciona sin instalar, en Chrome o Edge.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2><div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:23px"><a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank" rel="noopener">HTML (MDN, en español)</a></li><li style="font-size:23px"><a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank" rel="noopener">CSS (MDN, en español)</a></li><li style="font-size:23px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener">Curso de HTML paso a paso (MDN)</a></li><li style="font-size:23px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener">Curso de CSS paso a paso (MDN)</a></li><li style="font-size:23px"><a href="https://validator.w3.org/" target="_blank" rel="noopener">Validador de HTML (W3C)</a></li><li style="font-size:23px"><a href="https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html" target="_blank" rel="noopener">La primera página web de la historia</a></li><li style="font-size:23px"><a href="https://survey.stackoverflow.co/2025/ai" target="_blank" rel="noopener">Encuesta a programadores 2025, sección de IA (Stack Overflow, en inglés)</a></li><li style="font-size:23px"><a href="https://www.anthropic.com/research/AI-assistance-coding-skills" target="_blank" rel="noopener">La IA y el aprendizaje de programación (Anthropic, 2026, en inglés)</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

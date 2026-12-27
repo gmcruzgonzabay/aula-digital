@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 2: Phoenix Code, nuestro editor · Programación III</title>
+<meta name="description" content="Programación III, Universidad Ecotec. Primeros pasos con el editor Phoenix Code.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../compartido/web.css?v=7">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 2</p>
+  <h1>Phoenix Code,<br>nuestro editor</h1>
+  <p class="materia">Programación III · HTML</p>
+  <div class="notes"><p>(1 min) Bienvenida. Hoy se aprende a usar la herramienta con la que harán el proyecto. El HTML nuevo llega en la próxima sesión.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">Guardar, cambiar<br>de ventana, recargar.<br>¿Cuántas veces lo hiciste?</h2><p class="texto in" style="--d:4">Escribe un número aproximado en el chat</p>
+  <div class="notes"><p>(1 min) Se refiere al taller 1. La idea: un buen editor quita ese trabajo repetido y deja más atención para el código.</p></div>
+</section>
+
+<section class="step hoja" id="recuerda">
+  <h2>¿Qué recuerdas?</h2><p class="sub">Sesión 1 en cuatro preguntas</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="&lt;h1&gt;">La etiqueta del título principal <b>?</b></button></li><li><button type="button" data-respuesta="&lt;body&gt;">Donde va lo que se ve en la página <b>?</b></button></li><li><button type="button" data-respuesta="&lt;li&gt;">La etiqueta de cada elemento de una lista <b>?</b></button></li><li><button type="button" data-respuesta="CSS">El lenguaje que pone los colores <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Responder en el chat; un clic muestra la respuesta. Preguntar también qué tema eligió cada uno para su proyecto.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:15"><i>15'</i><span>Conoce el editor</span></li><li style="--m:18"><i>18'</i><span>Escribe más rápido</span></li><li style="--m:12"><i>12'</i><span>Encuentra errores</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: dejar listo tu proyecto y trabajar con vista previa en vivo</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 86 minutos de los 90. Lo ideal es que cada estudiante siga los pasos en su propia computadora.</p></div>
+</section>
+
+<section class="step plena modulo" id="conoce">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Conoce el editor</h2><p class="in" style="--d:2">Un lugar para escribir, ordenar y probar</p>
+  <div class="notes"><p>(1 min) Pedir que abran el editor mientras avanza la explicación.</p></div>
+</section>
+
+<section class="step hoja" id="que-es">
+  <h2>¿Por qué Phoenix Code?</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Hecho para la web</b><span>Muestra tu página mientras escribes</span></li><li class="in" style="--d:4"><b>Gratis</b><span>La versión Community alcanza para el curso</span></li><li class="in" style="--d:8"><b>Con o sin instalar</b><span>En la computadora o en el navegador</span></li></ul></div>
+  <p class="remate in" style="--d:10">El editor te ayuda; el código es el mismo en cualquiera</p>
+  <div class="notes"><p>(2 min) Es de código abierto y continúa el trabajo del editor Brackets. Existen otros, como Visual Studio Code, muy usado en empresas: lo que aprendan aquí sirve también allá, porque los archivos son los mismos.</p></div>
+</section>
+
+<section class="step hoja" id="abrir">
+  <h2>Dos formas de abrirlo</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>En tu computadora</b><span>Descárgalo de <code>phcode.io</code></span><span>Recomendado para el curso</span></li><li class="in" style="--d:4"><b>En el navegador</b><span>Entra a <code>web.phcode.dev</code></span><span>Usa Chrome o Edge, en una computadora</span></li></ul></div>
+  <p class="remate in" style="--d:6">¿Está en inglés? Cambia el idioma en el menú <b>Ayuda</b> (Help)</p>
+  <div class="notes"><p>(3 min) En el navegador hay que aceptar el permiso para ver y guardar en la carpeta. Si el menú sale en inglés: Help, Switch Language. Dar un momento para que todos lo tengan abierto.</p></div>
+</section>
+
+<section class="step hoja" id="zonas">
+  <h2>Las cuatro zonas de la ventana</h2>
+  <div class="cuerpo" data-tour style="gap:40px"><div class="editor in" aria-label="Esquema de la ventana de Phoenix Code"><div data-z="0"><b>mi-sitio</b><br>▸ img<br>index.html</div><div data-z="1"><span class="k">&lt;h1&gt;</span>Salinas<span class="k">&lt;/h1&gt;</span><br><span class="k">&lt;p&gt;</span>Mi playa<br>favorita.<span class="k">&lt;/p&gt;</span></div><div data-z="2"><strong>Salinas</strong><br>Mi playa favorita.</div><div data-z="3"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg></div></div><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>Archivos</b>La carpeta de tu proyecto</button></li><li><button type="button"><b>Código</b>Donde escribes</button></li><li><button type="button"><b>Vista previa en vivo</b>Tu página, siempre a la vista</button></li><li><button type="button"><b>El rayo</b>Muestra u oculta tu página</button></li></ol></div>
+  <div class="notes"><p>(4 min) Es un esquema simplificado. Compartir pantalla y señalar las mismas zonas en el editor real. El recorrido avanza solo; un clic lo detiene.</p></div>
+</section>
+
+<section class="step hoja" id="carpeta">
+  <h2>Primero, abre tu carpeta</h2>
+  <div class="cuerpo"><ol class="pasos"><li class="in" style="--d:0"><div>Crea la carpeta <code>mi-sitio</code><small>en Documentos, por ejemplo</small></div></li><li class="in" style="--d:2"><div>Elige Archivo → Abrir carpeta…<small>y selecciona <code style="font-size:22px">mi-sitio</code></small></div></li><li class="in" style="--d:4"><div>Crea <code>index.html</code><small>con Archivo → Nuevo archivo</small></div></li></ol></div>
+  <p class="remate in" style="--d:7">Tu proyecto es la carpeta completa, no un solo archivo</p>
+  <div class="notes"><p>(3 min) Un proyecto es una carpeta. Se abre la carpeta, no el archivo suelto: así el editor encuentra las imágenes y las demás páginas. Al crear un archivo HTML, Phoenix puede agregar un código inicial: se puede borrar.</p></div>
+</section>
+
+<section class="step hoja" id="prueba">
+  <h2>Verás funciones Pro y de IA</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Son de prueba</b><span>La versión Pro se activa unos días</span><span>Al terminar, sigues con la gratuita</span></li><li class="in" style="--d:4"><b>Para aprender</b><span>Escribe el código a mano</span><span>Edita el código, no la vista previa</span></li><li class="in" style="--d:8"><b>¿Te distrae la IA?</b><span>Desmarca Ver → Activar AI</span><span>El editor se reinicia</span></li></ul></div>
+  <div class="notes"><p>(2 min) Recordar la regla de la sesión 1: primero intentarlo y no entregar código que no puedan explicar. No hace falta registrar ninguna tarjeta ni comprar nada para el curso.</p></div>
+</section>
+
+<section class="step plena modulo" id="rapido">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Escribe más rápido</h2><p class="in" style="--d:2">Menos teclas, más atención a lo importante</p>
+  <div class="notes"><p>(1 min) Transición. Tres ayudas: vista previa en vivo, abreviaturas y atajos.</p></div>
+</section>
+
+<section class="step hoja" id="vivo">
+  <h2>Escribes y lo ves al instante</h2>
+  <div class="cuerpo" data-vivo="Salinas|Baños|Mindo|Otavalo" style="gap:30px"><div class="ventana in" style="flex:1.2"><header>index.html</header><pre style="font-size:28px;line-height:1.6;padding:26px 28px"><span class="k">&lt;h1&gt;</span><span class="escrito">Salinas</span><span class="k">&lt;/h1&gt;</span>
+<span class="k">&lt;p&gt;</span>Un lugar de Ecuador.<span class="k">&lt;/p&gt;</span></pre></div><div class="navegador in" style="--d:3"><header>Vista previa en vivo</header><div><h3 class="escrito" style="min-height:54px">Salinas</h3><p>Un lugar de Ecuador.</p></div></div></div>
+  <p class="remate in" style="--d:6">Ver el cambio no es guardarlo: usa Ctrl + S o Cmd + S</p>
+  <div class="notes"><p>(2 min) Mostrarlo en el editor real. Importante: la vista previa cambia antes de guardar. El archivo solo cambia al guardar, así que un punto junto al nombre indica que falta hacerlo.</p></div>
+</section>
+
+<section class="step hoja" id="rayo">
+  <h2>¿Qué te dice el rayo?</h2>
+  <div class="cuerpo"><ul class="estado"><li class="in" style="--d:0"><i style="background:#8795a6;color:#fff"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg></i><span>Gris: la vista previa está apagada</span></li><li class="in" style="--d:3"><i style="background:#f5a623;color:#1d2b3f"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg></i><span>Amarillo: conectada, los cambios se ven al momento</span></li><li class="in" style="--d:6"><i style="background:#e0559a;color:#fff"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg></i><span>Rosa: hay un error en el código y dejó de actualizarse</span></li></ul></div>
+  <p class="remate in" style="--d:10">¿Tu página no cambia? Mira primero el rayo</p>
+  <div class="notes"><p>(2 min) Si está a medio pintar de amarillo, se está conectando. Si la página no cambia, lo primero es mirar el rayo.</p></div>
+</section>
+
+<section class="step hoja" id="emmet">
+  <h2>Escribe corto y deja que complete</h2>
+  <div class="cuerpo" style="gap:40px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web antes" style="font-size:28px;line-height:1.5;padding:22px 28px;min-height:270px">ul&gt;li*3</pre><pre class="web despues" style="font-size:28px;line-height:1.5;padding:22px 28px;min-height:270px">&lt;ul&gt;
+  &lt;li&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;/li&gt;
+&lt;/ul&gt;</pre></div><div class="in" style="--d:3"><ul class="lista"><li><b><code>ul</code></b>crea la lista</li><li><b><code>&gt;</code></b>dentro de ella</li><li><b><code>li*3</code></b>tres elementos</li></ul><button type="button" class="accion" data-alterna="Volver a la abreviatura">Presionar Enter</button></div></div>
+  <div class="notes"><p>(3 min) Se llama Emmet y viene incluido. Al escribir la abreviatura aparece una sugerencia con el icono de Emmet; se acepta con Enter. Si no aparece, revisar Edición, Emmet.</p></div>
+</section>
+
+<section class="step hoja" id="adivina">
+  <h2>¿Qué va a escribir?</h2><p class="sub">Pruébalo en tu editor y luego haz clic</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="La estructura de la página"><code>!</code> <b>?</b></button></li><li><button type="button" data-respuesta="&lt;h1&gt;&lt;/h1&gt;"><code>h1</code> <b>?</b></button></li><li><button type="button" data-respuesta="Dos párrafos"><code>p*2</code> <b>?</b></button></li><li><button type="button" data-respuesta="Lista numerada de 4"><code>ol&gt;li*4</code> <b>?</b></button></li><li><button type="button" data-respuesta="&lt;a href=&quot;&quot;&gt;&lt;/a&gt;"><code>a</code> <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(2 min) Pedir que lo prueben en su editor antes de ver la respuesta. El signo de exclamación escribe lang="en": hay que cambiarlo por es, porque la página está en español.</p></div>
+</section>
+
+<section class="step hoja" id="atajos">
+  <h2>Cinco atajos que sí vas a usar</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Para</th><th>Windows</th><th>Mac</th></tr></thead><tbody><tr><td>Guardar</td><td><code>Ctrl + S</code></td><td><code>Cmd + S</code></td></tr><tr><td>Deshacer</td><td><code>Ctrl + Z</code></td><td><code>Cmd + Z</code></td></tr><tr><td>Ordenar el código</td><td><code>Ctrl + B</code></td><td><code>Cmd + B</code></td></tr><tr><td>Convertir en comentario</td><td><code>Ctrl + /</code></td><td><code>Cmd + /</code></td></tr><tr><td>Buscar en el archivo</td><td><code>Ctrl + F</code></td><td><code>Cmd + F</code></td></tr></tbody></table></div>
+  <div class="notes"><p>(3 min) No hay que memorizarlos hoy: empezar por guardar y deshacer. En otros editores, Ctrl + B puede hacer otra cosa. La lista completa está en Archivo, Atajos de teclado.</p></div>
+</section>
+
+<section class="step hoja" id="en-vivo">
+  <h2>Hagámoslo juntos</h2><p class="sub">Sigue los pasos en tu computadora</p>
+  <div class="cuerpo"><ol class="pasos"><li class="in" style="--d:0"><div>Escribir <code>!</code> y presionar Enter</div></li><li class="in" style="--d:2"><div>Cambiar <code>lang="en"</code> por <code>lang="es"</code></div></li><li class="in" style="--d:4"><div>Poner un título en <code>title</code> y en <code>h1</code></div></li><li class="in" style="--d:6"><div>Crear una lista con <code>ul&gt;li*3</code></div></li><li class="in" style="--d:8"><div>Guardar y mirar la vista previa</div></li></ol></div>
+  <div class="notes"><p>(5 min) Compartir la pantalla e ir despacio. Pedir que levanten la mano o avisen en el chat al terminar cada paso.</p></div>
+</section>
+
+<section class="step plena modulo" id="errores">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Encuentra errores</h2><p class="in" style="--d:2">El código ordenado se corrige más fácil</p>
+  <div class="notes"><p>(1 min) Transición. El navegador no avisa cuando el HTML está mal; el editor ayuda a darse cuenta.</p></div>
+</section>
+
+<section class="step hoja" id="orden">
+  <h2>Ordena el código con un atajo</h2>
+  <div class="cuerpo" style="gap:40px"><div class="ventana in" style="flex:1.6"><header>index.html</header><pre class="web antes" style="font-size:25px;line-height:1.5;padding:20px 28px">&lt;ul&gt;
+&lt;li&gt;Costa
+      &lt;ul&gt;
+  &lt;li&gt;Salinas&lt;/li&gt;
+&lt;/ul&gt;
+   &lt;/li&gt;
+&lt;/ul&gt;</pre><pre class="web despues" style="font-size:25px;line-height:1.5;padding:20px 28px">&lt;ul&gt;
+  &lt;li&gt;Costa
+    &lt;ul&gt;
+      &lt;li&gt;Salinas&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</pre></div><div class="in" style="--d:3"><p style="font-size:28px;line-height:1.45;color:var(--gris)">La sangría muestra qué está dentro de qué.</p><button type="button" class="accion" data-alterna="Desordenar">Ctrl + B</button></div></div>
+  <p class="remate in" style="--d:3">La página se ve igual, pero el código se entiende</p>
+  <div class="notes"><p>(3 min) En el menú se llama Edición, Embellecer código. La página se ve igual: el orden ayuda a las personas. También se puede activar Embellecer código al guardar. El resultado exacto puede variar un poco según la configuración.</p></div>
+</section>
+
+<section class="step hoja" id="problemas">
+  <h2>Pide que revise tu código</h2>
+  <div class="cuerpo"><ol class="pasos"><li class="in" style="--d:0"><div>Busca los círculos rojos<small>junto al número de línea</small></div></li><li class="in" style="--d:2"><div>Guarda el archivo<small>con Ctrl + S o Cmd + S</small></div></li><li class="in" style="--d:4"><div>Abre Ver → Problemas<small>y haz clic en el aviso para ir a la línea</small></div></li></ol></div>
+  <p class="remate in" style="--d:8">Lee primero el número de línea</p>
+  <div class="notes"><p>(3 min) Mostrarlo borrando una barra de cierre. Para una revisión más completa, activar Ver, Inspeccionar el código al guardar. Los mensajes pueden salir en inglés: fijarse primero en el número de línea. No detecta todo; un texto equivocado no es un error de código.</p></div>
+</section>
+
+<section class="step hoja" id="caza-title">
+  <h2>Caza el error: página en blanco</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="2" style="font-size:22px;line-height:1.35;padding:14px 20px">&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Salinas&lt;title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Salinas&lt;/h1&gt;
+&lt;/body&gt;</pre></div></div>
+  <p class="remate pista">Falta la barra en <code>&lt;/title&gt;</code>: todo lo demás quedó dentro del título</p>
+  <div class="notes"><p>(2 min) Votar en el chat antes del clic. Es la línea 3. Como el título nunca se cierra, el navegador toma el resto como parte de él y la página queda en blanco. En Phoenix Code, la vista previa puede conservar la versión anterior hasta que se guarda; después queda vacía y el rayo cambia de color.</p></div>
+</section>
+
+<section class="step hoja" id="nombres">
+  <h2>¿Es un buen nombre de archivo?</h2><p class="sub">Minúsculas, sin espacios ni tildes</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Sí"><code>galeria.html</code> <b>?</b></button></li><li><button type="button" data-respuesta="No"><code>Mi Página.html</code> <b>?</b></button></li><li><button type="button" data-respuesta="Sí"><code>foto-playa.jpg</code> <b>?</b></button></li><li><button type="button" data-respuesta="No"><code>contacto.html.txt</code> <b>?</b></button></li><li><button type="button" data-respuesta="Mejor no"><code>IMG_2034.JPG</code> <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Regla del curso: minúsculas, sin espacios, tildes ni ñ, y con guion para separar palabras. El último funciona, pero no dice qué es y mezcla mayúsculas. Para cambiar un nombre: clic derecho sobre el archivo, Renombrar.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Taller</h2><p class="in" style="--d:2">Mi proyecto en Phoenix Code</p>
+  <div class="notes"><p>Transición. Compartir el documento por el aula virtual. Es individual. Lo que hagan hoy será la base de su proyecto.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo" style="gap:50px"><ul class="archivos in"><li>mi-sitio</li><li class="carpeta">img</li><li class="n2">foto-1.jpg</li><li class="n2">foto-2.jpg</li><li>index.html</li></ul><div class="navegador muestra v1 v2 in"><header>Vista previa en vivo</header><div style="font-size:26px"><h3>Salinas</h3><p>Mi playa favorita de Ecuador.</p><ul><li>Nadar</li><li>Ver el atardecer</li><li>Comer cangrejo</li></ul></div></div></div>
+  <div class="notes"><p>(1 min) Cada quien usa su propio tema. Las fotos se guardan hoy y se mostrarán en la página en la próxima sesión. Quien no trajo fotos puede agregarlas después.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in" style="--d:0"><div>Completa la tabla<small>¿qué usas para cada tarea?</small></div></li><li class="in" style="--d:1"><div>Prepara tu carpeta<small><code style="font-size:22px">mi-sitio</code>, con <code style="font-size:22px">img</code> e <code style="font-size:22px">index.html</code></small></div></li><li class="in" style="--d:2"><div>Escribe tu página y ordénala<small>con abreviaturas y Ctrl + B</small></div></li><li class="in" style="--d:3"><div>Provoca un error y corrígelo<small>mira el rayo y la vista previa</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1740"><span>29:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(29 min) Tiempos: 4, 8, 12 y 5 minutos. Problemas frecuentes: abrieron el archivo y no la carpeta, no aceptaron el permiso en el navegador o crearon index.html dentro de img. Quien termine antes puede hacer el reto extra.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿Por qué se abre la carpeta y no solo el archivo?</li><li class="in" style="--d:2">Ves el cambio en la vista previa: ¿ya está guardado?</li><li class="in" style="--d:4">¿Qué haces si la página queda en blanco?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) Para que el editor encuentre las imágenes y las otras páginas. 2) No: hay que guardar. 3) Mirar el rayo, ordenar el código y revisar los cierres, empezando por title.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El taller, en el aula virtual</span></li><li class="in" style="--d:4"><b>Comprueba</b><span>Que <code>mi-sitio</code> abra en tu editor</span></li><li class="in" style="--d:8"><b>Completa</b><span>Tus dos fotos dentro de <code>img</code></span></li></ul></div>
+  <div class="notes"><p>(2 min) La próxima sesión trata de textos, enlaces e imágenes, y continúa con esta misma carpeta. Recomendar una copia de respaldo en la nube.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2><p class="sub">Documentación oficial de Phoenix Code, en inglés</p>
+  <div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:26px"><a href="https://phcode.io/" target="_blank" rel="noopener">Phoenix Code: descarga</a></li><li style="font-size:26px"><a href="https://docs.phcode.dev/docs/quick-start-project" target="_blank" rel="noopener">Abrir una carpeta y guardar el primer cambio</a></li><li style="font-size:26px"><a href="https://docs.phcode.dev/docs/Features/Live%20Preview" target="_blank" rel="noopener">Vista previa en vivo</a></li><li style="font-size:26px"><a href="https://docs.phcode.dev/docs/Features/emmet" target="_blank" rel="noopener">Abreviaturas con Emmet</a></li><li style="font-size:26px"><a href="https://docs.phcode.dev/docs/Features/beautify-code" target="_blank" rel="noopener">Ordenar el código</a></li><li style="font-size:26px"><a href="https://docs.phcode.dev/docs/Pro%20Features/ai-disable" target="_blank" rel="noopener">Desactivar la IA</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

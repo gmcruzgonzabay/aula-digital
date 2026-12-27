@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 4: Variables, tipos y null safety · Programación IV</title>
+<meta name="description" content="Programación IV, Universidad Ecotec. Desarrollo de apps multiplataforma.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../compartido/tema.css?v=4">
+<style>
+/* Piezas propias de esta sesión */
+.cajas{display:flex;gap:48px}
+.cajas li{flex:1;text-align:center;font-size:26px;color:var(--gris)}
+.cajas i{display:inline-block;font:400 24px "JetBrains Mono",Menlo,monospace;background:var(--petroleo);color:#fff;border-radius:10px 10px 0 0;padding:6px 24px}
+.cajas b{display:grid;place-items:center;height:190px;margin-bottom:16px;border-radius:14px;background:var(--azul);color:#fff;font:400 58px "JetBrains Mono",Menlo,monospace}
+.cajas span{font-weight:600;color:var(--azul)}
+.cajas .vacia b{background:none;border:4px dashed #9fb2c4;color:var(--gris)}
+.pieza{flex:1.35!important;font:400 72px "JetBrains Mono",Menlo,monospace;color:var(--azul);white-space:nowrap}
+.pieza span{display:inline-block;padding:10px 8px;border-radius:12px;transition:background .3s,box-shadow .3s}
+.pieza .foco{background:#fdf0d8;box-shadow:inset 0 -8px 0 var(--ambar)}
+.nombres li{display:grid;grid-template-columns:300px 300px 1fr;align-items:center;gap:20px;padding:17px 0;border-bottom:1px solid var(--linea);font-size:24px;color:var(--gris)}
+.nombres s,.nombres b{font:400 30px "JetBrains Mono",Menlo,monospace}
+.nombres s{color:#b3261e}.nombres b{color:#23783f}
+.cuatro{grid-template-columns:1fr 1fr}
+.cuatro em{float:right;font:400 30px "JetBrains Mono",Menlo,monospace;color:var(--petroleo)}
+.cuatro span{margin-top:10px}
+.cuentas{display:flex;border-top:3px solid var(--turquesa)}
+.cuentas li{flex:1;padding:30px 16px 0 0;font-size:24px;color:var(--gris)}
+.cuentas li+li{padding-left:24px;border-left:1px solid var(--linea)}
+.cuentas code{font-size:36px;color:var(--petroleo)}
+.cuentas b{display:block;font-size:92px;line-height:1.2;color:var(--azul)}
+.columnas code{font-size:20px;color:var(--petroleo);white-space:nowrap}
+.columnas b code{font-size:38px;color:var(--azul)}
+</style>
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+  
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 4</p>
+  <h1>Variables, tipos<br>y null safety</h1>
+  <p class="materia">Programación IV · Desarrollo de apps multiplataforma</p>
+  <div class="notes"><p>(1 min) Conectar con la sesión 3: ya sabemos leer un programa línea por línea. Hoy aprendemos a guardar datos sin equivocarnos de tipo. Al final hay un taller en DartPad.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:10"><i>10'</i><span>Variables</span></li><li style="--m:15"><i>15'</i><span>Tipos de datos</span></li><li style="--m:15"><i>15'</i><span>Null safety</span></li><li style="--m:35"><i>35'</i><span>Taller en DartPad</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: crear el recibo de una tienda con tus propios datos</p>
+  <div class="notes"><p>(1 min) Son unos 80 minutos; quedan 10 de margen. Pedir que abran dartpad.dev desde ahora.</p></div>
+</section>
+
+<section class="step plena modulo" id="variables">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Variables</h2><p class="in" style="--d:2">Un nombre para guardar un dato</p>
+  <div class="notes"><p>Transición. Preguntar: ¿qué datos guarda una app como la de su banco? Nombre, saldo, si la sesión está abierta.</p></div>
+</section>
+
+<section class="step hoja" id="cajas">
+  <h2>Una variable es una caja con etiqueta</h2>
+  <div class="cuerpo"><ul class="cajas"><li class="in"><i>String</i><b>'Ana'</b><span>nombre</span></li><li class="in" style="--d:2"><i>int</i><b>20</b><span>edad</span></li><li class="in" style="--d:4"><i>bool</i><b>true</b><span>matriculada</span></li></ul></div>
+  <p class="remate in" style="--d:6">Arriba, qué tipo de dato entra. Abajo, el nombre para encontrarla.</p>
+  <div class="notes"><p>(2 min) La etiqueta es el nombre, el contenido es el valor y el tipo dice qué se puede guardar. En una caja de números no entra un texto.</p></div>
+</section>
+
+<section class="step hoja" id="anatomia">
+  <h2>Las partes de una variable</h2>
+  <div class="cuerpo pieza-caja" data-tour><p class="pieza in"><span data-z="0">int</span> <span data-z="1">edad</span> <span data-z="2">=</span> <span data-z="3">20</span><span data-z="4">;</span></p>
+  <ol class="guia"><li><button type="button"><b>Tipo</b>Qué clase de dato guarda.</button></li><li><button type="button"><b>Nombre</b>Cómo la vas a llamar.</button></li><li><button type="button"><b>Igual</b>Guarda lo de la derecha en lo de la izquierda.</button></li><li><button type="button"><b>Valor</b>El dato que guardas.</button></li><li><button type="button"><b>Punto y coma</b>Termina la instrucción.</button></li></ol></div>
+  <div class="notes"><p>(2 min) El recorrido avanza solo; un clic en la lista lo detiene. El signo igual no compara: asigna. Se lee "edad recibe 20".</p></div>
+</section>
+
+<section class="step hoja" id="cambiar">
+  <h2>El valor puede cambiar</h2>
+  <div class="cuerpo" data-pasos="[[0, {}], [1, {&quot;puntos&quot;: &quot;10&quot;}], [2, {&quot;puntos&quot;: &quot;25&quot;}], [3, {&quot;puntos&quot;: &quot;30&quot;}], [4, {&quot;puntos&quot;: &quot;50&quot;}], [5, {&quot;puntos&quot;: &quot;50&quot;}, &quot;Puntos: 50&quot;]]"><div class="ventana in" style="flex:1.5"><header>main.dart</header><pre class="dart" style="font-size:24px;line-height:1.6;padding:22px 12px">void main() {
+  int puntos = 10;
+  puntos = 25;
+  puntos = puntos + 5;
+  puntos += 20;
+  print('Puntos: $puntos');
+}</pre></div><div class="in" style="--d:2"><ul class="memoria"><li data-v="puntos"><b>puntos</b><span>–</span></li><li class="salida"><small>Console</small><span></span></li></ul><button type="button" class="accion">Siguiente paso</button></div></div>
+  <div class="notes"><p>(3 min) Con el botón pasa a modo manual. Preguntar el valor antes de cada paso. El tipo se escribe solo la primera vez. puntos += 20 es la forma corta de puntos = puntos + 20.</p></div>
+</section>
+
+<section class="step hoja" id="nombres">
+  <h2>Un buen nombre se explica solo</h2>
+  <div class="cuerpo"><ul class="nombres"><li class="in"><s>x</s><b>precio</b><span>Di qué guarda</span></li><li class="in" style="--d:1"><s>precio total</s><b>precioTotal</b><span>Sin espacios: la segunda palabra va con mayúscula</span></li><li class="in" style="--d:2"><s>1nota</s><b>nota1</b><span>Nunca empieza con un número</span></li><li class="in" style="--d:3"><s>año</s><b>anio</b><span>Sin tildes ni ñ</span></li></ul></div>
+  <div class="notes"><p>(2 min) Ese estilo se llama lowerCamelCase y es el recomendado en Dart. x sí funciona, pero no dice nada; los otros tres dan error.</p></div>
+</section>
+
+<section class="step hoja" id="var-final-const">
+  <h2>¿Ese dato va a cambiar?</h2>
+  <div class="cuerpo"><ul class="columnas in"><li><b><code>var</code></b><span>Sí puede cambiar</span><span><code>var puntos = 10;</code></span></li><li><b><code>final</code></b><span>Se asigna una sola vez</span><span><code>final hoy = DateTime.now();</code></span></li><li><b><code>const</code></b><span>Fijo desde antes de ejecutar</span><span><code>const iva = 0.15;</code></span></li></ul></div>
+  <p class="remate in" style="--d:3">Si no va a cambiar, protégelo con <code>final</code> o <code>const</code></p>
+  <div class="notes"><p>(3 min) Con var, Dart deduce el tipo por el primer valor y ya no lo cambia: si empezó como texto, seguirá siendo texto. final sirve para datos que se conocen al ejecutar, como la fecha de hoy. const, para valores que ya sabes al escribir el código. Verán const muchas veces en Flutter. El 0.15 es un valor de ejemplo para la clase.</p></div>
+</section>
+
+<section class="step hoja" id="caza-final">
+  <h2>Caza el error</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>main.dart</header><pre class="dart" data-caza="2" style="font-size:27px;line-height:1.42">void main() {
+  final double precio = 8.50;
+  precio = 9.00;
+  print(precio);
+}</pre></div></div>
+  <p class="remate pista">Una variable <code>final</code> solo recibe su valor una vez</p>
+  <div class="notes"><p>(2 min) Votar en el chat antes de hacer clic. Es la línea 3. El mensaje real de DartPad dice: The final variable 'precio' can only be set once. Dos arreglos: quitar final o no cambiar el precio.</p></div>
+</section>
+
+<section class="step plena modulo" id="tipos">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Tipos de datos</h2><p class="in" style="--d:2">Cada dato en la caja correcta</p>
+  <div class="notes"><p>Transición. Recordar el error de la sesión 3: int horas = '24'.</p></div>
+</section>
+
+<section class="step hoja" id="cuatro">
+  <h2>Los cuatro que más usarás</h2>
+  <div class="cuerpo"><ul class="seis cuatro"><li class="in"><code>String</code><em>'Guayaquil'</em><span>Texto, siempre entre comillas</span></li><li class="in" style="--d:1"><code>int</code><em>24</em><span>Números enteros</span></li><li class="in" style="--d:2"><code>double</code><em>9.75</em><span>Números con decimales, con punto</span></li><li class="in" style="--d:3"><code>bool</code><em>true</em><span>Solo true o false</span></li></ul></div>
+  <div class="notes"><p>(3 min) Preguntar qué tipo usarían para: un número de cédula (String: puede empezar con 0 y no se suma), el precio de un café (double), la cantidad de alumnos (int), si un pedido fue entregado (bool).</p></div>
+</section>
+
+<section class="step hoja compacta" id="texto">
+  <h2>Texto: une y transforma</h2>
+  <div class="cuerpo"><div class="ventana chica in"><header>main.dart</header><pre class="dart" data-teclea style="font-size:20px;line-height:1.25">void main() {
+  String curso = 'Programación IV';
+  int horas = 24;
+
+  print('$curso dura $horas horas');
+  print('Quedan ${horas - 6} horas');
+  print(curso.toUpperCase());
+  print(curso.length);
+}</pre><header class="sigue">Console</header><pre class="sigue" style="font-size:20px;line-height:1.25">Programación IV dura 24 horas
+Quedan 18 horas
+PROGRAMACIÓN IV
+15</pre></div></div>
+  <div class="notes"><p>(3 min) $variable inserta un valor; ${ } permite una operación. length cuenta también el espacio. Preguntar qué imprimirá cada línea antes de mostrar la salida. En DartPad cada línea sale con [app] delante: es normal.</p></div>
+</section>
+
+<section class="step hoja" id="numeros">
+  <h2>Cuatro operaciones con el 7 y el 2</h2>
+  <div class="cuerpo"><ul class="cuentas"><li class="in"><code>7 + 2</code><b>9</b><span>Suma</span></li><li class="in" style="--d:1"><code>7 / 2</code><b>3.5</b><span>Divide: siempre da double</span></li><li class="in" style="--d:2"><code>7 ~/ 2</code><b>3</b><span>Divide sin decimales</span></li><li class="in" style="--d:3"><code>7 % 2</code><b>1</b><span>Lo que sobra</span></li></ul></div>
+  <p class="remate in" style="--d:5">7 caramelos para 2 niños: 3 para cada uno y sobra 1</p>
+  <div class="notes"><p>(3 min) Resta y multiplicación funcionan como siempre: - y *. El resto (%) sirve, por ejemplo, para saber si un número es par: si sobra 0, es par.</p></div>
+</section>
+
+<section class="step hoja" id="convertir">
+  <h2>De texto a número y al revés</h2>
+  <div class="cuerpo"><div class="ventana in" style="flex:2"><header>main.dart</header><pre class="dart" style="font-size:20px;line-height:1.42">void main() {
+  int edad = int.parse('20');
+  double precio = double.parse('8.5');
+  print(edad + 1);
+  print(precio.toStringAsFixed(2));
+}</pre><header>Console</header><pre style="font-size:21px;padding:10px 28px">21
+8.50</pre></div><ul class="lista in" style="--d:3"><li><b><code>parse</code></b>texto a número</li><li><b><code>toString()</code></b>número a texto</li><li><b><code>toStringAsFixed(2)</code></b>texto con 2 decimales</li></ul></div>
+  <div class="notes"><p>(3 min) Lo que una persona escribe en una app llega como texto, aunque parezca número: por eso hay que convertirlo. Si el texto no es un número, como 'veinte', parse falla. toStringAsFixed es ideal para dinero y lo usarán en el taller.</p></div>
+</section>
+
+<section class="step plena modulo" id="null-safety">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Null safety</h2><p class="in" style="--d:2">¿Y si la caja está vacía?</p>
+  <div class="notes"><p>Transición. Preguntar: en un formulario, ¿qué pasa si alguien no llena el segundo nombre?</p></div>
+</section>
+
+<section class="step hoja" id="que-es-null">
+  <h2><code>null</code> significa “no hay dato”</h2>
+  <div class="cuerpo"><ul class="cajas"><li class="in"><i>int</i><b>0</b><span>un cero es un dato</span></li><li class="in" style="--d:2"><i>String</i><b>''</b><span>un texto vacío es un dato</span></li><li class="vacia in" style="--d:4"><i>String?</i><b>null</b><span>aquí no hay nada</span></li></ul></div>
+  <div class="notes"><p>(3 min) Ejemplo: saldo 0 significa que la cuenta existe y no tiene dinero; saldo null significa que todavía no sabemos el saldo. Mostrar uno en lugar del otro sería un error grave en una app.</p></div>
+</section>
+
+<section class="step hoja" id="signo">
+  <h2>Por defecto, Dart no acepta cajas vacías</h2>
+  <div class="cuerpo" style="flex-direction:column;align-items:stretch;justify-content:center;gap:22px"><div class="ventana in" style="flex:none"><header>No compila</header><pre class="dart" style="font-size:28px;padding:18px 28px">String nombre = null;</pre></div><div class="ventana in" style="flex:none;--d:3"><header>Correcto: el signo ? avisa que puede faltar</header><pre class="dart" style="font-size:28px;padding:18px 28px">String? segundoNombre = null;</pre></div></div>
+  <p class="remate in" style="--d:5">Usa <code>?</code> solo cuando el dato de verdad pueda faltar</p>
+  <div class="notes"><p>(3 min) El mensaje real es: A value of type 'Null' can't be assigned to a variable of type 'String'. Si se escribe solo String? segundoNombre; también empieza en null. Pedir ejemplos de datos opcionales: segundo nombre, teléfono fijo, cupón de descuento.</p></div>
+</section>
+
+<section class="step hoja" id="herramientas">
+  <h2>Tres formas de tratar un <code>null</code></h2>
+  <div class="cuerpo"><ul class="columnas in"><li><b><code>??</code></b><span>Si no hay dato, usa este otro</span><span><code>apodo ?? 'Sin apodo'</code></span></li><li><b><code>?.</code></b><span>Si no hay dato, no sigas: devuelve null</span><span><code>apodo?.length</code></span></li><li><b><code>!</code></b><span>“Confía en mí, hay dato”. Si no lo hay, la app falla</span><span><code>apodo!.length</code></span></li></ul></div>
+  <p class="remate in" style="--d:3">Empieza por <code>??</code>. Deja <code>!</code> como último recurso.</p>
+  <div class="notes"><p>(3 min) ?? es la que usarán en el taller. Si prueban apodo?.length justo después de declarar apodo sin valor, DartPad muestra un aviso amarillo (Dead code) porque ya sabe que es null: no es un error.</p></div>
+</section>
+
+<section class="step hoja" id="null-paso">
+  <h2>Míralo paso a paso</h2>
+  <div class="cuerpo" data-pasos="[[0, {}], [1, {&quot;apodo&quot;: &quot;null&quot;}], [2, {&quot;apodo&quot;: &quot;null&quot;}, &quot;Sin apodo&quot;], [3, {&quot;apodo&quot;: &quot;&#x27;Ani&#x27;&quot;}], [4, {&quot;apodo&quot;: &quot;&#x27;Ani&#x27;&quot;}, &quot;3&quot;]]"><div class="ventana in" style="flex:1.5"><header>main.dart</header><pre class="dart" style="font-size:24px;line-height:1.6;padding:22px 12px">void main() {
+  String? apodo;
+  print(apodo ?? 'Sin apodo');
+  apodo = 'Ani';
+  print(apodo.length);
+}</pre></div><div class="in" style="--d:2"><ul class="memoria"><li data-v="apodo"><b>apodo</b><span>–</span></li><li class="salida"><small>Console</small><span></span></li></ul><button type="button" class="accion">Siguiente paso</button></div></div>
+  <div class="notes"><p>(3 min) Punto interesante: en la última línea ya no hace falta ?. porque Dart vio que apodo recibió un texto una línea antes. Preguntar qué pasaría si se borra la línea 4: deja de compilar.</p></div>
+</section>
+
+<section class="step hoja" id="caza-null">
+  <h2>Caza el error</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>main.dart</header><pre class="dart" data-caza="4" style="font-size:27px;line-height:1.42">void main() {
+  String usuario = 'ana';
+  String? correo;
+  print(usuario.length);
+  print(correo.length);
+}</pre></div></div>
+  <p class="remate pista"><code>correo</code> puede ser null: Dart no te deja pedir su longitud</p>
+  <div class="notes"><p>(2 min) Votar en el chat. Es la línea 5. Dart avisa antes de ejecutar y propone ?. o !. Comparar con otros lenguajes, donde este error aparece con la app ya en manos del usuario.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Taller</h2><p class="in" style="--d:2">El recibo de tu tienda</p>
+  <div class="notes"><p>(2 min) Transición. Compartir el documento del taller, disponible en el aula virtual. Es individual.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo"><div class="ventana in" style="flex:1.5"><header>Console</header><pre data-teclea="terminal" style="font-size:27px">Producto: Audífonos x 4
+Subtotal: 34.00
+IVA: 5.10
+Total: 39.10
+Pagado: true
+Cupón: sin cupón</pre></div><ul class="lista sigue"><li><b>Tu producto</b>y su precio</li><li><b>Tu cantidad</b>las letras de tu primer nombre</li><li><b>Tu cupón</b>puede faltar</li></ul></div>
+  <div class="notes"><p>(3 min) Cada recibo será distinto porque la cantidad depende del nombre: Ana compra 3, Valentina 9. Aclarar que el IVA se trabaja con 0.15 para este ejercicio. No mostrar el código resuelto.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in"><div>Declara los datos<small>elige bien cada tipo</small></div></li><li class="in" style="--d:1"><div>Calcula e imprime el recibo<small>con dos decimales</small></div></li><li class="in" style="--d:2"><div>Agrega el cupón opcional<small>con ? y ??</small></div></li><li class="in" style="--d:3"><div>Provoca un error y explícalo<small>dónde, qué pasó y cómo se corrige</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1800"><span>30:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(30 min) Tiempos sugeridos: 8, 10, 7 y 5 minutos. Pasar por las pantallas al terminar cada parte. En la pestaña Problems saldrán avisos sobre print: son sugerencias, no errores. Quien termine antes puede hacer el reto extra del documento.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2><div class="cuerpo"><ol class="preguntas"><li class="in">¿Cuándo usas <code>final</code> en lugar de <code>var</code>?</li><li class="in" style="--d:2">¿Qué da <code>7 / 2</code> y qué da <code>7 ~/ 2</code>?</li><li class="in" style="--d:4">¿Qué permite <code>String?</code> que <code>String</code> no?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) Cuando el dato no va a cambiar después de asignarlo. 2) 3.5 y 3. 3) Que la variable no tenga dato, es decir, que sea null.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2><div class="cuerpo"><ul class="columnas in"><li><b>Entrega</b><span>El taller, en el aula virtual</span></li><li><b>Practica</b><span>Cambia tu recibo para que tenga dos productos</span></li><li><b>Piensa</b><span>¿Cómo harías un descuento solo si hay cupón?</span></li></ul></div>
+  <p class="remate in" style="--d:3">Próxima clase. Dart: decisiones y ciclos</p>
+  <div class="notes"><p>(2 min) La última pregunta prepara el tema siguiente: para decidir si aplicar un descuento hace falta un if.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2><div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:26px"><a href="https://dart.dev/language/variables" target="_blank" rel="noopener">Variables en Dart</a></li><li style="font-size:26px"><a href="https://dart.dev/language/built-in-types" target="_blank" rel="noopener">Tipos de datos de Dart</a></li><li style="font-size:26px"><a href="https://dart.dev/language/operators" target="_blank" rel="noopener">Operadores</a></li><li style="font-size:26px"><a href="https://dart.dev/null-safety" target="_blank" rel="noopener">Null safety</a></li><li style="font-size:26px"><a href="https://dart.dev/effective-dart/style" target="_blank" rel="noopener">Guía de estilo para nombres</a></li><li style="font-size:26px"><a href="https://dartpad.dev" target="_blank" rel="noopener">DartPad</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase. Los ejemplos se probaron en DartPad con Dart 3.14.3.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+  
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/recorrido.js?v=4"></script>
+</body>
+</html>

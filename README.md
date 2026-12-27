@@ -8,7 +8,7 @@ Presentaciones web de clase con el formato de Ecotec Online, hechas con [impress
 python3 -m http.server 8000
 ```
 
-Abre <http://localhost:8000/programacion-iv/>.
+Abre <http://localhost:8000/programacion-iv/>, <http://localhost:8000/programacion-iii/> o <http://localhost:8000/auditoria-ti/>.
 
 - Flechas o espacio: avanzar y retroceder.
 - `I` o el botón **Índice**: volver a la lista de sesiones.
@@ -22,6 +22,14 @@ Abre <http://localhost:8000/programacion-iv/>.
 4. Agrega el enlace en `programacion-iv/index.html`, terminado en `/index.html` para que también abra con doble clic.
 
 Los colores, fuentes y logos están en `programacion-iv/compartido/`. Las notas (`<div class="notes">`) van en el HTML: si publicas el sitio, cualquiera puede leerlas.
+
+### En Programación III
+
+Copia una sesión de `programacion-iii/` y agrega el enlace en `programacion-iii/index.html`. Usa el tema de `programacion-iv/compartido/`, así que las dos carpetas deben publicarse juntas. Lo propio de la materia está en `programacion-iii/compartido/`: `web.css` y `web.js`, que da color al código con `<pre class="web">`. En `programacion-iii/borradores/` están las diapositivas de PHP y MySQL reservadas para más adelante.
+
+### En Auditoría TI
+
+Copia una sesión de `auditoria-ti/` y agrega el enlace en `auditoria-ti/index.html`. Usa también `programacion-iv/compartido/` y `programacion-iii/compartido/`, así que las tres carpetas deben publicarse juntas. Lo propio de la materia está en `auditoria-ti/compartido/auditoria.css`. Si cambias `web.css` o `web.js`, sube su `?v=` también aquí.
 
 ## Al cambiar el tema compartido
 

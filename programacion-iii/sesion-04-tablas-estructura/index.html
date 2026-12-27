@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 4: Tablas y estructura · Programación III</title>
+<meta name="description" content="Programación III, Universidad Ecotec. Tablas y estructura de la página con HTML.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../compartido/web.css?v=7">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 4</p>
+  <h1>Tablas y estructura<br>de la página</h1>
+  <p class="materia">Programación III · HTML</p>
+  <div class="notes"><p>(1 min) Bienvenida. Hoy el sitio gana una página con una tabla, y todas sus páginas quedan organizadas en encabezado, menú, contenido y pie.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">¿Cómo contarías<br>tu horario de clases<br>sin usar una tabla?</h2><p class="texto in" style="--d:4">Escribe en el chat solo el lunes y el martes</p>
+  <div class="notes"><p>(1 min) Leer dos respuestas en voz alta y preguntar a qué hora es la segunda clase del martes. En un párrafo cuesta encontrar el dato; en una tabla basta cruzar una fila con una columna.</p></div>
+</section>
+
+<section class="step hoja" id="recuerda">
+  <h2>¿Qué recuerdas?</h2><p class="sub">Sesión 3 en cuatro preguntas</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Uno">Cuántos títulos h1 lleva cada página <b>?</b></button></li><li><button type="button" data-respuesta="../">Sube una carpeta en una ruta <b>?</b></button></li><li><button type="button" data-respuesta="alt">Describe la imagen con palabras <b>?</b></button></li><li><button type="button" data-respuesta="&lt;figcaption&gt;">La etiqueta del pie de foto <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Responder en el chat; un clic muestra la respuesta. Comprobar que todos tengan en mi-sitio las páginas index.html y galeria.html.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:23"><i>23'</i><span>Tablas</span></li><li style="--m:22"><i>22'</i><span>Estructura</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: agregar una tabla a tu sitio y ordenar todas sus páginas</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 86 minutos de los 90. Si falta tiempo, saltar "Una celda que ocupa dos filas".</p></div>
+</section>
+
+<section class="step plena modulo" id="tablas">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Tablas</h2><p class="in" style="--d:2">Datos que se cruzan en filas y columnas</p>
+  <div class="notes"><p>(1 min) Una tabla sirve cuando cada dato depende de dos cosas a la vez: por ejemplo, el día y la hora.</p></div>
+</section>
+
+<section class="step hoja" id="cuando">
+  <h2>¿Uso una tabla?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Sí">Horario de la semana <b>?</b></button></li><li><button type="button" data-respuesta="Sí">Precios de un menú por tamaño <b>?</b></button></li><li><button type="button" data-respuesta="No, CSS">Una foto junto a un texto <b>?</b></button></li><li><button type="button" data-respuesta="No, &lt;ol&gt;">Los pasos de una receta <b>?</b></button></li><li><button type="button" data-respuesta="Sí">Resultados de un campeonato <b>?</b></button></li></ul></div>
+  <p class="remate in" style="--d:3">Tabla para comparar datos, no para acomodar cosas</p>
+  <div class="notes"><p>(2 min) Votar sí o no en el chat antes de cada clic. Hace años se usaban tablas para acomodar toda la página; hoy eso se hace con CSS, que veremos en la segunda mitad de esta parte.</p></div>
+</section>
+
+<section class="step hoja" id="partes">
+  <h2>Las partes de una tabla</h2>
+  <div class="cuerpo" data-tour style="gap:44px"><div class="navegador in" style="flex:1.35"><header>horario.html</header><div style="font-size:30px"><table class="lineas" data-z="0"><tr data-z="1"><th data-z="2">Día</th><th data-z="2">Hora</th><th data-z="2">Aula</th></tr><tr data-z="1"><td data-z="3">Lunes</td><td data-z="3">18:00</td><td data-z="3">B-12</td></tr><tr data-z="1"><td data-z="3">Jueves</td><td data-z="3">20:00</td><td data-z="3">Lab 2</td></tr></table></div></div><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>table</b>Toda la tabla</button></li><li><button type="button"><b>tr</b>Una fila</button></li><li><button type="button"><b>th</b>Celda de encabezado</button></li><li><button type="button"><b>td</b>Celda con un dato</button></li></ol></div>
+  <p class="remate in" style="--d:3">Se escribe por filas; las columnas se forman solas</p>
+  <div class="notes"><p>(3 min) tr viene de table row (fila), th de table header (encabezado) y td de table data (dato). No hay una etiqueta por cada columna: las columnas se forman solas, con la primera celda de cada fila, la segunda, y así.</p></div>
+</section>
+
+<section class="step hoja" id="primera">
+  <h2>Tu primera tabla</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>horario.html</header><pre class="web" data-teclea style="font-size:21px;line-height:1.5;padding:18px 24px">&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Día&lt;/th&gt;
+    &lt;th&gt;Hora&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Lunes&lt;/td&gt;
+    &lt;td&gt;18:00&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre></div><div class="navegador sigue"><header>horario.html</header><div style="font-size:30px"><table class=""><thead><tr><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Lunes</td><td>18:00</td></tr></tbody></table></div></div></div>
+  <p class="remate in" style="--d:3">Todas las filas llevan la misma cantidad de celdas</p>
+  <div class="notes"><p>(3 min) Leer el código en voz alta: abro la tabla, abro una fila, pongo dos celdas, cierro la fila. Preguntar qué habría que escribir para agregar el jueves. Hacer notar que no aparecen líneas: el navegador no las dibuja.</p></div>
+</section>
+
+<section class="step hoja" id="grupos">
+  <h2>Título, encabezado y cuerpo</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.6"><header>horario.html</header><pre class="web" data-teclea style="font-size:20px;line-height:1.5;padding:18px 24px">&lt;table&gt;
+  &lt;caption&gt;Mis clases&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Día&lt;/th&gt;&lt;th&gt;Hora&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Lunes&lt;/td&gt;&lt;td&gt;18:00&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Jueves&lt;/td&gt;&lt;td&gt;20:00&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</pre></div><div class="navegador sigue"><header>horario.html</header><div style="font-size:28px"><table class=""><caption>Mis clases</caption><thead><tr><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Lunes</td><td>18:00</td></tr><tr><td>Jueves</td><td>20:00</td></tr></tbody></table></div></div></div>
+  <p class="remate in" style="--d:3"><code>caption</code> dice de qué trata la tabla</p>
+  <div class="notes"><p>(3 min) caption es el título de la tabla y va justo después de abrir table. thead agrupa la fila de encabezados y tbody las filas de datos. Casi no cambian el aspecto, pero ordenan el código y ayudan a dar estilos después. En tablas grandes conviene indicar scope="col" o scope="row" en cada th.</p></div>
+</section>
+
+<section class="step hoja" id="lineas">
+  <h2>¿Y las líneas de la tabla?</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>horario.html</header><pre class="web antes" style="font-size:21px;line-height:1.5;padding:18px 24px">&lt;style&gt;
+
+
+
+&lt;/style&gt;</pre><pre class="web despues" style="font-size:21px;line-height:1.5;padding:18px 24px">&lt;style&gt;
+  table { border-collapse: collapse; }
+  th, td { border: 1px solid gray; }
+  th, td { padding: 8px; }
+&lt;/style&gt;</pre></div><div class="in" style="--d:3"><div class="navegador"><header>horario.html</header><div style="font-size:25px"><div class="antes sin"><table class=""><thead><tr><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Lunes</td><td>18:00</td></tr><tr><td>Jueves</td><td>20:00</td></tr></tbody></table></div><div class="despues sin"><table class="lineas"><thead><tr><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Lunes</td><td>18:00</td></tr><tr><td>Jueves</td><td>20:00</td></tr></tbody></table></div></div></div><button type="button" class="accion" data-alterna="Quitar CSS">Agregar CSS</button></div></div>
+  <p class="remate in" style="--d:6">HTML pone los datos; CSS dibuja las líneas</p>
+  <div class="notes"><p>(2 min) El bloque style va dentro de head, como en la sesión 1. border dibuja la línea, border-collapse une las líneas dobles y padding deja aire dentro de la celda. Hoy basta con copiarlo: CSS se estudia a fondo desde la sesión 6.</p></div>
+</section>
+
+<section class="step hoja" id="colspan">
+  <h2>Una celda que ocupa dos columnas</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>horario.html</header><pre class="web antes" style="font-size:25px;line-height:1.5;padding:18px 24px">&lt;tr&gt;
+  &lt;td&gt;19:30&lt;/td&gt;
+  &lt;td&gt;Receso&lt;/td&gt;
+  &lt;td&gt;Receso&lt;/td&gt;
+&lt;/tr&gt;</pre><pre class="web despues" style="font-size:25px;line-height:1.5;padding:18px 24px">&lt;tr&gt;
+  &lt;td&gt;19:30&lt;/td&gt;
+  &lt;td colspan="2"&gt;Receso&lt;/td&gt;
+&lt;/tr&gt;
+</pre></div><div class="in" style="--d:3"><div class="navegador"><header>horario.html</header><div style="font-size:25px"><div class="antes sin"><table class="lineas"><thead><tr><th>Hora</th><th>Lunes</th><th>Martes</th></tr></thead><tbody><tr><td>18:00</td><td>HTML</td><td>Redes</td></tr><tr><td>19:30</td><td>Receso</td><td>Receso</td></tr></tbody></table></div><div class="despues sin"><table class="lineas"><thead><tr><th>Hora</th><th>Lunes</th><th>Martes</th></tr></thead><tbody><tr><td>18:00</td><td>HTML</td><td>Redes</td></tr><tr><td>19:30</td><td colspan="2" class="unida">Receso</td></tr></tbody></table></div></div></div><button type="button" class="accion" data-alterna="Separar las celdas">Unir las celdas</button></div></div>
+  <p class="remate in" style="--d:6">Si una celda ocupa dos lugares, borra la que sobra</p>
+  <div class="notes"><p>(2 min) colspan viene de column span: cuántas columnas ocupa. Al unir dos celdas se borra la que sobra; si se deja, la fila se sale de la tabla. Contar siempre: 1 + 2 = 3 columnas.</p></div>
+</section>
+
+<section class="step hoja" id="rowspan">
+  <h2>Una celda que ocupa dos filas</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>horario.html</header><pre class="web antes" style="font-size:23px;line-height:1.5;padding:18px 24px">&lt;tr&gt;
+  &lt;td&gt;18:00&lt;/td&gt;
+  &lt;td&gt;HTML&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+  &lt;td&gt;19:00&lt;/td&gt;
+  &lt;td&gt;HTML&lt;/td&gt;
+&lt;/tr&gt;</pre><pre class="web despues" style="font-size:23px;line-height:1.5;padding:18px 24px">&lt;tr&gt;
+  &lt;td&gt;18:00&lt;/td&gt;
+  &lt;td rowspan="2"&gt;HTML&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+  &lt;td&gt;19:00&lt;/td&gt;
+&lt;/tr&gt;
+</pre></div><div class="in" style="--d:3"><div class="navegador"><header>horario.html</header><div style="font-size:25px"><div class="antes sin"><table class="lineas"><thead><tr><th>Hora</th><th>Lunes</th></tr></thead><tbody><tr><td>18:00</td><td>HTML</td></tr><tr><td>19:00</td><td>HTML</td></tr></tbody></table></div><div class="despues sin"><table class="lineas"><thead><tr><th>Hora</th><th>Lunes</th></tr></thead><tbody><tr><td>18:00</td><td rowspan="2" class="unida">HTML</td></tr><tr><td>19:00</td></tr></tbody></table></div></div></div><button type="button" class="accion" data-alterna="Separar las celdas">Unir las celdas</button></div></div>
+  <p class="remate in" style="--d:6"><code>colspan</code> crece a lo ancho; <code>rowspan</code>, hacia abajo</p>
+  <div class="notes"><p>(2 min) Mismo truco, hacia abajo. La celda se escribe en la primera fila y ya no se repite en la segunda. Es opcional en el taller.</p></div>
+</section>
+
+<section class="step hoja" id="caza-tabla">
+  <h2>Caza el error: tablas</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="3" style="font-size:26px;line-height:1.42">&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Día&lt;/th&gt;&lt;th&gt;Hora&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Lunes&lt;/td&gt;&lt;td&gt;18:00&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Martes&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Jueves&lt;/td&gt;&lt;td&gt;20:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre></div></div>
+  <p class="remate pista">Falta una celda. Si no hay dato, escribe <code>&lt;td&gt;&lt;/td&gt;</code></p>
+  <div class="notes"><p>(2 min) Votar en el chat antes del clic. Es la línea 4: tiene una celda y las demás tienen dos. El navegador no avisa; solo deja un hueco.</p></div>
+</section>
+
+<section class="step hoja" id="practica">
+  <h2>Tu turno: escribe tu horario</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in"><div>Crea <code>horario.html</code><small>escribe <code style="font-size:22px">!</code> y pulsa Enter</small></div></li><li class="in" style="--d:1"><div>Dentro de body, crea la tabla<small><code style="font-size:22px">table&gt;tr*3&gt;td*2</code> y Enter</small></div></li><li class="in" style="--d:2"><div>Llena dos días de tu semana<small>en la primera fila, cambia <code style="font-size:22px">td</code> por <code style="font-size:22px">th</code></small></div></li></ol><button type="button" class="cronometro" data-cronometro="180"><span>3:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(3 min) La abreviatura crea tres filas con dos celdas cada una. Es solo práctica: no se entrega. El horario personal no conviene publicarlo, porque dice dónde está cada uno y a qué hora.</p></div>
+</section>
+
+<section class="step plena modulo" id="estructura">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Estructura</h2><p class="in" style="--d:2">Cada parte de la página en su lugar</p>
+  <div class="notes"><p>(1 min) Preguntar qué se repite en todas las páginas de un diario o de una tienda: el logo, el menú y el pie.</p></div>
+</section>
+
+<section class="step hoja" id="zonas-pagina">
+  <h2>Las zonas de una página</h2>
+  <div class="cuerpo" data-tour style="gap:44px"><div class="esquema in"><div data-z="0"><strong>Salinas</strong><p data-z="1">Inicio · Galería · Datos</p></div><div data-z="2"><strong>Qué visitar</strong><p>La Chocolatera, el malecón y la playa.</p></div><div data-z="3">Hecho por Ana</div></div><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>header</b>Encabezado: nombre del sitio</button></li><li><button type="button"><b>nav</b>Menú principal</button></li><li><button type="button"><b>main</b>Lo propio de esta página</button></li><li><button type="button"><b>footer</b>Pie: autoría y contacto</button></li></ol></div>
+  <p class="remate in" style="--d:3"><code>head</code> no se ve. <code>header</code> sí.</p>
+  <div class="notes"><p>(4 min) Comparar con una carta: membrete, contenido y firma. Aquí el menú está dentro del encabezado, que es lo más común, pero también puede ir fuera. No confundir header con head: head guarda la configuración y no se ve; header es la parte de arriba de la página.</p></div>
+</section>
+
+<section class="step hoja" id="codigo">
+  <h2>La estructura en código</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.3"><header>index.html</header><pre class="web" data-teclea style="font-size:18px;line-height:1.5;padding:18px 24px">&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Salinas&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href="index.html"&gt;Inicio&lt;/a&gt;
+      &lt;a href="datos.html"&gt;Datos&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;p&gt;Mi playa favorita.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;Hecho por Ana&lt;/footer&gt;
+&lt;/body&gt;</pre></div><div class="navegador sigue"><header>index.html</header><div style="font-size:26px"><p class="t1">Salinas</p><p><u>Inicio</u> <u>Datos</u></p><p style="margin:16px 0">Mi playa favorita.</p><p>Hecho por Ana</p></div></div></div>
+  <div class="notes"><p>(3 min) Todo va dentro de body. Seguir la sangría para ver qué está dentro de qué. En la sesión anterior el menú iba en un párrafo; desde hoy va en nav.</p></div>
+</section>
+
+<section class="step hoja" id="igual">
+  <h2>¿Qué cambia en la pantalla?</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana in" style="flex:1.35"><header>index.html</header><pre class="web antes" style="font-size:24px;line-height:1.5;padding:18px 24px">&lt;div&gt;
+  &lt;h1&gt;Salinas&lt;/h1&gt;
+  &lt;div&gt;…&lt;/div&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;p&gt;Mi playa favorita.&lt;/p&gt;
+&lt;/div&gt;</pre><pre class="web despues" style="font-size:24px;line-height:1.5;padding:18px 24px">&lt;header&gt;
+  &lt;h1&gt;Salinas&lt;/h1&gt;
+  &lt;nav&gt;…&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;p&gt;Mi playa favorita.&lt;/p&gt;
+&lt;/main&gt;</pre></div><div class="in" style="--d:3"><div class="navegador"><header>index.html</header><div style="font-size:25px"><div class="antes sin"><p class="t1">Salinas</p><p><u>Inicio</u> <u>Datos</u></p><p style="margin-top:14px">Mi playa favorita.</p></div><div class="despues sin"><p class="t1">Salinas</p><p><u>Inicio</u> <u>Datos</u></p><p style="margin-top:14px">Mi playa favorita.</p></div></div></div><button type="button" class="accion" data-alterna="Volver a div">Usar header, nav y main</button></div></div>
+  <p class="remate in" style="--d:6">Se ve igual, pero ahora se entiende qué es cada parte</p>
+  <div class="notes"><p>(3 min) Pedir una apuesta antes del clic. La página se ve igual, pero el código ahora explica qué es cada parte. Quien usa un lector de pantalla puede saltar directo al contenido, los buscadores entienden mejor la página y es más fácil darle estilos. div no está mal: sirve cuando ninguna otra etiqueta describe el grupo.</p></div>
+</section>
+
+<section class="step hoja" id="dentro">
+  <h2>Para ordenar lo que va en main</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>section</b><span>Un tema de la página</span><span>“Qué comer”, con su <code>h2</code></span></li><li class="in" style="--d:4"><b>article</b><span>Se entiende por sí solo</span><span>Una noticia o una receta</span></li><li class="in" style="--d:8"><b>aside</b><span>Información relacionada</span><span>Un dato curioso al costado</span></li></ul></div>
+  <p class="remate in" style="--d:11">¿Dudas? Empieza con <code>section</code> y un <code>h2</code></p>
+  <div class="notes"><p>(3 min) Prueba rápida para article: si se pudiera compartir solo y se entendiera, es un article. section agrupa un tema y normalmente empieza con un título. aside no se coloca solo al costado: la posición se da con CSS.</p></div>
+</section>
+
+<section class="step hoja" id="repite">
+  <h2>¿Qué se repite y qué cambia?</h2><p class="sub">Haz clic en el menú</p>
+  <div class="cuerpo" data-sitio><ul class="archivos in"><li>mi-sitio</li><li data-archivo="index.html">index.html</li><li data-archivo="galeria.html">galeria.html</li><li data-archivo="datos.html">datos.html</li><li class="carpeta">img</li></ul><div class="navegador in" style="flex:2;--d:2"><header data-direccion>index.html</header><div><p class="menu"><button type="button" data-ir="index.html">Inicio</button><button type="button" data-ir="galeria.html">Galería</button><button type="button" data-ir="datos.html">Datos</button></p><div class="sin zona-main" data-pagina="index.html"><h3>Salinas</h3><p>Mi playa favorita de Ecuador.</p></div><div class="sin zona-main" data-pagina="galeria.html"><h3>Galería</h3><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg></div><div class="sin zona-main" data-pagina="datos.html"><table class="lineas"><caption>Salinas durante el año</caption><thead><tr><th>Mes</th><th>Clima</th><th>Visitantes</th></tr></thead><tbody><tr><td>Febrero</td><td>Cálido</td><td>Muchos</td></tr><tr><td>Agosto</td><td>Fresco</td><td>Pocos</td></tr></tbody></table></div><p class="pie">Hecho por Ana</p></div></div></div>
+  <p class="remate in" style="--d:5">Solo cambia <code>main</code></p>
+  <div class="notes"><p>(3 min) Pedir a alguien que diga dónde hacer clic. El menú y el pie son iguales en las tres páginas; solo cambia lo marcado, que es main. Por ahora se copian a mano en cada archivo. Con PHP se escribirán una sola vez.</p></div>
+</section>
+
+<section class="step hoja" id="caza-estructura">
+  <h2>Caza el error: estructura</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>index.html</header><pre class="web" data-caza="3" style="font-size:26px;line-height:1.42">&lt;body&gt;
+  &lt;header&gt;&lt;h1&gt;Salinas&lt;/h1&gt;&lt;/header&gt;
+  &lt;main&gt;&lt;p&gt;Mi playa favorita.&lt;/p&gt;&lt;/main&gt;
+  &lt;main&gt;&lt;p&gt;Qué comer.&lt;/p&gt;&lt;/main&gt;
+  &lt;footer&gt;Hecho por Ana&lt;/footer&gt;
+&lt;/body&gt;</pre></div></div>
+  <p class="remate pista">Un solo <code>main</code> por página. Dentro, usa <code>section</code>.</p>
+  <div class="notes"><p>(2 min) Es la línea 4. Los dos temas van dentro del mismo main, cada uno en su section.</p></div>
+</section>
+
+<section class="step hoja" id="cual">
+  <h2>¿Qué escribo?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="&lt;nav&gt;">Agrupar los enlaces del menú <b>?</b></button></li><li><button type="button" data-respuesta="&lt;caption&gt;">Poner título a una tabla <b>?</b></button></li><li><button type="button" data-respuesta="colspan">Unir dos celdas de una fila <b>?</b></button></li><li><button type="button" data-respuesta="&lt;footer&gt;">Mostrar quién hizo la página <b>?</b></button></li><li><button type="button" data-respuesta="&lt;section&gt;">Separar “Qué comer” de “Qué visitar” <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(2 min) Responder en el chat; un clic muestra la respuesta.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Taller</h2><p class="in" style="--d:2">Mi sitio con tabla y estructura</p>
+  <div class="notes"><p>Transición. Compartir el documento por el aula virtual. Es individual y continúa la carpeta mi-sitio.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo" data-sitio><ul class="archivos in"><li>mi-sitio</li><li data-archivo="index.html">index.html</li><li data-archivo="galeria.html">galeria.html</li><li data-archivo="datos.html">datos.html</li><li class="carpeta">img</li></ul><div class="navegador in" style="flex:2;--d:2"><header data-direccion>index.html</header><div><p class="menu"><button type="button" data-ir="index.html">Inicio</button><button type="button" data-ir="galeria.html">Galería</button><button type="button" data-ir="datos.html">Datos</button></p><div class="sin zona-main" data-pagina="index.html"><h3>Salinas</h3><p>Mi playa favorita de Ecuador.</p></div><div class="sin zona-main" data-pagina="galeria.html"><h3>Galería</h3><svg class="foto" viewBox="0 0 300 170" role="img" aria-label="Playa de Salinas al atardecer"><rect width="300" height="170" fill="#fbd9a0"/><circle cx="215" cy="78" r="27" fill="#f5833c"/><rect y="84" width="300" height="50" fill="#1e8fa8"/><path d="M0 98q15-7 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#9fdbe4" stroke-width="3"/><path d="M0 126q75-20 150-4t150-6v54H0z" fill="#ecd3a0"/></svg></div><div class="sin zona-main" data-pagina="datos.html"><table class="lineas"><caption>Salinas durante el año</caption><thead><tr><th>Mes</th><th>Clima</th><th>Visitantes</th></tr></thead><tbody><tr><td>Febrero</td><td>Cálido</td><td>Muchos</td></tr><tr><td>Agosto</td><td>Fresco</td><td>Pocos</td></tr></tbody></table></div><p class="pie">Hecho por Ana</p></div></div></div>
+  <p class="remate in" style="--d:5">La tabla trata de tu tema</p>
+  <div class="notes"><p>(1 min) Abrir la página Datos con el menú. Dar ideas de tabla para otros temas: jugadores y goles, canciones y duración, recetas y tiempo, precios por tamaño.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in" style="--d:0"><div>Elige la etiqueta<small>calienta con la tabla del documento</small></div></li><li class="in" style="--d:1"><div>Ordena tus páginas<small><code style="font-size:22px">header</code>, <code style="font-size:22px">nav</code>, <code style="font-size:22px">main</code> y <code style="font-size:22px">footer</code></small></div></li><li class="in" style="--d:2"><div>Crea <code>datos.html</code><small>con una tabla de tu tema y sus líneas</small></div></li><li class="in" style="--d:3"><div>Quita una celda y corrígela<small>anota qué pasó</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1740"><span>29:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(29 min) Tiempos: 4, 8, 12 (tabla 8 y líneas 4) y 5 minutos. Problemas frecuentes: escribir header dentro de head, olvidar cerrar main antes de footer, o agregar Datos al menú de una sola página. Quien termine antes puede hacer el reto extra.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿En qué se diferencian <code>th</code> y <code>td</code>?</li><li class="in" style="--d:2">¿En qué se diferencian <code>head</code> y <code>header</code>?</li><li class="in" style="--d:4">Si <code>div</code> se ve igual, ¿por qué usar <code>main</code>?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) th es un encabezado y td es un dato. 2) head guarda la configuración y no se ve; header es la parte de arriba de la página. 3) Porque indica qué es esa parte: ayuda a los lectores de pantalla, a los buscadores y a quien lee el código.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El taller, en un archivo .zip</span></li><li class="in" style="--d:4"><b>Practica</b><span>Divide tu portada en dos <code>section</code></span></li><li class="in" style="--d:8"><b>Piensa</b><span>¿Qué le preguntarías a quien visita tu sitio?</span></li></ul></div>
+  <div class="notes"><p>(2 min) La próxima sesión trata de formularios: cajas de texto, opciones y botones. Las preguntas que piensen serán los campos de su formulario.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2>
+  <div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics" target="_blank" rel="noopener">Conceptos básicos de las tablas (MDN)</a></li><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Structuring_documents" target="_blank" rel="noopener">Estructura de los documentos (MDN)</a></li><li style="font-size:26px"><a href="https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/main" target="_blank" rel="noopener">El elemento main (MDN)</a></li><li style="font-size:26px"><a href="https://www.w3.org/WAI/tutorials/tables/" target="_blank" rel="noopener">Tablas accesibles (W3C, en inglés)</a></li><li style="font-size:26px"><a href="https://www.w3.org/WAI/tutorials/page-structure/" target="_blank" rel="noopener">Estructura de la página (W3C, en inglés)</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

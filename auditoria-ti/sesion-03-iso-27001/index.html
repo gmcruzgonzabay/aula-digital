@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 3: ISO 27001 · Auditoría TI</title>
+<meta name="description" content="Auditoría TI, Universidad Ecotec. ISO 27001 como criterio de auditoría.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../../programacion-iii/compartido/web.css?v=7">
+<link rel="stylesheet" href="../compartido/auditoria.css?v=3">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 3</p>
+  <h1>ISO 27001</h1>
+  <p class="materia">Auditoría TI · Fundamentos</p>
+  <div class="notes"><p>(1 min) Bienvenida. Hasta hoy el criterio era una política de la empresa. Hoy se usa una norma internacional.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">Una tienda te dice:<br>“Tus datos están<br>seguros con nosotros”</h2><p class="texto in" style="--d:4">¿Qué le pedirías para creerle?</p>
+  <div class="notes"><p>(2 min) Recoger respuestas en el chat. "Seguro" significa algo distinto para cada quien: hace falta una lista común de lo que hay que revisar. Para eso sirve una norma.</p></div>
+</section>
+
+<section class="step hoja" id="recuerda">
+  <h2>¿Qué recuerdas?</h2><p class="sub">Sesión 2 en cuatro preguntas</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Alcance">Lo que entra y lo que no entra en una auditoría <b>?</b></button></li><li><button type="button" data-respuesta="Seguimiento">La fase que comprueba si se corrigió <b>?</b></button></li><li><button type="button" data-respuesta="Nombres">Buscar por código evita confundir… <b>?</b></button></li><li><button type="button" data-respuesta="Evidencia">Hecho, medida, criterio y… <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Responder en el chat; un clic muestra la respuesta. Comentar un hallazgo bien escrito del taller 2, sin decir de qué equipo es.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:16"><i>16'</i><span>Qué es</span></li><li style="--m:19"><i>19'</i><span>Cómo se organiza</span></li><li style="--m:11"><i>11'</i><span>Usarla al auditar</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: revisar doce controles de Amancay Market con evidencia</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 88 minutos de los 90. Si falta tiempo, saltar "¿A qué grupo pertenece?".</p></div>
+</section>
+
+<section class="step plena modulo" id="que-es">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Qué es ISO 27001</h2><p class="in" style="--d:2">Una forma ordenada de cuidar la información</p>
+  <div class="notes"><p>(1 min) ISO publica normas internacionales. La edición vigente de esta norma es la de 2022, con un cambio menor de 2024 sobre cambio climático.</p></div>
+</section>
+
+<section class="step hoja" id="tres">
+  <h2>Qué se protege</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Confidencialidad</b><span>Solo la ve quien debe</span><span>Falla: una lista de clientes publicada</span></li><li class="in" style="--d:4"><b>Integridad</b><span>Es correcta y nadie la altera</span><span>Falla: un precio cambiado sin permiso</span></li><li class="in" style="--d:8"><b>Disponibilidad</b><span>Está cuando se necesita</span><span>Falla: la tienda en línea caída</span></li></ul></div>
+  <p class="remate in" style="--d:11">Un mismo problema puede afectar a más de una</p>
+  <div class="notes"><p>(4 min) Pedir otro ejemplo de cada una con sistemas que usan a diario: el banco, la universidad, el correo.</p></div>
+</section>
+
+<section class="step hoja" id="cual-fallo">
+  <h2>¿Qué falló?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Integridad">Alguien subió notas que no eran las correctas <b>?</b></button></li><li><button type="button" data-respuesta="Disponibilidad">El servidor se dañó y no había copia <b>?</b></button></li><li><button type="button" data-respuesta="Confidencialidad">Un correo con sueldos llegó a otra persona <b>?</b></button></li><li><button type="button" data-respuesta="Disponibilidad">Un virus cifró todos los archivos <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Votar en el chat antes de cada clic. El último caso puede afectar también a la confidencialidad, si además copiaron los archivos, y a la integridad.</p></div>
+</section>
+
+<section class="step hoja" id="sgsi">
+  <h2>No es un programa que se instala</h2>
+  <div class="cuerpo" data-tour style="gap:44px"><p class="definicion in">Un <span data-z="0">sistema de gestión</span> con el que la organización <span data-z="1">conoce sus riesgos</span>, <span data-z="2">aplica controles</span> y <span data-z="3">mejora</span> de forma continua.</p><ol class="guia amplia in" style="--d:2"><li><button type="button"><b>Sistema de gestión</b>Personas, reglas y tareas</button></li><li><button type="button"><b>Riesgos</b>Qué puede salir mal</button></li><li><button type="button"><b>Controles</b>Lo que reduce el riesgo</button></li><li><button type="button"><b>Mejora</b>Se revisa y se corrige</button></li></ol></div>
+  <div class="notes"><p>(4 min) En la norma se llama sistema de gestión de la seguridad de la información, SGSI. No es solo tarea de TI: la gerencia decide, da recursos y responde.</p></div>
+</section>
+
+<section class="step hoja" id="mitos">
+  <h2>¿Verdadero o falso?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Falso">Solo sirve para empresas grandes <b>?</b></button></li><li><button type="button" data-respuesta="Verdadero">Una empresa puede usarla sin certificarse <b>?</b></button></li><li><button type="button" data-respuesta="Falso">Con el certificado ya no hay incidentes <b>?</b></button></li><li><button type="button" data-respuesta="Falso">El certificado lo entrega ISO <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(4 min) 1) Sirve para cualquier tamaño. 2) Se puede usar como guía sin pedir el certificado. 3) Muestra que se gestiona el riesgo, no que desaparece. 4) ISO escribe la norma; certifican organismos independientes. Al ver un certificado hay que leer su alcance: puede cubrir una sola oficina o un solo servicio.</p></div>
+</section>
+
+<section class="step plena modulo" id="como">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Cómo se organiza</h2><p class="in" style="--d:2">Dos partes: lo obligatorio y la lista de controles</p>
+  <div class="notes"><p>(1 min) La norma es más corta de lo que parece. Se entiende con dos piezas.</p></div>
+</section>
+
+<section class="step hoja" id="clausulas">
+  <h2>Cláusulas 4 a 10: lo que siempre se hace</h2>
+  <div class="cuerpo viaje" data-tour><ul class="cajas-viaje in"><li data-z="0">4 a 7</li><li data-z="1">8</li><li data-z="2">9</li><li data-z="3">10</li></ul><ol class="guia in" style="--d:2"><li><button type="button"><b>4 a 7</b>Preparar: contexto, liderazgo, plan y recursos</button></li><li><button type="button"><b>8</b>Operar: hacer lo planificado</button></li><li><button type="button"><b>9</b>Evaluar: medir y auditar por dentro</button></li><li><button type="button"><b>10</b>Mejorar: corregir lo que falló</button></li></ol></div>
+  <p class="remate in" style="--d:6">La cláusula 9 pide auditorías internas</p>
+  <div class="notes"><p>(4 min) Las cláusulas 1 a 3 son alcance, referencias y definiciones. De la 4 a la 10 son requisitos: para certificarse no se puede dejar ninguna fuera. La 9.2 pide auditorías internas: es el trabajo que se aprende en este curso.</p></div>
+</section>
+
+<section class="step hoja" id="anexo">
+  <h2>Anexo A: 93 controles para elegir</h2>
+  <div class="cuerpo"><ol class="agenda in grupos"><li style="--m:37"><i>37</i><span>Organizacionales</span><small>Políticas, proveedores, permisos</small></li><li style="--m:8"><i>8</i><span>Personas</span><small>Capacitación, salidas</small></li><li style="--m:14"><i>14</i><span>Físicos</span><small>Puertas, equipos, cables</small></li><li style="--m:34"><i>34</i><span>Tecnológicos</span><small>Respaldos, registros, redes</small></li></ol></div>
+  <p class="remate in" style="--d:8">El primer número dice el grupo: 5, 6, 7 u 8</p>
+  <div class="notes"><p>(3 min) Los números van del 5 al 8: 5 organizacionales, 6 personas, 7 físicos y 8 tecnológicos. Así, 8.13 es un control tecnológico. No todos se aplican: se eligen según los riesgos. ISO 27002 explica cómo poner en práctica cada uno.</p></div>
+</section>
+
+<section class="step hoja" id="grupo">
+  <h2>¿A qué grupo pertenece?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Personas">Capacitar al personal en seguridad <b>?</b></button></li><li><button type="button" data-respuesta="Tecnológico">Hacer copias de seguridad <b>?</b></button></li><li><button type="button" data-respuesta="Físico">Cerrar con tarjeta el cuarto de equipos <b>?</b></button></li><li><button type="button" data-respuesta="Organizacional">Aprobar una política de accesos <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Votar en el chat antes de cada clic. Hacer notar que solo uno de los cuatro es tecnológico: la seguridad no depende solo de programas.</p></div>
+</section>
+
+<section class="step hoja" id="controles">
+  <h2>Cuatro controles que ya conoces</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Control</th><th>Qué pide, en simple</th><th>En Amancay</th></tr></thead><tbody><tr><td>5.18</td><td>Dar y quitar permisos a tiempo</td><td>La cuenta de Marta</td></tr><tr><td>8.2</td><td>Limitar las cuentas especiales</td><td>Todas usan admin</td></tr><tr><td>8.13</td><td>Hacer y probar copias</td><td>Nunca probaron una</td></tr><tr><td>8.32</td><td>Aprobar los cambios</td><td>Pedro los sube directo</td></tr></tbody></table></div>
+  <p class="remate in" style="--d:9">Se cita el número; el texto de la norma tiene derechos</p>
+  <div class="notes"><p>(4 min) Son las situaciones de los talleres 1 y 2, ahora con un criterio reconocido. Los textos son resúmenes propios: la norma se compra y no se copia en los informes; se cita el número del control.</p></div>
+</section>
+
+<section class="step hoja" id="soa">
+  <h2>¿Y si un control no aplica?</h2>
+  <div class="cuerpo" style="gap:40px;align-items:stretch;padding:24px 0"><div class="ficha in"><b>Mala explicación</b><p>“No aplica porque es muy caro.”</p><small>El riesgo sigue ahí</small></div><div class="ficha es in" style="--d:3"><b>Buena explicación</b><div class="antes"><p>¿Cómo lo justificarías?</p></div><div class="despues"><p>“No aplica: ningún proveedor programa para la empresa.”</p><small>Control 8.30, comprobado en contratos</small></div><button type="button" class="accion" data-alterna="Ocultar el ejemplo">Ver un ejemplo</button></div></div>
+  <p class="remate in" style="--d:6">Descartar un control exige una razón comprobable</p>
+  <div class="notes"><p>(4 min) La lista de controles elegidos y descartados, con su explicación, se llama Declaración de Aplicabilidad, SoA en inglés. Es uno de los primeros documentos que pide quien audita. "Es caro" o "no hay tiempo" no son razones para descartar un control.</p></div>
+</section>
+
+<section class="step plena modulo" id="auditar">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Usarla al auditar</h2><p class="in" style="--d:2">De un control a una prueba</p>
+  <div class="notes"><p>(1 min) Es la misma cadena de la sesión 1. Ahora el criterio viene de la norma.</p></div>
+</section>
+
+<section class="step hoja" id="puente">
+  <h2>Del control a la prueba</h2>
+  <div class="cuerpo viaje" data-tour><ul class="cajas-viaje in"><li data-z="0">Control</li><li data-z="1">Pregunta</li><li data-z="2">Evidencia</li><li data-z="3">Resultado</li></ul><ol class="guia in" style="--d:2"><li><button type="button"><b>Control</b>7.7: escritorio y pantalla limpios</button></li><li><button type="button"><b>Pregunta</b>¿Bloquean la pantalla al salir?</button></li><li><button type="button"><b>Evidencia</b>Recorrido y ajustes de diez equipos</button></li><li><button type="button"><b>Resultado</b>Ocho sí y dos no: parcial</button></li></ol></div>
+  <p class="remate in" style="--d:6">Convierte cada control en una pregunta</p>
+  <div class="notes"><p>(4 min) Repetir el recorrido con 8.5, el inicio de sesión seguro: ¿las cuentas piden un segundo paso? ¿Qué evidencia pedirían? La configuración de una muestra de cuentas.</p></div>
+</section>
+
+<section class="step hoja" id="resultados">
+  <h2>¿Qué resultado le pones?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Cumple">Las cámaras guardan los 30 días que pide la regla <b>?</b></button></li><li><button type="button" data-respuesta="Parcial">Seis de diez portátiles tienen el disco cifrado <b>?</b></button></li><li><button type="button" data-respuesta="No cumple">El wifi conserva la contraseña de fábrica <b>?</b></button></li><li><button type="button" data-respuesta="Sin evidencia">“Siempre borramos los discos viejos”, dicen <b>?</b></button></li></ul></div>
+  <p class="remate in" style="--d:3">Sin evidencia no es lo mismo que no cumple</p>
+  <div class="notes"><p>(4 min) La última es la más importante. "Sin evidencia" no significa que no cumple: significa que todavía no se sabe. En una certificación se usan otras palabras, como no conformidad mayor o menor.</p></div>
+</section>
+
+<section class="step hoja" id="informe">
+  <h2>¿Qué línea exagera?</h2><p class="sub">Haz clic en la línea que falla</p>
+  <div class="cuerpo"><div class="ventana in"><header>Borrador del informe</header><pre data-caza="3" style="font-size:26px;line-height:1.45">Se revisaron 20 de los 93 controles.
+La revisión se hizo el 30 de noviembre de 2026.
+Cinco controles no se cumplen.
+Por lo tanto, la empresa cumple ISO 27001.
+Falta evidencia de cuatro controles.</pre></div></div>
+  <p class="remate pista">No concluyas más de lo que revisaste</p>
+  <div class="notes"><p>(2 min) Es la cuarta línea. Con veinte controles no se puede concluir nada sobre toda la norma, y además hay cinco que no se cumplen. Es otro ejemplo, no el resultado del taller. Volverá a aparecer en el cierre del taller.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Taller</h2><p class="in" style="--d:2">Doce controles en Amancay Market</p>
+  <div class="notes"><p>Transición. Compartir por el aula virtual el Word y el Excel. Mismos equipos de tres, con roles nuevos.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Control</th><th>Lo que vio el equipo</th><th>Resultado</th><th>¿Por qué?</th></tr></thead><tbody><tr><td>5.1</td><td>Política aprobada y enviada a los 120 empleados</td><td>Cumple</td><td>Hay documento y prueba de envío</td></tr><tr><td>5.9</td><td>Lista de equipos sin el servidor en la nube</td><td>¿?</td><td></td></tr></tbody></table></div>
+  <p class="remate in" style="--d:6">Una fila ya está resuelta. Tu equipo hace las otras once.</p>
+  <div class="notes"><p>(1 min) Mostrar las tres hojas del Excel: Léeme, Revisión y Resumen. El resultado se elige de una lista. El resumen se calcula solo.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in" style="--d:0"><div>Digan qué falló<small>en Word: cinco casos para calentar</small></div></li><li class="in" style="--d:1"><div>Revisen los controles<small>en Excel: resultado y por qué</small></div></li><li class="in" style="--d:2"><div>Elijan tres prioridades<small>en Word: qué falta y a quién afecta</small></div></li><li class="in" style="--d:3"><div>Respondan a la gerencia<small>¿puede anunciar que cumple?</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1740"><span>29:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(29 min) Tiempos: 4, 13, 7 y 5 minutos. Sugerir que se repartan los once controles y al final revisen juntos los dudosos. Problema frecuente: poner "No cumple" cuando solo falta evidencia.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿Qué tres cosas se protegen?</li><li class="in" style="--d:2">¿Qué parte de la norma es obligatoria?</li><li class="in" style="--d:4">¿En qué se diferencian “no cumple” y “sin evidencia”?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) Confidencialidad, integridad y disponibilidad. 2) Las cláusulas 4 a 10; los controles del Anexo A se eligen según el riesgo. 3) En el primero la evidencia muestra que no se hace; en el segundo todavía no se sabe.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El Word y el Excel del equipo</span></li><li class="in" style="--d:4"><b>Busca</b><span>Una empresa que diga tener ISO 27001 y el alcance de su certificado</span></li><li class="in" style="--d:8"><b>Piensa</b><span>¿Quién decide en qué se gasta el dinero de TI?</span></li></ul></div>
+  <div class="notes"><p>(2 min) La próxima sesión trata de COBIT 2019: cómo se gobierna TI y quién decide. Solo se busca información pública de la empresa.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2>
+  <div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:25px"><a href="https://www.iso.org/es/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, página oficial (ISO)</a></li><li style="font-size:25px"><a href="https://blog.ansi.org/anab/iso-iec-27001-2013-2022-comparison/" target="_blank" rel="noopener">Diferencias entre las ediciones 2013 y 2022 (ANAB, en inglés)</a></li><li style="font-size:25px"><a href="https://advisera.com/iso27001/annex-a-controls/" target="_blank" rel="noopener">Controles del Anexo A, uno por uno (Advisera, en inglés)</a></li><li style="font-size:25px"><a href="https://www.isms.online/iso-27001/annex-a/" target="_blank" rel="noopener">Qué cambió en el Anexo A (ISMS.online, en inglés)</a></li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase. Las descripciones de los controles son resúmenes propios. Amancay Market es una empresa ficticia.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../../programacion-iii/compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

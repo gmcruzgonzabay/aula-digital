@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrador: diapositivas de PHP y MySQL · Programación III</title>
+<meta name="description" content="Programación III, Universidad Ecotec. Desarrollo web con HTML, PHP y MySQL.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../compartido/web.css?v=7">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<!-- Borrador: diapositivas retiradas de la sesión 1, para usarlas en las unidades de PHP y MySQL. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step plena modulo" id="php">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">PHP</h2><p class="in" style="--d:2">Páginas que cambian según quién las pide</p>
+  <div class="notes"><p>Transición. Con HTML puro, todos ven lo mismo. Para saludar a cada persona por su nombre hace falta un lenguaje de programación en el servidor.</p></div>
+</section>
+
+<section class="step impacto" id="siete">
+  <p class="cifra in">7 de 10</p><ul class="diez" aria-hidden="true"><li class="si" style="--i:0"></li><li class="si" style="--i:1"></li><li class="si" style="--i:2"></li><li class="si" style="--i:3"></li><li class="si" style="--i:4"></li><li class="si" style="--i:5"></li><li class="si" style="--i:6"></li><li style="--i:7"></li><li style="--i:8"></li><li style="--i:9"></li></ul><p class="texto in" style="--d:2">sitios cuyo lenguaje de servidor se conoce usan PHP</p><ul class="etiquetas in" style="--d:4"><li>Nació en 1995</li><li>Es gratuito</li><li>WordPress está hecho con PHP</li></ul>
+  <div class="notes"><p>(1 min) W3Techs registró 70,8 % en julio de 2026. Ojo: es sobre los sitios cuyo lenguaje de servidor se puede identificar, no sobre toda la web. Rasmus Lerdorf lo creó para contar visitas a su currículum en línea y lo publicó en 1995.</p></div>
+</section>
+
+<section class="step hoja" id="php-paso">
+  <h2>PHP calcula y escribe HTML</h2>
+  <div class="cuerpo" data-pasos="[[0, {}], [1, {&quot;nombre&quot;: &quot;'Ana'&quot;}], [2, {&quot;nombre&quot;: &quot;'Ana'&quot;, &quot;suma&quot;: &quot;17&quot;}], [3, {&quot;nombre&quot;: &quot;'Ana'&quot;, &quot;suma&quot;: &quot;17&quot;, &quot;nota&quot;: &quot;8.5&quot;}], [4, {&quot;nombre&quot;: &quot;'Ana'&quot;, &quot;suma&quot;: &quot;17&quot;, &quot;nota&quot;: &quot;8.5&quot;}, &quot;Ana: 8.5&quot;]]"><div class="ventana in" style="flex:1.6"><header>notas.php</header><pre class="web" style="font-size:24px;line-height:1.6;padding:22px 12px">&lt;?php
+$nombre = 'Ana';
+$suma = 9 + 8;
+$nota = $suma / 2;
+echo "&lt;p&gt;$nombre: $nota&lt;/p&gt;";
+?&gt;</pre></div><div class="in" style="--d:2"><ul class="memoria"><li data-v="nombre"><b>$nombre</b><span>–</span></li><li data-v="suma"><b>$suma</b><span>–</span></li><li data-v="nota"><b>$nota</b><span>–</span></li><li class="salida"><small>Navegador</small><span></span></li></ul><button type="button" class="accion">Siguiente paso</button></div></div>
+  <div class="notes"><p>(4 min) Con el botón pasa a modo manual. El código PHP va entre &lt;?php y ?&gt;. Las variables empiezan con $ y cada instrucción termina en punto y coma. echo escribe en la página; con comillas dobles, reemplaza las variables por su valor.</p></div>
+</section>
+
+<section class="step hoja" id="no-se-ve">
+  <h2>El navegador nunca ve tu PHP</h2>
+  <div class="cuerpo" style="gap:30px"><div class="ventana ejecuta in"><header>En el servidor: total.php</header><pre class="web" style="font-size:22px">&lt;h1&gt;Tu compra&lt;/h1&gt;
+&lt;?php
+$total = 3 * 5;
+echo "&lt;p&gt;Total: $total&lt;/p&gt;";
+?&gt;</pre></div><div class="ventana in" style="--d:4"><header>Lo que recibe el navegador</header><pre class="web" style="font-size:22px">&lt;h1&gt;Tu compra&lt;/h1&gt;
+&lt;p&gt;Total: 15&lt;/p&gt;
+
+
+&nbsp;</pre></div></div>
+  <p class="remate in" style="--d:6">PHP se ejecuta en el servidor. Solo viaja el resultado.</p>
+  <div class="notes"><p>(3 min) Preguntar antes de mostrar la derecha: ¿qué verá quien abra el código fuente de la página? Es importante para la seguridad: contraseñas y consultas se quedan en el servidor.</p></div>
+</section>
+
+<section class="step hoja" id="servidor-local">
+  <h2>¿Cómo se abre cada archivo?</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>pagina.html</b><span>Doble clic y listo</span><span>El navegador ya entiende HTML</span></li><li class="in" style="--d:4"><b>pagina.php</b><span>Necesita un servidor</span><span>Se abre en <code>localhost</code>, con XAMPP encendido</span></li></ul></div>
+  <p class="remate in" style="--d:3">XAMPP reúne Apache, PHP y la base de datos en tu computadora</p>
+  <div class="notes"><p>(4 min) localhost significa "esta misma computadora". Los archivos PHP van en la carpeta htdocs de XAMPP. Si hay XAMPP en el equipo del docente, mostrar en vivo total.php desde localhost y su código fuente en el navegador. Hoy el taller es solo HTML: no hace falta instalar nada. La instalación queda para la próxima sesión.</p></div>
+</section>
+
+<section class="step plena modulo" id="mysql">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">MySQL</h2><p class="in" style="--d:2">Los datos siguen ahí cuando cierras la página</p>
+  <div class="notes"><p>Transición. Las variables de PHP desaparecen cuando la página termina. Para recordar algo mañana hay que guardarlo.</p></div>
+</section>
+
+<section class="step hoja" id="tabla">
+  <h2>Los datos viven en tablas</h2>
+  <div class="cuerpo" data-tour><table class="tabla filas" style="flex:1.5"><caption>estudiantes</caption><thead><tr><th>id</th><th>nombre</th><th>ciudad</th><th>semestre</th></tr></thead><tbody><tr><td data-z="2">1</td><td data-z="0">Ana</td><td>Guayaquil</td><td>3</td></tr><tr data-z="1"><td data-z="2">2</td><td data-z="0">Luis</td><td>Manta</td><td>1</td></tr><tr><td data-z="2">3</td><td data-z="0">Sofía</td><td>Guayaquil</td><td>3</td></tr><tr><td data-z="2">4</td><td data-z="0">Diego</td><td>Manta</td><td>1</td></tr></tbody></table><ol class="guia amplia in" style="--d:6"><li><button type="button"><b>Columna</b>un tipo de dato</button></li><li><button type="button"><b>Fila</b>un estudiante completo</button></li><li><button type="button"><b>id</b>un número que no se repite</button></li></ol></div>
+  <div class="notes"><p>(4 min) Se parece a una hoja de cálculo, pero con reglas: cada columna acepta un solo tipo de dato. Preguntar: si hay dos estudiantes que se llaman Ana, ¿cómo los distinguimos? Por el id, que llamaremos clave primaria.</p></div>
+</section>
+
+<section class="step hoja" id="consultas">
+  <h2>SQL: pregúntale a la tabla</h2>
+  <div class="cuerpo" data-tour style="gap:36px"><table class="tabla in"><caption>estudiantes</caption><thead><tr><th>id</th><th>nombre</th><th>ciudad</th><th>semestre</th></tr></thead><tbody><tr data-z="2"><td>1</td><td data-z="0">Ana</td><td>Guayaquil</td><td>3</td></tr><tr data-z="1"><td>2</td><td data-z="0">Luis</td><td>Manta</td><td>1</td></tr><tr data-z="2"><td>3</td><td data-z="0">Sofía</td><td>Guayaquil</td><td>3</td></tr><tr data-z="1"><td>4</td><td data-z="0">Diego</td><td>Manta</td><td>1</td></tr></tbody></table>
+  <ol class="guia consultas"><li><button type="button"><b>Todos los nombres</b><code>SELECT nombre<br>FROM estudiantes;</code></button></li><li><button type="button"><b>Quienes viven en Manta</b><code>SELECT * FROM estudiantes<br>WHERE ciudad = 'Manta';</code></button></li><li><button type="button"><b>Quienes están en tercero</b><code>SELECT * FROM estudiantes<br>WHERE semestre = 3;</code></button></li></ol></div>
+  <div class="notes"><p>(4 min) SQL es el idioma y MySQL es el programa que lo entiende. SELECT dice qué columnas quiero, FROM de qué tabla y WHERE con qué condición. El asterisco significa todas las columnas. Pedir que propongan otra pregunta y decirla en SQL entre todos.</p></div>
+</section>
+
+<section class="step hoja" id="juntos">
+  <h2>Los tres en un solo archivo</h2>
+  <div class="cuerpo"><div class="ventana in" style="flex:2.3"><header>lista.php</header><pre class="web" style="font-size:19px;line-height:1.5;padding:16px 22px">&lt;h1&gt;Estudiantes&lt;/h1&gt;
+&lt;?php
+$db = new mysqli('localhost', 'root', '', 'clase');
+$filas = $db-&gt;query('SELECT nombre FROM estudiantes');
+foreach ($filas as $fila) {
+  echo "&lt;p&gt;{$fila['nombre']}&lt;/p&gt;";
+}
+?&gt;</pre></div><div class="navegador in" style="--d:4"><header>localhost</header><div><h3 style="font-size:34px">Estudiantes</h3><p class="in" style="--d:12">Ana</p><p class="in" style="--d:16">Luis</p><p class="in" style="--d:20">Sofía</p><p class="in" style="--d:24">Diego</p></div></div></div>
+  <p class="remate in" style="--d:28">No lo memorices: hoy basta con reconocer quién hace qué</p>
+  <div class="notes"><p>(2 min) Vista previa de lo que escribirán durante el curso. Pedir que señalen el HTML, el PHP y el SQL. El usuario root sin contraseña es el que trae XAMPP y solo sirve para practicar en la propia computadora, nunca en un sitio publicado. Si lo prueban en vivo y las tildes salen mal, agregar $db-&gt;set_charset('utf8mb4'); después de conectar.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">Entras a tu correo.<br>¿Cómo sabe la página<br>quién eres?</h2><p class="texto in" style="--d:4">Escribe tu idea en el chat</p>
+  <div class="notes"><p>(2 min) Leer dos o tres respuestas sin corregir. Idea para retomar: la página que ves no contiene tus datos; alguien los busca y la arma para ti. Volveremos a esta pregunta en el repaso.</p></div>
+</section>
+
+<section class="step hoja" id="donde">
+  <h2>¿Dónde trabaja cada una?</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in"><b>En tu navegador</b><span>HTML y CSS</span><span>Se abren con doble clic, sin instalar nada</span></li><li class="in" style="--d:4"><b>En el servidor</b><span>PHP y MySQL</span><span>Necesitan un servidor encendido</span></li></ul></div>
+  <p class="remate in" style="--d:8">Por eso empezamos con HTML: basta un editor y un navegador</p>
+  <div class="notes"><p>(2 min) Quien visita una página puede ver su HTML y su CSS, pero nunca el código PHP: solo recibe el resultado. Para mostrarlo, abrir cualquier sitio y elegir "Ver código fuente de la página".</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>
