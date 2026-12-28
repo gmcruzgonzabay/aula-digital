@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesión 4: COBIT 2019 · Auditoría TI</title>
+<meta name="description" content="Auditoría TI, Universidad Ecotec. COBIT 2019: gobierno y gestión de TI.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../programacion-iv/compartido/tema.css?v=4">
+<link rel="stylesheet" href="../../programacion-iii/compartido/web.css?v=7">
+<link rel="stylesheet" href="../compartido/auditoria.css?v=4">
+</head>
+<body class="impress-not-supported">
+<!-- Flechas o espacio: avanzar. P: consola del presentador con notas. -->
+<main id="impress" data-width="1280" data-height="720" data-max-scale="3" data-min-scale="0" data-perspective="1000" data-transition-duration="1200">
+
+<section class="step portada" id="espera" aria-label="Universidad Ecotec Online">
+</section>
+
+<section class="step titulo" id="inicio">
+  <p class="sesion">Sesión 4</p>
+  <h1>COBIT 2019</h1>
+  <p class="materia">Auditoría TI · Fundamentos</p>
+  <div class="notes"><p>(1 min) Bienvenida. ISO 27001 dijo cómo proteger la información. Hoy la pregunta es quién decide sobre toda la tecnología. Con esta sesión se cierra la unidad 1.</p></div>
+</section>
+
+<section class="step impacto" id="pregunta">
+  <h2 class="in">La tienda en línea<br>estuvo caída<br>todo un sábado</h2><p class="texto in" style="--d:4">¿Quién decidió cuánto podía estar caída?</p>
+  <div class="notes"><p>(2 min) Recoger respuestas en el chat. Muchas dirán "TI". Pero cuánto se puede perder y cuánto gastar para evitarlo es una decisión de negocio. Si nadie la tomó, ese es el problema.</p></div>
+</section>
+
+<section class="step hoja" id="recuerda">
+  <h2>¿Qué recuerdas?</h2><p class="sub">Sesión 3 en cuatro preguntas</p>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Disponibilidad">Las tres cosas que protege ISO 27001 empiezan por confidencialidad, integridad y… <b>?</b></button></li><li><button type="button" data-respuesta="Anexo A">La lista de controles de la norma se llama… <b>?</b></button></li><li><button type="button" data-respuesta="Aplicabilidad">Los controles elegidos y descartados se anotan en la Declaración de… <b>?</b></button></li><li><button type="button" data-respuesta="Sin evidencia">Solo hay una afirmación: el resultado es… <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Responder en el chat; un clic muestra la respuesta. Comentar la frase para la gerencia del taller 3 que mejor respetó lo revisado, sin decir de qué equipo es.</p></div>
+</section>
+
+<section class="step hoja" id="agenda">
+  <h2>Lo que vamos a realizar</h2>
+  <div class="cuerpo"><ol class="agenda in"><li style="--m:16"><i>16'</i><span>Qué es</span></li><li style="--m:19"><i>19'</i><span>Cómo se organiza</span></li><li style="--m:11"><i>11'</i><span>Usarlo al auditar</span></li><li style="--m:30"><i>30'</i><span>Taller</span></li><li style="--m:5"><i>5'</i><span>Cierre</span></li></ol></div>
+  <p class="remate in" style="--d:3">Meta: decir quién decide en Amancay Market</p>
+  <div class="notes"><p>(1 min) Con la apertura son unos 88 minutos de los 90. Si falta tiempo, saltar "¿En qué dominio?".</p></div>
+</section>
+
+<section class="step plena modulo" id="que-es">
+  <span class="numero" aria-hidden="true">1</span><h2 class="in">Qué es COBIT 2019</h2><p class="in" style="--d:2">Un marco para dirigir y controlar la tecnología</p>
+  <div class="notes"><p>(1 min) Lo publica ISACA, una asociación internacional de profesionales de auditoría, riesgo y gobierno de TI. 2019 es la edición.</p></div>
+</section>
+
+<section class="step hoja" id="definicion">
+  <h2>No es solo para el área de TI</h2>
+  <div class="cuerpo" data-tour style="gap:44px"><p class="definicion in">Un marco para <span data-z="0">gobernar y gestionar</span> la <span data-z="1">información y la tecnología</span> de <span data-z="2">toda la organización</span>, de modo que <span data-z="3">genere valor</span>.</p><ol class="guia in" style="--d:2"><li><button type="button"><b>Gobernar y gestionar</b>Decidir el rumbo y hacerlo cumplir</button></li><li><button type="button"><b>Información y tecnología</b>Datos, sistemas y servicios</button></li><li><button type="button"><b>Toda la organización</b>También gerencia, ventas y finanzas</button></li><li><button type="button"><b>Valor</b>Beneficios con riesgo y costo razonables</button></li></ol></div>
+  <div class="notes"><p>(4 min) COBIT habla de I&amp;T, información y tecnología, esté donde esté: también la hoja de cálculo de ventas o un servicio contratado en la nube. No dice qué programa comprar.</p></div>
+</section>
+
+<section class="step hoja" id="dos-tareas">
+  <h2>Gobierno y gestión no son lo mismo</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Gobierno</b><span>Escucha lo que necesitan los interesados, fija la dirección y vigila</span><span>Lo hace el directorio</span><span>Verbos: evaluar, dirigir, monitorear</span></li><li class="in" style="--d:4"><b>Gestión</b><span>Planifica y hace el trabajo para seguir esa dirección</span><span>La hace la gerencia con sus equipos</span><span>Verbos: planificar, construir, operar, medir</span></li></ul></div>
+  <div class="notes"><p>(4 min) Comparar con un barco: el gobierno decide a qué puerto ir y comprueba que se va hacia allá; la gestión navega. En una empresa pequeña como Amancay no hay directorio formal: esa tarea la asumen los dueños o la gerencia general.</p></div>
+</section>
+
+<section class="step hoja" id="cual">
+  <h2>¿Gobierno o gestión?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Gobierno">Decidir si la empresa empezará a vender en otro país <b>?</b></button></li><li><button type="button" data-respuesta="Gestión">Instalar las actualizaciones del servidor <b>?</b></button></li><li><button type="button" data-respuesta="Gobierno">Pedir cada trimestre cuentas sobre los proyectos de TI <b>?</b></button></li><li><button type="button" data-respuesta="Gestión">Armar el calendario de turnos de soporte <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Votar en el chat antes de cada clic. Pista: el gobierno decide y vigila; la gestión ejecuta.</p></div>
+</section>
+
+<section class="step hoja" id="mitos">
+  <h2>¿Verdadero o falso?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="Falso">Una empresa se certifica en COBIT <b>?</b></button></li><li><button type="button" data-respuesta="Falso">COBIT reemplaza a ISO 27001 <b>?</b></button></li><li><button type="button" data-respuesta="Verdadero">Se adapta al tamaño y al riesgo de cada empresa <b>?</b></button></li><li><button type="button" data-respuesta="Falso">Hay que aplicar los 40 objetivos completos <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(4 min) 1) Se certifican personas, no organizaciones. 2) Se complementan: COBIT cubre todo el gobierno de TI e ISO 27001 profundiza en seguridad. 3) Para adaptarlo tiene los factores de diseño, como estrategia, tamaño o perfil de riesgo. 4) Se priorizan los que importan.</p></div>
+</section>
+
+<section class="step hoja" id="iso-cobit">
+  <h2>Dos preguntas distintas</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th></th><th>ISO 27001</th><th>COBIT 2019</th></tr></thead><tbody><tr><td>Pregunta</td><td>¿Está protegida la información?</td><td>¿La TI está bien dirigida y da valor?</td></tr><tr><td>Alcance</td><td>Seguridad de la información</td><td>Toda la información y la tecnología</td></tr><tr><td>Quién publica</td><td>ISO e IEC</td><td>ISACA</td></tr><tr><td>Certifica empresas</td><td>Sí</td><td>No</td></tr></tbody></table></div>
+  <p class="remate in" style="--d:8">En una auditoría pueden usarse las dos como criterio</p>
+  <div class="notes"><p>(3 min) Ejemplo: entregar un proyecto un año tarde no es un incidente de seguridad, pero sí un problema de gobierno y gestión de TI.</p></div>
+</section>
+
+<section class="step plena modulo" id="como">
+  <span class="numero" aria-hidden="true">2</span><h2 class="in">Cómo se organiza</h2><p class="in" style="--d:2">Cinco dominios, objetivos y componentes</p>
+  <div class="notes"><p>(1 min) Son tres ideas: dónde está cada tema, qué se necesita para lograrlo y por cuál empezar.</p></div>
+</section>
+
+<section class="step hoja" id="dominios">
+  <h2>40 objetivos en cinco dominios</h2>
+  <div class="cuerpo"><ol class="agenda in grupos"><li style="--m:5"><i>EDM</i><span>5 · Gobierno</span><small>Evaluar, dirigir y monitorear</small></li><li style="--m:14"><i>APO</i><span>14 · Planificar</span><small>Alinear y organizar: presupuesto, riesgos, proveedores</small></li><li style="--m:11"><i>BAI</i><span>11 · Construir</span><small>Proyectos, cambios, activos</small></li><li style="--m:6"><i>DSS</i><span>6 · Operar</span><small>Soporte, continuidad, seguridad</small></li><li style="--m:4"><i>MEA</i><span>4 · Vigilar</span><small>Medir desempeño y cumplimiento</small></li></ol></div>
+  <p class="remate in" style="--d:8">Un dominio es de gobierno; cuatro son de gestión</p>
+  <div class="notes"><p>(4 min) Cada objetivo tiene un código: BAI11 es el undécimo del dominio BAI, proyectos. Las siglas vienen del inglés. No hay que memorizar los 40: hay que saber buscar.</p></div>
+</section>
+
+<section class="step hoja" id="dominio-de">
+  <h2>¿En qué dominio?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="BAI">Desarrollar y lanzar la aplicación de reparto <b>?</b></button></li><li><button type="button" data-respuesta="DSS">Atender las solicitudes de ayuda del personal <b>?</b></button></li><li><button type="button" data-respuesta="APO">Preparar el plan de TI del próximo año <b>?</b></button></li><li><button type="button" data-respuesta="MEA">Revisar si TI está cumpliendo sus metas <b>?</b></button></li></ul></div>
+  <div class="notes"><p>(3 min) Votar en el chat antes de cada clic: EDM, APO, BAI, DSS o MEA.</p></div>
+</section>
+
+<section class="step hoja" id="componentes">
+  <h2>Siete piezas para lograr un objetivo</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Componente</th><th>Ejemplo: cambios en la tienda en línea</th></tr></thead><tbody><tr><td>Procesos</td><td>Pasos para pedir, probar y publicar</td></tr><tr><td>Estructuras organizativas</td><td>Quién aprueba</td></tr><tr><td>Políticas y marcos</td><td>“Nada se publica sin revisión”</td></tr><tr><td>Información</td><td>Registro de cada cambio</td></tr><tr><td>Cultura y conducta</td><td>Avisar un error sin ocultarlo</td></tr><tr><td>Personas y habilidades</td><td>Alguien que sepa probar</td></tr><tr><td>Servicios y aplicaciones</td><td>Un entorno de pruebas</td></tr></tbody></table></div>
+  <div class="notes"><p>(4 min) Los siete se llaman componentes del sistema de gobierno. Un proceso escrito no basta si nadie sabe quién aprueba o no hay dónde probar.</p></div>
+</section>
+
+<section class="step hoja" id="cascada">
+  <h2>¿Por cuál objetivo empezar?</h2>
+  <div class="cuerpo viaje" data-tour><ul class="cajas-viaje in"><li data-z="0">Necesidad</li><li data-z="1">Empresa</li><li data-z="2">TI</li><li data-z="3">Objetivo</li></ul><ol class="guia in" style="--d:2"><li><button type="button"><b>Necesidad</b>Los clientes quieren comprar desde el celular</button></li><li><button type="button"><b>Meta de la empresa</b>Ofrecer nuevos servicios a tiempo</button></li><li><button type="button"><b>Meta de TI</b>Entregar los proyectos en el plazo</button></li><li><button type="button"><b>COBIT</b>BAI11: proyectos</button></li></ol></div>
+  <p class="remate in" style="--d:6">Se empieza por lo que el negocio necesita</p>
+  <div class="notes"><p>(4 min) Se llama cascada de metas. COBIT trae 13 metas empresariales y 13 metas de alineamiento, las de TI. El ejemplo está resumido con palabras propias.</p></div>
+</section>
+
+<section class="step hoja" id="responsables">
+  <h2>¿Quién hace y quién responde?</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Capacitar en la nueva caja registradora</th><th>Tiendas</th><th>Talento humano</th><th>Responsable de TI</th><th>Gerencia</th></tr></thead><tbody><tr><td>Pedir la capacitación</td><td><b>A, R</b></td><td></td><td></td><td>I</td></tr><tr><td>Preparar el material</td><td>C</td><td><b>A</b></td><td><b>R</b></td><td></td></tr><tr><td>Convocar al personal</td><td><b>R</b></td><td><b>A</b></td><td></td><td>I</td></tr></tbody></table></div>
+  <p class="remate in" style="--d:8">R hace · A responde, y es solo una persona · C opina · I se entera</p>
+  <div class="notes"><p>(4 min) La matriz se llama RACI. COBIT la usa para repartir responsabilidades, sobre todo con R y A. Regla para revisarla: cada fila tiene exactamente una A y al menos una R.</p></div>
+</section>
+
+<section class="step plena modulo" id="auditar">
+  <span class="numero" aria-hidden="true">3</span><h2 class="in">Usarlo al auditar</h2><p class="in" style="--d:2">Del objetivo a la prueba</p>
+  <div class="notes"><p>(1 min) La cadena es la de siempre: criterio, pregunta, evidencia y resultado.</p></div>
+</section>
+
+<section class="step hoja" id="puente">
+  <h2>Del objetivo a la prueba</h2>
+  <div class="cuerpo viaje" data-tour><ul class="cajas-viaje in"><li data-z="0">Objetivo</li><li data-z="1">Pregunta</li><li data-z="2">Evidencia</li><li data-z="3">Hallazgo</li></ul><ol class="guia in" style="--d:2"><li><button type="button"><b>Objetivo</b>BAI09: los activos se gestionan</button></li><li><button type="button"><b>Pregunta</b>¿Saben qué equipos tienen y quién los usa?</button></li><li><button type="button"><b>Evidencia</b>Inventario comparado con diez equipos reales</button></li><li><button type="button"><b>Hallazgo</b>Tres de diez no constan en la lista</button></li></ol></div>
+  <p class="remate in" style="--d:6">COBIT orienta qué preguntar y a quién</p>
+  <div class="notes"><p>(4 min) Las cifras son un ejemplo. Preguntar por qué conviene comparar en los dos sentidos: de la lista a los equipos y de los equipos a la lista.</p></div>
+</section>
+
+<section class="step hoja" id="niveles">
+  <h2>¿Qué tan bien se hace?</h2><p class="sub">Niveles de capacidad de un proceso</p>
+  <div class="cuerpo"><ol class="agenda in grupos"><li style="--m:1;min-width:0"><i>0</i><span>Falta</span><small>No se logra lo básico</small></li><li style="--m:1;min-width:0"><i>1</i><span>Inicial</span><small>Se hace a medias, por intuición</small></li><li style="--m:1;min-width:0"><i>2</i><span>Básico</span><small>Actividades completas</small></li><li style="--m:1;min-width:0"><i>3</i><span>Definido</span><small>Igual en toda la empresa</small></li><li style="--m:1;min-width:0"><i>4</i><span>Medido</span><small>Se sigue con cifras</small></li><li style="--m:1;min-width:0"><i>5</i><span>Mejora</span><small>Mejora continua</small></li></ol></div>
+  <p class="remate in" style="--d:8">No todo necesita llegar a 5</p>
+  <div class="notes"><p>(3 min) La escala de COBIT 2019 va de 0 a 5 y se basa en CMMI. Los nombres cortos son para recordarla. Para subir de nivel hay que cumplir también lo de los niveles anteriores. La meta se fija según el riesgo y el costo.</p></div>
+</section>
+
+<section class="step hoja" id="que-nivel">
+  <h2>¿Qué nivel le pones?</h2>
+  <div class="cuerpo"><ul class="revela in"><li><button type="button" data-respuesta="1">Cada técnico atiende los pedidos a su manera y algunos se pierden <b>?</b></button></li><li><button type="button" data-respuesta="3">Todas las sedes usan el mismo procedimiento escrito <b>?</b></button></li><li><button type="button" data-respuesta="4">Se mide el tiempo de respuesta y se compara con la meta <b>?</b></button></li><li><button type="button" data-respuesta="0">Nadie recibe ni anota los pedidos de ayuda <b>?</b></button></li></ul></div>
+  <p class="remate in" style="--d:3">El nivel se sostiene con evidencia, no con la opinión del equipo</p>
+  <div class="notes"><p>(2 min) Se supone que los hechos ya se comprobaron. En el tercer caso se asume además que las actividades anteriores, como el procedimiento común, también existen.</p></div>
+</section>
+
+<section class="step plena modulo" id="taller">
+  <span class="numero" aria-hidden="true">4</span><h2 class="in">Taller</h2><p class="in" style="--d:2">¿Quién decide en Amancay Market?</p>
+  <div class="notes"><p>Transición. Compartir por el aula virtual el Word y el Excel. Mismos equipos de tres, con roles nuevos.</p></div>
+</section>
+
+<section class="step hoja" id="resultado">
+  <h2>Esto es lo que vas a lograr</h2>
+  <div class="cuerpo"><table class="tabla filas"><thead><tr><th>Problema</th><th>Objetivo</th><th>Dominio</th><th>¿Por qué?</th></tr></thead><tbody><tr><td>Nadie revisa los cambios del sitio</td><td>BAI06</td><td>BAI</td><td>Un cambio sin revisión puede tumbar la tienda</td></tr><tr><td>Nunca probaron recuperar una copia</td><td>¿?</td><td></td><td></td></tr></tbody></table></div>
+  <p class="remate in" style="--d:8">Una fila ya está resuelta. Tu equipo completa las demás.</p>
+  <div class="notes"><p>(1 min) Mostrar las cuatro hojas del Excel: Léeme, Catálogo, Objetivos y Responsables. El objetivo se elige de una lista; el dominio y la revisión de la matriz se calculan solos.</p></div>
+</section>
+
+<section class="step hoja" id="trabajo">
+  <h2>Manos a la obra</h2>
+  <div class="cuerpo"><ol class="pasos" style="flex:1.8"><li class="in" style="--d:0"><div>¿Gobierno o gestión?<small>en Word: cinco frases para calentar</small></div></li><li class="in" style="--d:1"><div>Busquen el objetivo<small>en Excel: nueve problemas</small></div></li><li class="in" style="--d:2"><div>Repartan responsabilidades<small>en Excel: la matriz RACI</small></div></li><li class="in" style="--d:3"><div>Informen a la gerencia<small>en Word: nivel, decisión y siguiente paso</small></div></li></ol><button type="button" class="cronometro" data-cronometro="1800"><span>30:00</span><small>Iniciar</small></button></div>
+  <div class="notes"><p>(30 min) Tiempos: 4, 11, 10 y 5 minutos. Problema frecuente en la matriz: poner dos A en una fila "para que ambos respondan", o dar tareas a Auditoría, que no debe ejecutar ni responder por lo que después revisa.</p></div>
+</section>
+
+<section class="step hoja" id="repaso">
+  <h2>Repaso rápido</h2>
+  <div class="cuerpo"><ol class="preguntas"><li class="in">¿En qué se diferencian gobierno y gestión?</li><li class="in" style="--d:2">¿Cuáles son los cinco dominios?</li><li class="in" style="--d:4">¿Por qué solo una persona lleva la A?</li></ol></div>
+  <div class="notes"><p>(3 min) Respuestas: 1) El gobierno evalúa, dirige y monitorea; la gestión planifica, construye, opera y mide. 2) EDM, APO, BAI, DSS y MEA. 3) Si dos responden, cada uno puede creer que lo hará el otro.</p></div>
+</section>
+
+<section class="step hoja" id="proxima">
+  <h2>Para la próxima sesión</h2>
+  <div class="cuerpo"><ul class="columnas"><li class="in" style="--d:0"><b>Entrega</b><span>El Word y el Excel del equipo</span></li><li class="in" style="--d:4"><b>Busca</b><span>Una noticia reciente sobre un fallo o ataque informático</span></li><li class="in" style="--d:8"><b>Piensa</b><span>¿Qué se perdió, qué lo causó y qué lo permitió?</span></li></ul></div>
+  <div class="notes"><p>(2 min) La próxima sesión abre la unidad 2: activos, amenazas y vulnerabilidades. La noticia debe venir de una fuente identificable.</p></div>
+</section>
+
+<section class="step " id="mapa" data-vista="mapa" aria-label="Vista general de la clase">
+  <div class="notes"><p>Vista general del recorrido.</p></div>
+</section>
+
+<section class="step hoja" id="fuentes">
+  <h2>Fuentes</h2>
+  <div class="cuerpo"><ul class="fuentes" style="columns:1"><li style="font-size:25px"><a href="https://www.isaca.org/resources/cobit" target="_blank" rel="noopener">COBIT, página oficial (ISACA, en inglés)</a></li><li style="font-size:25px"><a href="https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks" target="_blank" rel="noopener">Qué trae COBIT 2019 (ISACA, en inglés)</a></li><li style="font-size:25px"><a href="https://www.isaca.org/resources/news-and-trends/industry-news/2019/employing-cobit-2019-for-enterprise-governance-strategy" target="_blank" rel="noopener">Cómo adaptarlo a una empresa (ISACA, en inglés)</a></li><li style="font-size:25px"><a href="https://www.isaca.org/resources/news-and-trends/industry-news/2020/effective-capability-and-maturity-assessment-using-cobit-2019" target="_blank" rel="noopener">Evaluar capacidad y madurez (ISACA, en inglés)</a></li><li style="font-size:25px">ISACA (2019). COBIT 2019 Framework: Introduction and Methodology</li></ul></div>
+  <div class="notes"><p>No hace falta leerla en clase. Las explicaciones de los objetivos son resúmenes propios. Amancay Market es una empresa ficticia.</p></div>
+</section>
+
+<section class="step cierre" id="cierre" aria-label="Universidad Ecotec: Explora, Lidera, Transforma">
+</section>
+
+</main>
+<div class="impress-progressbar"><div></div></div>
+<script src="../../programacion-iv/compartido/vendor/impress.js?v=4"></script>
+<script src="../../programacion-iii/compartido/web.js?v=5"></script>
+<script src="../../programacion-iv/compartido/recorrido.js?v=4"></script>
+</body>
+</html>

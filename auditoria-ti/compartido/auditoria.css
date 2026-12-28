@@ -17,3 +17,8 @@
 /* Grupos de controles: barra proporcional con ejemplos */
 .grupos li{min-width:190px}
 .grupos small{display:block;margin-top:6px;font-size:21px;line-height:1.3;color:var(--gris)}
+
+/* Tablas largas: filas más bajas para no tapar el título */
+#componentes .tabla,#iso-cobit .tabla{font-size:22px}
+#componentes .tabla th,#componentes .tabla td{padding:6px 16px}
+#iso-cobit .tabla th,#iso-cobit .tabla td{padding:8px 16px}
